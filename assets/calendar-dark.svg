@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 427" width="1200" height="427" role="img" aria-label="Contribution calendar: 1475 contributions, best day 62. 27 weeks before the account existed are folded into one band.">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 427" width="1200" height="427" role="img" aria-label="Contribution calendar: 1476 contributions, best day 62. 27 weeks before the account existed are folded into one band.">
 <defs><linearGradient id="bgG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a1510"/><stop offset="1" stop-color="#0b0907"/></linearGradient><linearGradient id="amberG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f2a24e"/><stop offset="1" stop-color="#ffd393"/></linearGradient><filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter><filter id="soft" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="14"/></filter><filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="4.0" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="1.4" height="8" fill="#2e261d"/></pattern></defs>
 <rect width="1200" height="427" rx="20" fill="url(#bgG)"/>
 <rect width="1200" height="427" rx="20" filter="url(#grain)" opacity="0.09"/>
 <rect x="0.75" y="0.75" width="1198.5" height="425.5" rx="19.2" fill="none" stroke="#2e261d" stroke-width="1.5"/>
 <rect x="56" y="39" width="8" height="8" fill="#f2a24e" filter="url(#glow)"/>
 <text x="74" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#f3e9da">contributions</text>
-<text x="1144" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#8b7a65" text-anchor="end">1,475 in the last year  ·  best day 62</text>
+<text x="1144" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#8b7a65" text-anchor="end">1,476 in the last year  ·  best day 62</text>
 <rect x="96" y="96" width="116" height="261" rx="10" fill="#1c1712"/>
 <rect x="96" y="96" width="116" height="261" rx="10" fill="url(#hatch)" opacity="0.6"/>
 <rect x="106" y="194.5" width="96" height="64" rx="10" fill="#110e0b" stroke="#2e261d"/>
@@ -110,7 +110,7 @@
 <rect x="652.00" y="172.0" width="30.50" height="33" rx="3" fill="#231d17"/>
 <rect x="652.00" y="210.0" width="30.50" height="33" rx="3" fill="#231d17"/>
 <rect x="652.00" y="248.0" width="30.50" height="33" rx="3" fill="#231d17"/>
-<rect x="652.00" y="286.0" width="30.50" height="33" rx="3" fill="#231d17"/>
+<rect x="652.00" y="286.0" width="30.50" height="33" rx="3" fill="#4d3621"/>
 <rect x="652.00" y="324.0" width="30.50" height="33" rx="3" fill="#4d3621"/>
 <rect x="687.50" y="96.0" width="30.50" height="33" rx="3" fill="#4d3621"/>
 <rect x="687.50" y="134.0" width="30.50" height="33" rx="3" fill="#231d17"/>
@@ -173,7 +173,7 @@
 <rect x="971.50" y="172.0" width="30.50" height="33" rx="3" fill="#8d5c2c"/>
 <rect x="971.50" y="210.0" width="30.50" height="33" rx="3" fill="#8d5c2c"/>
 <rect x="971.50" y="248.0" width="30.50" height="33" rx="3" fill="#8d5c2c"/>
-<rect x="971.50" y="286.0" width="30.50" height="33" rx="3" fill="#231d17"/>
+<rect x="971.50" y="286.0" width="30.50" height="33" rx="3" fill="#4d3621"/>
 <rect x="971.50" y="324.0" width="30.50" height="33" rx="3" fill="#d68d40"/>
 <rect x="1007.00" y="96.0" width="30.50" height="33" rx="3" fill="#8d5c2c"/>
 <rect x="1007.00" y="134.0" width="30.50" height="33" rx="3" fill="#4d3621"/>
