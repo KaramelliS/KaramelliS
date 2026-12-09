@@ -1,94 +1,104 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 668" width="1200" height="668" role="img" aria-label="Segment map: 19 projects between 2026-06-30 and 2026-11-25">
-<rect width="1200" height="668" fill="#101318"/>
-<rect x="20.5" y="20.5" width="1159.0" height="627.0" fill="none" stroke="#20262e"/>
-<text x="56" y="52" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#ff7038" letter-spacing="1.4">segment map</text>
+<defs><linearGradient id="bgG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#151a22"/><stop offset="1" stop-color="#0c0f13"/></linearGradient><pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#1f252e"/></pattern><linearGradient id="accG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff7038"/><stop offset="1" stop-color="#ffb36b"/></linearGradient><linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.26"/><stop offset="0.5" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient><pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="1.6" height="9" fill="#2a303a"/></pattern><radialGradient id="halo"><stop offset="0" stop-color="#ff7038" stop-opacity="0.20"/><stop offset="1" stop-color="#ff7038" stop-opacity="0"/></radialGradient><filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="4.0" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="1200" height="668" rx="18" fill="url(#bgG)"/>
+<rect width="1200" height="668" rx="18" fill="url(#dots)" opacity="0.6"/>
+<rect x="0.75" y="0.75" width="1198.5" height="666.5" rx="17.2" fill="none" stroke="#2a303a" stroke-width="1.5"/>
+<rect x="56" y="43" width="9" height="9" rx="2.5" fill="url(#accG)"/>
+<text x="74" y="52" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#ff7038" letter-spacing="1.4">segment map</text>
 <text x="1144" y="52" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#8a8172" letter-spacing="0.6" text-anchor="end">30 Jun → 25 Nov · 148 days</text>
-<rect x="271.3" y="90" width="1" height="514" fill="#20262e"/>
+<rect x="44" y="107" width="1112" height="26" rx="7" fill="#171b21" opacity="0.75"/>
+<rect x="44" y="159" width="1112" height="26" rx="7" fill="#171b21" opacity="0.75"/>
+<rect x="44" y="211" width="1112" height="26" rx="7" fill="#171b21" opacity="0.75"/>
+<rect x="44" y="263" width="1112" height="26" rx="7" fill="#171b21" opacity="0.75"/>
+<rect x="44" y="315" width="1112" height="26" rx="7" fill="#171b21" opacity="0.75"/>
+<rect x="44" y="367" width="1112" height="26" rx="7" fill="#171b21" opacity="0.75"/>
+<rect x="44" y="419" width="1112" height="26" rx="7" fill="#171b21" opacity="0.75"/>
+<rect x="44" y="471" width="1112" height="26" rx="7" fill="#171b21" opacity="0.75"/>
+<rect x="44" y="523" width="1112" height="26" rx="7" fill="#171b21" opacity="0.75"/>
+<rect x="44" y="575" width="1112" height="26" rx="7" fill="#171b21" opacity="0.75"/>
+<path d="M271.8 90 v514" stroke="#2a303a" stroke-dasharray="2 4"/>
 <text x="276.3" y="82" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8a8172" letter-spacing="1">Jul</text>
-<rect x="435.1" y="90" width="1" height="514" fill="#20262e"/>
+<path d="M435.6 90 v514" stroke="#2a303a" stroke-dasharray="2 4"/>
 <text x="440.1" y="82" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8a8172" letter-spacing="1">Aug</text>
-<rect x="598.9" y="90" width="1" height="514" fill="#20262e"/>
+<path d="M599.4 90 v514" stroke="#2a303a" stroke-dasharray="2 4"/>
 <text x="603.9" y="82" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8a8172" letter-spacing="1">Sep</text>
-<rect x="757.4" y="90" width="1" height="514" fill="#20262e"/>
+<path d="M757.9 90 v514" stroke="#2a303a" stroke-dasharray="2 4"/>
 <text x="762.4" y="82" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8a8172" letter-spacing="1">Oct</text>
-<rect x="921.2" y="90" width="1" height="514" fill="#20262e"/>
+<path d="M921.7 90 v514" stroke="#2a303a" stroke-dasharray="2 4"/>
 <text x="926.2" y="82" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8a8172" letter-spacing="1">Nov</text>
-<text x="56" y="122" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">shortlink-bypass</text>
-<rect x="266.0" y="112" width="264.2" height="10" fill="#7d735b"/>
-<rect x="266.0" y="109" width="2" height="16" fill="#7d735b"/>
-<text x="1144" y="121" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end">50 d</text>
-<text x="56" y="148" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">comic-translator</text>
-<rect x="266.0" y="138" width="264.2" height="10" fill="#7d735b"/>
-<rect x="266.0" y="135" width="2" height="16" fill="#7d735b"/>
-<text x="1144" y="147" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end">50 d</text>
-<text x="56" y="174" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">valorant-fandom</text>
-<rect x="318.8" y="164" width="211.4" height="10" fill="#a67a48"/>
-<rect x="318.8" y="161" width="2" height="16" fill="#a67a48"/>
-<text x="1144" y="173" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end">40 d</text>
-<text x="56" y="200" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">agent-setup</text>
-<rect x="366.4" y="190" width="163.8" height="10" fill="#4a4740"/>
-<rect x="366.4" y="187" width="2" height="16" fill="#4a4740"/>
-<text x="1144" y="199" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end">31 d</text>
-<text x="56" y="226" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">cloudflare-temp-sms</text>
-<rect x="371.7" y="216" width="158.5" height="10" fill="#f46c30"/>
-<rect x="371.7" y="213" width="2" height="16" fill="#f46c30"/>
-<text x="1144" y="225" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end">30 d</text>
-<text x="56" y="252" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">aterkeep</text>
-<rect x="477.4" y="242" width="428.0" height="10" fill="#cf7833"/>
-<rect x="477.4" y="239" width="2" height="16" fill="#cf7833"/>
-<text x="1144" y="251" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end">81 d</text>
-<text x="56" y="278" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">auto-ominous</text>
-<rect x="487.9" y="268" width="42.3" height="10" fill="#4a4740"/>
-<rect x="487.9" y="265" width="2" height="16" fill="#4a4740"/>
-<text x="1144" y="277" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end">8 d</text>
-<text x="56" y="304" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">reread</text>
-<rect x="535.5" y="294" width="3.0" height="10" fill="#cf7833"/>
-<rect x="535.5" y="291" width="2" height="16" fill="#cf7833"/>
-<text x="1144" y="303" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end">same day</text>
-<text x="56" y="330" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">curfew</text>
-<rect x="535.5" y="320" width="3.0" height="10" fill="#cf7833"/>
-<rect x="535.5" y="317" width="2" height="16" fill="#cf7833"/>
-<text x="1144" y="329" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end">same day</text>
-<text x="56" y="356" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">kablo</text>
-<rect x="546.0" y="346" width="3.0" height="10" fill="#4a4740"/>
-<rect x="546.0" y="343" width="2" height="16" fill="#4a4740"/>
-<text x="1144" y="355" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end">same day</text>
-<text x="56" y="382" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">nimbus-cloud-gaming</text>
-<rect x="588.3" y="372" width="3.0" height="10" fill="#a67a48"/>
-<rect x="588.3" y="369" width="2" height="16" fill="#a67a48"/>
-<text x="1144" y="381" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end">same day</text>
-<text x="56" y="408" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">claude-desktop-glm</text>
-<rect x="598.9" y="398" width="3.0" height="10" fill="#4a4740"/>
-<rect x="598.9" y="395" width="2" height="16" fill="#4a4740"/>
-<text x="1144" y="407" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end">same day</text>
-<text x="56" y="434" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">astor-web</text>
-<rect x="609.4" y="424" width="3.0" height="10" fill="#ff8a52"/>
-<rect x="609.4" y="421" width="2" height="16" fill="#ff8a52"/>
-<text x="1144" y="433" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end">same day</text>
-<text x="56" y="460" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">netportal</text>
-<rect x="630.6" y="450" width="3.0" height="10" fill="#a67a48"/>
-<rect x="630.6" y="447" width="2" height="16" fill="#a67a48"/>
-<text x="1144" y="459" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end">same day</text>
-<text x="56" y="486" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">kaesra</text>
-<rect x="768.0" y="476" width="3.0" height="10" fill="#5f5a4b"/>
-<rect x="768.0" y="473" width="2" height="16" fill="#5f5a4b"/>
-<text x="1144" y="485" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end">same day</text>
-<text x="56" y="512" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">claude-custom-models</text>
-<rect x="773.2" y="502" width="3.0" height="10" fill="#f46c30"/>
-<rect x="773.2" y="499" width="2" height="16" fill="#f46c30"/>
-<text x="1144" y="511" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end">same day</text>
-<text x="56" y="538" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">uwu-assets</text>
-<rect x="968.7" y="528" width="26.4" height="10" fill="#4a4740"/>
-<rect x="968.7" y="525" width="2" height="16" fill="#4a4740"/>
-<text x="1144" y="537" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end">5 d</text>
-<text x="56" y="564" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">qwen2api</text>
-<rect x="1000.4" y="554" width="3.0" height="10" fill="#f46c30"/>
-<rect x="1000.4" y="551" width="2" height="16" fill="#f46c30"/>
-<text x="1144" y="563" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end">same day</text>
-<text x="56" y="590" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">chromium-oscrypt-notes</text>
-<rect x="1048.0" y="580" width="3.0" height="10" fill="#7d735b"/>
-<rect x="1048.0" y="577" width="2" height="16" fill="#7d735b"/>
-<text x="1144" y="589" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end">same day</text>
-<rect x="266.0" y="604.0" width="782.0" height="1" fill="#2a303a"/>
+<text x="56" y="124" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">shortlink-bypass</text>
+<rect x="266.0" y="114" width="264.2" height="12" rx="6" fill="#7d735b"/>
+<rect x="266.0" y="114" width="264.2" height="12" rx="6" fill="url(#sheen)"/>
+<circle cx="524.2" cy="120" r="4" fill="#101318" stroke="#7d735b" stroke-width="2"/>
+<text x="1144" y="124" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end" style="font-variant-numeric:tabular-nums">50 d</text>
+<text x="56" y="150" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">comic-translator</text>
+<rect x="266.0" y="140" width="264.2" height="12" rx="6" fill="#7d735b"/>
+<rect x="266.0" y="140" width="264.2" height="12" rx="6" fill="url(#sheen)"/>
+<circle cx="524.2" cy="146" r="4" fill="#101318" stroke="#7d735b" stroke-width="2"/>
+<text x="1144" y="150" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end" style="font-variant-numeric:tabular-nums">50 d</text>
+<text x="56" y="176" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">valorant-fandom</text>
+<rect x="318.8" y="166" width="211.4" height="12" rx="6" fill="#a67a48"/>
+<rect x="318.8" y="166" width="211.4" height="12" rx="6" fill="url(#sheen)"/>
+<circle cx="524.2" cy="172" r="4" fill="#101318" stroke="#a67a48" stroke-width="2"/>
+<text x="1144" y="176" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end" style="font-variant-numeric:tabular-nums">40 d</text>
+<text x="56" y="202" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">agent-setup</text>
+<rect x="366.4" y="192" width="163.8" height="12" rx="6" fill="#4a4740"/>
+<rect x="366.4" y="192" width="163.8" height="12" rx="6" fill="url(#sheen)"/>
+<circle cx="524.2" cy="198" r="4" fill="#101318" stroke="#4a4740" stroke-width="2"/>
+<text x="1144" y="202" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end" style="font-variant-numeric:tabular-nums">31 d</text>
+<text x="56" y="228" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">cloudflare-temp-sms</text>
+<rect x="371.7" y="218" width="158.5" height="12" rx="6" fill="#f46c30"/>
+<rect x="371.7" y="218" width="158.5" height="12" rx="6" fill="url(#sheen)"/>
+<circle cx="524.2" cy="224" r="4" fill="#101318" stroke="#f46c30" stroke-width="2"/>
+<text x="1144" y="228" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end" style="font-variant-numeric:tabular-nums">30 d</text>
+<text x="56" y="254" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">aterkeep</text>
+<rect x="477.4" y="244" width="428.0" height="12" rx="6" fill="#cf7833"/>
+<rect x="477.4" y="244" width="428.0" height="12" rx="6" fill="url(#sheen)"/>
+<circle cx="899.3" cy="250" r="4" fill="#101318" stroke="#cf7833" stroke-width="2"/>
+<text x="1144" y="254" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end" style="font-variant-numeric:tabular-nums">81 d</text>
+<text x="56" y="280" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">auto-ominous</text>
+<rect x="487.9" y="270" width="42.3" height="12" rx="6" fill="#4a4740"/>
+<rect x="487.9" y="270" width="42.3" height="12" rx="6" fill="url(#sheen)"/>
+<circle cx="524.2" cy="276" r="4" fill="#101318" stroke="#4a4740" stroke-width="2"/>
+<text x="1144" y="280" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end" style="font-variant-numeric:tabular-nums">8 d</text>
+<text x="56" y="306" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">reread</text>
+<circle cx="537.5" cy="302" r="5" fill="#cf7833"/>
+<text x="1144" y="306" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end" style="font-variant-numeric:tabular-nums">same day</text>
+<text x="56" y="332" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">curfew</text>
+<circle cx="537.5" cy="328" r="5" fill="#cf7833"/>
+<text x="1144" y="332" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end" style="font-variant-numeric:tabular-nums">same day</text>
+<text x="56" y="358" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">kablo</text>
+<circle cx="548.0" cy="354" r="5" fill="#4a4740"/>
+<text x="1144" y="358" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end" style="font-variant-numeric:tabular-nums">same day</text>
+<text x="56" y="384" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">nimbus-cloud-gaming</text>
+<circle cx="590.3" cy="380" r="5" fill="#a67a48"/>
+<text x="1144" y="384" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end" style="font-variant-numeric:tabular-nums">same day</text>
+<text x="56" y="410" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">claude-desktop-glm</text>
+<circle cx="600.9" cy="406" r="5" fill="#4a4740"/>
+<text x="1144" y="410" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end" style="font-variant-numeric:tabular-nums">same day</text>
+<text x="56" y="436" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">astor-web</text>
+<circle cx="611.4" cy="432" r="5" fill="#ff8a52"/>
+<text x="1144" y="436" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end" style="font-variant-numeric:tabular-nums">same day</text>
+<text x="56" y="462" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">netportal</text>
+<circle cx="632.6" cy="458" r="5" fill="#a67a48"/>
+<text x="1144" y="462" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end" style="font-variant-numeric:tabular-nums">same day</text>
+<text x="56" y="488" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">kaesra</text>
+<circle cx="770.0" cy="484" r="5" fill="#5f5a4b"/>
+<text x="1144" y="488" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end" style="font-variant-numeric:tabular-nums">same day</text>
+<text x="56" y="514" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">claude-custom-models</text>
+<circle cx="775.2" cy="510" r="5" fill="#f46c30"/>
+<text x="1144" y="514" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end" style="font-variant-numeric:tabular-nums">same day</text>
+<text x="56" y="540" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">uwu-assets</text>
+<rect x="968.7" y="530" width="26.4" height="12" rx="6" fill="#4a4740"/>
+<rect x="968.7" y="530" width="26.4" height="12" rx="6" fill="url(#sheen)"/>
+<circle cx="989.2" cy="536" r="4" fill="#101318" stroke="#4a4740" stroke-width="2"/>
+<text x="1144" y="540" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end" style="font-variant-numeric:tabular-nums">5 d</text>
+<text x="56" y="566" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">qwen2api</text>
+<circle cx="1002.4" cy="562" r="5" fill="#f46c30"/>
+<text x="1144" y="566" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end" style="font-variant-numeric:tabular-nums">same day</text>
+<text x="56" y="592" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">chromium-oscrypt-notes</text>
+<circle cx="1050.0" cy="588" r="5" fill="#7d735b"/>
+<text x="1144" y="592" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end" style="font-variant-numeric:tabular-nums">same day</text>
+<rect x="266.0" y="606.0" width="782.0" height="1" fill="#2a303a"/>
 <text x="56" y="642" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8a8172">bar length is how long the repository stayed open, not effort inside it · colour is the primary language, matching the map below</text>
 </svg>

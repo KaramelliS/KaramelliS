@@ -1,43 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 296" width="1200" height="296" role="img" aria-label="Activity: 1473 contributions, 540 commits, 20 repositories">
-<rect width="1200" height="296" fill="#101318"/>
-<rect x="20.5" y="20.5" width="1159.0" height="255.0" fill="none" stroke="#20262e"/>
-<text x="56" y="52" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#ff7038" letter-spacing="1.4">struct activity</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 306" width="1200" height="306" role="img" aria-label="Activity: 1473 contributions, 540 commits, 20 repositories">
+<defs><linearGradient id="bgG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#151a22"/><stop offset="1" stop-color="#0c0f13"/></linearGradient><pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#1f252e"/></pattern><linearGradient id="accG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff7038"/><stop offset="1" stop-color="#ffb36b"/></linearGradient><linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.26"/><stop offset="0.5" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient><pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="1.6" height="9" fill="#2a303a"/></pattern><radialGradient id="halo"><stop offset="0" stop-color="#ff7038" stop-opacity="0.20"/><stop offset="1" stop-color="#ff7038" stop-opacity="0"/></radialGradient><filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="4.0" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="1200" height="306" rx="18" fill="url(#bgG)"/>
+<rect width="1200" height="306" rx="18" fill="url(#dots)" opacity="0.6"/>
+<rect x="0.75" y="0.75" width="1198.5" height="304.5" rx="17.2" fill="none" stroke="#2a303a" stroke-width="1.5"/>
+<rect x="56" y="43" width="9" height="9" rx="2.5" fill="url(#accG)"/>
+<text x="74" y="52" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#ff7038" letter-spacing="1.4">struct activity</text>
 <text x="1144" y="52" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#8a8172" letter-spacing="0.6" text-anchor="end">sizeof = 8 bytes</text>
+<rect x="40.0" y="68.0" width="1120.0" height="214.0" rx="12" fill="#171b21" stroke="#20262e"/>
+<path d="M40 100.5 h1120" stroke="#2a303a"/>
 <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8a8172" letter-spacing="1.3">
-<text x="56" y="82">FIELD</text>
-<text x="306" y="82">OFFSET</text>
-<text x="416" y="82">TYPE</text>
-<text x="526" y="82">VALUE</text>
-<text x="696" y="82">MEANING</text>
+<text x="56" y="89">FIELD</text>
+<text x="306" y="89">OFFSET</text>
+<text x="416" y="89">TYPE</text>
+<text x="526" y="89">VALUE</text>
+<text x="696" y="89">MEANING</text>
 </g>
-<rect x="56.0" y="92.0" width="1088.0" height="1" fill="#2a303a"/>
-<text x="56" y="122" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#a9a294">contributions</text>
-<text x="306" y="122" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8a8172">0x0000</text>
-<text x="416" y="122" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#59cfdd">u16</text>
-<text x="526" y="124" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" font-weight="600" fill="#ece7db" style="font-variant-numeric:tabular-nums">1473</text>
-<text x="696" y="122" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8a8172">public only — private work not counted</text>
-<rect x="56.0" y="132.0" width="1088.0" height="1" fill="#20262e"/>
-<text x="56" y="155" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#a9a294">commits</text>
-<text x="306" y="155" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8a8172">0x0002</text>
-<text x="416" y="155" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#59cfdd">u16</text>
-<text x="526" y="157" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" font-weight="600" fill="#ece7db" style="font-variant-numeric:tabular-nums">540</text>
-<text x="696" y="155" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8a8172">authored, not merged</text>
-<rect x="56.0" y="165.0" width="1088.0" height="1" fill="#20262e"/>
-<text x="56" y="188" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#a9a294">repositories</text>
-<text x="306" y="188" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8a8172">0x0004</text>
-<text x="416" y="188" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#59cfdd">u8</text>
-<text x="526" y="190" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" font-weight="600" fill="#ece7db" style="font-variant-numeric:tabular-nums">20</text>
-<text x="696" y="188" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8a8172">owner, no forks</text>
-<rect x="56.0" y="198.0" width="1088.0" height="1" fill="#20262e"/>
-<text x="56" y="221" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#a9a294">peak_day</text>
-<text x="306" y="221" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8a8172">0x0005</text>
-<text x="416" y="221" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#59cfdd">u8</text>
-<text x="526" y="223" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" font-weight="600" fill="#ece7db" style="font-variant-numeric:tabular-nums">62</text>
-<text x="696" y="221" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8a8172">commits inside 24 hours</text>
-<rect x="56.0" y="231.0" width="1088.0" height="1" fill="#20262e"/>
-<text x="56" y="254" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#a9a294">opened</text>
-<text x="306" y="254" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8a8172">0x0006</text>
-<text x="416" y="254" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#59cfdd">date</text>
-<text x="526" y="256" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" font-weight="600" fill="#ece7db" style="font-variant-numeric:tabular-nums">2026-06-20</text>
-<text x="696" y="254" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8a8172">the account's first day</text>
+<circle cx="54" cy="126" r="3" fill="#ff7038"/>
+<text x="66" y="130" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#a9a294">contributions</text>
+<text x="306" y="130" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8a8172">0x0000</text>
+<rect x="408" y="116" width="37.6" height="20" rx="10" fill="none" stroke="#59cfdd" stroke-opacity="0.55"/>
+<text x="416" y="130" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#59cfdd">u16</text>
+<text x="526" y="132" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" font-weight="700" fill="#ff7038" style="font-variant-numeric:tabular-nums">1473</text>
+<text x="696" y="130" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8a8172">public only — private work not counted</text>
+<rect x="56.0" y="141.0" width="1088.0" height="1" fill="#20262e"/>
+<circle cx="54" cy="160" r="3" fill="#2a303a"/>
+<text x="66" y="164" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#a9a294">commits</text>
+<text x="306" y="164" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8a8172">0x0002</text>
+<rect x="408" y="150" width="37.6" height="20" rx="10" fill="none" stroke="#59cfdd" stroke-opacity="0.55"/>
+<text x="416" y="164" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#59cfdd">u16</text>
+<text x="526" y="166" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" font-weight="700" fill="#ece7db" style="font-variant-numeric:tabular-nums">540</text>
+<text x="696" y="164" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8a8172">authored, not merged</text>
+<rect x="56.0" y="175.0" width="1088.0" height="1" fill="#20262e"/>
+<circle cx="54" cy="194" r="3" fill="#2a303a"/>
+<text x="66" y="198" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#a9a294">repositories</text>
+<text x="306" y="198" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8a8172">0x0004</text>
+<rect x="408" y="184" width="30.4" height="20" rx="10" fill="none" stroke="#59cfdd" stroke-opacity="0.55"/>
+<text x="416" y="198" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#59cfdd">u8</text>
+<text x="526" y="200" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" font-weight="700" fill="#ece7db" style="font-variant-numeric:tabular-nums">20</text>
+<text x="696" y="198" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8a8172">owner, no forks</text>
+<rect x="56.0" y="209.0" width="1088.0" height="1" fill="#20262e"/>
+<circle cx="54" cy="228" r="3" fill="#2a303a"/>
+<text x="66" y="232" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#a9a294">peak_day</text>
+<text x="306" y="232" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8a8172">0x0005</text>
+<rect x="408" y="218" width="30.4" height="20" rx="10" fill="none" stroke="#59cfdd" stroke-opacity="0.55"/>
+<text x="416" y="232" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#59cfdd">u8</text>
+<text x="526" y="234" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" font-weight="700" fill="#ece7db" style="font-variant-numeric:tabular-nums">62</text>
+<text x="696" y="232" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8a8172">commits inside 24 hours</text>
+<rect x="56.0" y="243.0" width="1088.0" height="1" fill="#20262e"/>
+<circle cx="54" cy="262" r="3" fill="#2a303a"/>
+<text x="66" y="266" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#a9a294">opened</text>
+<text x="306" y="266" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8a8172">0x0006</text>
+<rect x="408" y="252" width="44.8" height="20" rx="10" fill="none" stroke="#59cfdd" stroke-opacity="0.55"/>
+<text x="416" y="266" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#59cfdd">date</text>
+<text x="526" y="268" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" font-weight="700" fill="#ece7db" style="font-variant-numeric:tabular-nums">2026-06-20</text>
+<text x="696" y="266" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8a8172">the account's first day</text>
 </svg>

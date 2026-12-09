@@ -11,6 +11,12 @@ MONO = "ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mo
 THEMES = {
     "light": dict(
         bg="#f2eee4",        # warm stock
+        bg_top="#f7f3ea",    # plate gradient, top-left
+        bg_bot="#ebe6d9",    # plate gradient, bottom-right
+        dot="#d6cfbd",       # dot-grid texture
+        accent_hi="#e0702f", # lighter end of the accent gradient
+        sheen="#ffffff",
+        glow=0.0,            # paper does not glow
         inset="#e8e3d6",     # recessed panel
         ink="#14110c",
         ink2="#4b4539",
@@ -31,6 +37,12 @@ THEMES = {
     ),
     "dark": dict(
         bg="#101318",
+        bg_top="#151a22",
+        bg_bot="#0c0f13",
+        dot="#1f252e",
+        accent_hi="#ffb36b",
+        sheen="#ffffff",
+        glow=1.0,
         inset="#171b21",
         ink="#ece7db",
         ink2="#a9a294",
