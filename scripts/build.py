@@ -13,6 +13,7 @@ Each figure is written twice, once per theme, and the README pairs them in a
 <picture> so a reader on either GitHub theme gets the one meant for them.
 """
 
+import base64
 import json
 import os
 import re
@@ -33,7 +34,7 @@ README = os.path.join(ROOT, "README.md")
 QUERY = """
 query($login: String!) {
   user(login: $login) {
-    login createdAt
+    login createdAt avatarUrl(size: 200)
     followers { totalCount }
     contributionsCollection {
       totalCommitContributions
@@ -79,7 +80,25 @@ def fetch():
         payload = json.load(r)
     if "errors" in payload:
         sys.exit("GraphQL error: " + json.dumps(payload["errors"])[:400])
-    return payload["data"]["user"]
+    user = payload["data"]["user"]
+    user["avatarData"] = fetch_avatar(user.get("avatarUrl"))
+    return user
+
+
+def fetch_avatar(url):
+    """The profile photo, embedded as a data URI: an SVG served through <img>
+    cannot load a second URL, so the picture has to travel inside it. Fetched
+    fresh each run, so changing the photo on GitHub changes the header."""
+    if not url:
+        return None
+    try:
+        with urllib.request.urlopen(urllib.request.Request(
+                url, headers={"User-Agent": USER + "-profile-builder"}), timeout=30) as r:
+            kind = r.headers.get("Content-Type", "image/png").split(";")[0]
+            return "data:%s;base64,%s" % (kind, base64.b64encode(r.read()).decode())
+    except OSError as e:
+        print("WARNING: avatar not fetched (%s); header drawn without it" % e)
+        return None
 
 
 # --------------------------------------------------------------------------- project cards
@@ -225,14 +244,12 @@ FIGURES = ("header", "fields", "calendar", "segments", "langs")
 ALT = {
     "header": "Berkay, @KaramelliS. 18, Tokat, Türkiye. "
               "I'd rather speak the protocol than drive a browser.",
-    "fields": "Activity as a struct: contributions, commits, repositories, "
-              "busiest day and the date the account opened.",
-    "calendar": "The contribution year as a hexdump — one byte per day, "
-                "the value is that day's commit count.",
-    "segments": "Every public project as a segment on one time axis, from the "
-                "day its repository was created to its last push.",
-    "langs": "Languages as a memory map, sized by the bytes of source GitHub "
-             "reports for each one.",
+    "fields": "Activity: contributions, commits, repositories and best day.",
+    "calendar": "Contribution calendar since the account opened, "
+                "with the weeks before it folded into one band.",
+    "segments": "Every public project on one timeline, from the day its "
+                "repository was created to its last push.",
+    "langs": "Languages by bytes of source GitHub reports for each one.",
 }
 
 

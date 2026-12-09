@@ -1,351 +1,212 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 482" width="1200" height="482" role="img" aria-label="Contribution calendar: 1474 contributions, peak 62 in one day. 27 weeks before the account existed are compressed out of the axis.">
-<defs><linearGradient id="bgG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#151a22"/><stop offset="1" stop-color="#0c0f13"/></linearGradient><pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#1f252e"/></pattern><linearGradient id="accG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff7038"/><stop offset="1" stop-color="#ffb36b"/></linearGradient><linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.26"/><stop offset="0.5" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient><pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="1.6" height="9" fill="#2a303a"/></pattern><radialGradient id="halo"><stop offset="0" stop-color="#ff7038" stop-opacity="0.20"/><stop offset="1" stop-color="#ff7038" stop-opacity="0"/></radialGradient><filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="4.0" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
-<rect width="1200" height="482" rx="18" fill="url(#bgG)"/>
-<rect width="1200" height="482" rx="18" fill="url(#dots)" opacity="0.6"/>
-<rect x="0.75" y="0.75" width="1198.5" height="480.5" rx="17.2" fill="none" stroke="#2a303a" stroke-width="1.5"/>
-<rect x="56" y="43" width="9" height="9" rx="2.5" fill="url(#accG)"/>
-<text x="74" y="52" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#ff7038" letter-spacing="1.4">hexdump contributions.cal</text>
-<text x="1144" y="52" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#8a8172" letter-spacing="0.6" text-anchor="end">one byte per day · value = commits · peak 0x3e</text>
-<rect x="108.0" y="104.0" width="250.0" height="290.0" rx="8" fill="#171b21" stroke="#20262e"/>
-<rect x="108.0" y="104" width="250" height="290" rx="8" fill="url(#hatch)" opacity="0.55"/>
-<rect x="126.0" y="219.0" width="214.0" height="60.0" rx="10" fill="#101318" stroke="#2a303a"/>
-<text x="233.0" y="245.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="600" fill="#a9a294" text-anchor="middle">27 weeks elided</text>
-<text x="233.0" y="265.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="middle">the account did not exist yet</text>
-<text x="108.0" y="92" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8a8172" letter-spacing="1">Dec 2025</text>
-<path d="M361.0 400.0 L371.0 98.0" stroke="#8a8172" stroke-width="1.75" stroke-linecap="round" fill="none"/>
-<path d="M369.0 400.0 L379.0 98.0" stroke="#8a8172" stroke-width="1.75" stroke-linecap="round" fill="none"/>
-<text x="56" y="129.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#8a8172">Sun</text>
-<text x="56" y="171.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#8a8172">Mon</text>
-<text x="56" y="213.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#8a8172">Tue</text>
-<text x="56" y="255.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#8a8172">Wed</text>
-<text x="56" y="297.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#8a8172">Thu</text>
-<text x="56" y="339.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#8a8172">Fri</text>
-<text x="56" y="381.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#8a8172">Sat</text>
-<text x="591.5" y="92" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8a8172" letter-spacing="1">Aug</text>
-<text x="736.9" y="92" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8a8172" letter-spacing="1">Sep</text>
-<text x="853.2" y="92" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8a8172" letter-spacing="1">Oct</text>
-<text x="969.5" y="92" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8a8172" letter-spacing="1">Nov</text>
-<text x="1114.9" y="92" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8a8172" letter-spacing="1">Dec</text>
-<rect x="388.40" y="104.4" width="24.28" height="37" rx="4" fill="none" stroke="#2a303a" stroke-width="0.75" stroke-dasharray="2 2"/>
-<rect x="388.40" y="146.4" width="24.28" height="37" rx="4" fill="none" stroke="#2a303a" stroke-width="0.75" stroke-dasharray="2 2"/>
-<rect x="388.40" y="188.4" width="24.28" height="37" rx="4" fill="none" stroke="#2a303a" stroke-width="0.75" stroke-dasharray="2 2"/>
-<rect x="388.40" y="230.4" width="24.28" height="37" rx="4" fill="none" stroke="#2a303a" stroke-width="0.75" stroke-dasharray="2 2"/>
-<rect x="388.40" y="272.4" width="24.28" height="37" rx="4" fill="none" stroke="#2a303a" stroke-width="0.75" stroke-dasharray="2 2"/>
-<rect x="388.40" y="314.4" width="24.28" height="37" rx="4" fill="none" stroke="#2a303a" stroke-width="0.75" stroke-dasharray="2 2"/>
-<rect x="388.00" y="356.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="400.54" y="380.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">07</text>
-<rect x="417.08" y="104.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="429.62" y="128.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">02</text>
-<rect x="417.08" y="146.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="417.08" y="188.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="429.62" y="212.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">02</text>
-<rect x="417.08" y="230.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="429.62" y="254.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">06</text>
-<rect x="417.08" y="272.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="417.08" y="314.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="429.62" y="338.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">02</text>
-<rect x="417.08" y="356.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="429.62" y="380.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">02</text>
-<rect x="446.15" y="104.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="446.15" y="146.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="458.69" y="170.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">02</text>
-<rect x="446.15" y="188.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="458.69" y="212.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">04</text>
-<rect x="446.15" y="230.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="446.15" y="272.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="458.69" y="296.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">04</text>
-<rect x="446.15" y="314.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="458.69" y="338.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">04</text>
-<rect x="446.15" y="356.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="458.69" y="380.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">02</text>
-<rect x="475.23" y="104.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="487.77" y="128.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">04</text>
-<rect x="475.23" y="146.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="487.77" y="170.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">01</text>
-<rect x="475.23" y="188.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="487.77" y="212.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">08</text>
-<rect x="475.23" y="230.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="475.23" y="272.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="487.77" y="296.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">02</text>
-<rect x="475.23" y="314.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="487.77" y="338.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">01</text>
-<rect x="475.23" y="356.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="487.77" y="380.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">04</text>
-<rect x="504.31" y="104.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="516.85" y="128.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">02</text>
-<rect x="504.31" y="146.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="504.31" y="188.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="516.85" y="212.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">06</text>
-<rect x="504.31" y="230.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="516.85" y="254.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">06</text>
-<rect x="504.31" y="272.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="516.85" y="296.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">02</text>
-<rect x="504.31" y="314.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="504.31" y="356.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="516.85" y="380.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">02</text>
-<rect x="533.38" y="104.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="545.92" y="128.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">09</text>
-<rect x="533.38" y="146.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="545.92" y="170.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">05</text>
-<rect x="533.38" y="188.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="545.92" y="212.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">04</text>
-<rect x="533.38" y="230.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="533.38" y="272.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="545.92" y="296.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">02</text>
-<rect x="533.38" y="314.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="545.92" y="338.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">09</text>
-<rect x="533.38" y="356.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="545.92" y="380.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">02</text>
-<rect x="562.46" y="104.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="562.46" y="146.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="575.00" y="170.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">01</text>
-<rect x="562.46" y="188.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="575.00" y="212.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">01</text>
-<rect x="562.46" y="230.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="575.00" y="254.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">03</text>
-<rect x="562.46" y="272.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="575.00" y="296.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">02</text>
-<rect x="562.46" y="314.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="575.00" y="338.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">02</text>
-<rect x="562.46" y="356.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="591.54" y="104.0" width="25.08" height="38" rx="4" fill="#8a4c1c"/>
-<rect x="591.54" y="104.0" width="25.08" height="38" rx="4" fill="url(#sheen)" opacity="0.6"/>
-<text x="604.08" y="128.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">16</text>
-<rect x="591.54" y="146.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="604.08" y="170.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">08</text>
-<rect x="591.54" y="188.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="604.08" y="212.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">04</text>
-<rect x="591.54" y="230.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="604.08" y="254.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">03</text>
-<rect x="591.54" y="272.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="591.54" y="314.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="604.08" y="338.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">06</text>
-<rect x="591.54" y="356.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="604.08" y="380.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">05</text>
-<rect x="620.62" y="104.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="633.15" y="128.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">15</text>
-<rect x="620.62" y="146.0" width="25.08" height="38" rx="4" fill="#ff9a52"/>
-<rect x="620.62" y="146.0" width="25.08" height="38" rx="4" fill="url(#sheen)" opacity="0.6"/>
-<text x="633.15" y="170.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#101318" text-anchor="middle">3e</text>
-<rect x="620.62" y="188.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="633.15" y="212.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">02</text>
-<rect x="620.62" y="230.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="633.15" y="254.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">04</text>
-<rect x="620.62" y="272.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="620.62" y="314.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="620.62" y="356.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="649.69" y="104.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="649.69" y="146.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="662.23" y="170.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">02</text>
-<rect x="649.69" y="188.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="649.69" y="230.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="649.69" y="272.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="662.23" y="296.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">10</text>
-<rect x="649.69" y="314.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="649.69" y="356.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="662.23" y="380.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">02</text>
-<rect x="678.77" y="104.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="678.77" y="146.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="678.77" y="188.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="678.77" y="230.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="691.31" y="254.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">0d</text>
-<rect x="678.77" y="272.0" width="25.08" height="38" rx="4" fill="#8a4c1c"/>
-<rect x="678.77" y="272.0" width="25.08" height="38" rx="4" fill="url(#sheen)" opacity="0.6"/>
-<text x="691.31" y="296.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">1f</text>
-<rect x="678.77" y="314.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="691.31" y="338.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">0b</text>
-<rect x="678.77" y="356.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="691.31" y="380.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">0a</text>
-<rect x="707.85" y="104.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="720.38" y="128.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">07</text>
-<rect x="707.85" y="146.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="720.38" y="170.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">01</text>
-<rect x="707.85" y="188.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="720.38" y="212.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">03</text>
-<rect x="707.85" y="230.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="707.85" y="272.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="720.38" y="296.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">03</text>
-<rect x="707.85" y="314.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="720.38" y="338.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">12</text>
-<rect x="707.85" y="356.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="720.38" y="380.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">0c</text>
-<rect x="736.92" y="104.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="749.46" y="128.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">04</text>
-<rect x="736.92" y="146.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="749.46" y="170.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">05</text>
-<rect x="736.92" y="188.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="736.92" y="230.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="736.92" y="272.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="736.92" y="314.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="749.46" y="338.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">01</text>
-<rect x="736.92" y="356.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="749.46" y="380.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">04</text>
-<rect x="766.00" y="104.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="778.54" y="128.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">08</text>
-<rect x="766.00" y="146.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="766.00" y="188.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="766.00" y="230.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="778.54" y="254.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">05</text>
-<rect x="766.00" y="272.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="778.54" y="296.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">04</text>
-<rect x="766.00" y="314.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="778.54" y="338.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">01</text>
-<rect x="766.00" y="356.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="778.54" y="380.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">01</text>
-<rect x="795.08" y="104.0" width="25.08" height="38" rx="4" fill="#8a4c1c"/>
-<rect x="795.08" y="104.0" width="25.08" height="38" rx="4" fill="url(#sheen)" opacity="0.6"/>
-<text x="807.62" y="128.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">17</text>
-<rect x="795.08" y="146.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="807.62" y="170.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">07</text>
-<rect x="795.08" y="188.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="807.62" y="212.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">15</text>
-<rect x="795.08" y="230.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="807.62" y="254.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">01</text>
-<rect x="795.08" y="272.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="807.62" y="296.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">0a</text>
-<rect x="795.08" y="314.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="807.62" y="338.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">0f</text>
-<rect x="795.08" y="356.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="807.62" y="380.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">09</text>
-<rect x="824.15" y="104.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="836.69" y="128.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">03</text>
-<rect x="824.15" y="146.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="824.15" y="188.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="836.69" y="212.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">03</text>
-<rect x="824.15" y="230.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="836.69" y="254.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">15</text>
-<rect x="824.15" y="272.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="836.69" y="296.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">06</text>
-<rect x="824.15" y="314.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="836.69" y="338.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">11</text>
-<rect x="824.15" y="356.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="836.69" y="380.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">0c</text>
-<rect x="853.23" y="104.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="865.77" y="128.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">0a</text>
-<rect x="853.23" y="146.0" width="25.08" height="38" rx="4" fill="#8a4c1c"/>
-<rect x="853.23" y="146.0" width="25.08" height="38" rx="4" fill="url(#sheen)" opacity="0.6"/>
-<text x="865.77" y="170.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">21</text>
-<rect x="853.23" y="188.0" width="25.08" height="38" rx="4" fill="#8a4c1c"/>
-<rect x="853.23" y="188.0" width="25.08" height="38" rx="4" fill="url(#sheen)" opacity="0.6"/>
-<text x="865.77" y="212.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">1d</text>
-<rect x="853.23" y="230.0" width="25.08" height="38" rx="4" fill="#cf7226"/>
-<rect x="853.23" y="230.0" width="25.08" height="38" rx="4" fill="url(#sheen)" opacity="0.6"/>
-<text x="865.77" y="254.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#101318" text-anchor="middle">2e</text>
-<rect x="853.23" y="272.0" width="25.08" height="38" rx="4" fill="#8a4c1c"/>
-<rect x="853.23" y="272.0" width="25.08" height="38" rx="4" fill="url(#sheen)" opacity="0.6"/>
-<text x="865.77" y="296.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">1b</text>
-<rect x="853.23" y="314.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="865.77" y="338.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">07</text>
-<rect x="853.23" y="356.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="865.77" y="380.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">13</text>
-<rect x="882.31" y="104.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="894.85" y="128.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">06</text>
-<rect x="882.31" y="146.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="894.85" y="170.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">08</text>
-<rect x="882.31" y="188.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="894.85" y="212.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">08</text>
-<rect x="882.31" y="230.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="894.85" y="254.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">03</text>
-<rect x="882.31" y="272.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="894.85" y="296.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">01</text>
-<rect x="882.31" y="314.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="882.31" y="356.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="911.38" y="104.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="911.38" y="146.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="911.38" y="188.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="911.38" y="230.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="911.38" y="272.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="911.38" y="314.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="911.38" y="356.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="940.46" y="104.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="940.46" y="146.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="940.46" y="188.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="953.00" y="212.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">05</text>
-<rect x="940.46" y="230.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="940.46" y="272.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="953.00" y="296.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">01</text>
-<rect x="940.46" y="314.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="940.46" y="356.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="969.54" y="104.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="969.54" y="146.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="969.54" y="188.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="969.54" y="230.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="969.54" y="272.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="969.54" y="314.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="969.54" y="356.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="982.08" y="380.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">06</text>
-<rect x="998.62" y="104.0" width="25.08" height="38" rx="4" fill="#8a4c1c"/>
-<rect x="998.62" y="104.0" width="25.08" height="38" rx="4" fill="url(#sheen)" opacity="0.6"/>
-<text x="1011.15" y="128.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">1e</text>
-<rect x="998.62" y="146.0" width="25.08" height="38" rx="4" fill="#8a4c1c"/>
-<rect x="998.62" y="146.0" width="25.08" height="38" rx="4" fill="url(#sheen)" opacity="0.6"/>
-<text x="1011.15" y="170.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">19</text>
-<rect x="998.62" y="188.0" width="25.08" height="38" rx="4" fill="#8a4c1c"/>
-<rect x="998.62" y="188.0" width="25.08" height="38" rx="4" fill="url(#sheen)" opacity="0.6"/>
-<text x="1011.15" y="212.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">17</text>
-<rect x="998.62" y="230.0" width="25.08" height="38" rx="4" fill="#8a4c1c"/>
-<rect x="998.62" y="230.0" width="25.08" height="38" rx="4" fill="url(#sheen)" opacity="0.6"/>
-<text x="1011.15" y="254.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">24</text>
-<rect x="998.62" y="272.0" width="25.08" height="38" rx="4" fill="#8a4c1c"/>
-<rect x="998.62" y="272.0" width="25.08" height="38" rx="4" fill="url(#sheen)" opacity="0.6"/>
-<text x="1011.15" y="296.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">18</text>
-<rect x="998.62" y="314.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="1011.15" y="338.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">01</text>
-<rect x="998.62" y="356.0" width="25.08" height="38" rx="4" fill="#cf7226"/>
-<rect x="998.62" y="356.0" width="25.08" height="38" rx="4" fill="url(#sheen)" opacity="0.6"/>
-<text x="1011.15" y="380.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#101318" text-anchor="middle">2e</text>
-<rect x="1027.69" y="104.0" width="25.08" height="38" rx="4" fill="#8a4c1c"/>
-<rect x="1027.69" y="104.0" width="25.08" height="38" rx="4" fill="url(#sheen)" opacity="0.6"/>
-<text x="1040.23" y="128.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">18</text>
-<rect x="1027.69" y="146.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="1040.23" y="170.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">01</text>
-<rect x="1027.69" y="188.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="1027.69" y="230.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="1027.69" y="272.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="1027.69" y="314.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="1027.69" y="356.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="1056.77" y="104.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="1056.77" y="146.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="1056.77" y="188.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="1056.77" y="230.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="1069.31" y="254.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">06</text>
-<rect x="1056.77" y="272.0" width="25.08" height="38" rx="4" fill="#8a4c1c"/>
-<rect x="1056.77" y="272.0" width="25.08" height="38" rx="4" fill="url(#sheen)" opacity="0.6"/>
-<text x="1069.31" y="296.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">24</text>
-<rect x="1056.77" y="314.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="1069.31" y="338.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">02</text>
-<rect x="1056.77" y="356.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="1069.31" y="380.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">06</text>
-<rect x="1085.85" y="104.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="1098.38" y="128.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">01</text>
-<rect x="1085.85" y="146.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="1098.38" y="170.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">02</text>
-<rect x="1085.85" y="188.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="1085.85" y="230.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="1098.38" y="254.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">04</text>
-<rect x="1085.85" y="272.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="1098.38" y="296.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">04</text>
-<rect x="1085.85" y="314.0" width="25.08" height="38" rx="4" fill="#1c2129"/>
-<rect x="1085.85" y="356.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="1098.38" y="380.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">03</text>
-<rect x="1114.92" y="104.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="1127.46" y="128.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">09</text>
-<rect x="1114.92" y="146.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="1127.46" y="170.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">04</text>
-<rect x="1114.92" y="188.0" width="25.08" height="38" rx="4" fill="#8a4c1c"/>
-<rect x="1114.92" y="188.0" width="25.08" height="38" rx="4" fill="url(#sheen)" opacity="0.6"/>
-<text x="1127.46" y="212.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">27</text>
-<rect x="1114.92" y="230.0" width="25.08" height="38" rx="4" fill="#4a2c17"/>
-<text x="1127.46" y="254.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#ece7db" text-anchor="middle">08</text>
-<rect x="617.62" y="143.0" width="31.08" height="44" rx="6" fill="none" stroke="#ffb36b" stroke-width="2" filter="url(#glow)"/>
-<rect x="383.5" y="100" width="2" height="298" rx="1" fill="url(#accG)"/>
-<text x="391.0" y="92" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" fill="#ff7038" letter-spacing="0.8">account opens · 20 Jun 2026</text>
-<text x="56" y="438" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8a8172">0x00</text>
-<rect x="96" y="426" width="22" height="16" rx="4" fill="#1c2129"/>
-<rect x="122" y="426" width="22" height="16" rx="4" fill="#4a2c17"/>
-<rect x="148" y="426" width="22" height="16" rx="4" fill="#8a4c1c"/>
-<rect x="174" y="426" width="22" height="16" rx="4" fill="#cf7226"/>
-<rect x="200" y="426" width="22" height="16" rx="4" fill="#ff9a52"/>
-<text x="230" y="438" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8a8172">0x3e</text>
-<text x="1144" y="438" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8a8172" text-anchor="end">a dashed cell is a day with no byte · a blank cell is a day with no commit</text>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 427" width="1200" height="427" role="img" aria-label="Contribution calendar: 1474 contributions, best day 62. 27 weeks before the account existed are folded into one band.">
+<defs><linearGradient id="bgG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a1510"/><stop offset="1" stop-color="#0b0907"/></linearGradient><linearGradient id="amberG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f2a24e"/><stop offset="1" stop-color="#ffd393"/></linearGradient><filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter><filter id="soft" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="14"/></filter><filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="4.0" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="1.4" height="8" fill="#2e261d"/></pattern></defs>
+<rect width="1200" height="427" rx="20" fill="url(#bgG)"/>
+<rect width="1200" height="427" rx="20" filter="url(#grain)" opacity="0.09"/>
+<rect x="0.75" y="0.75" width="1198.5" height="425.5" rx="19.2" fill="none" stroke="#2e261d" stroke-width="1.5"/>
+<circle cx="60" cy="43" r="4" fill="#f2a24e" filter="url(#glow)"/>
+<text x="74" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#f3e9da">contributions</text>
+<text x="1144" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#8b7a65" text-anchor="end">1,474 in the last year  ·  best day 62</text>
+<rect x="96" y="96" width="116" height="261" rx="10" fill="#1c1712"/>
+<rect x="96" y="96" width="116" height="261" rx="10" fill="url(#hatch)" opacity="0.6"/>
+<rect x="106" y="194.5" width="96" height="64" rx="10" fill="#110e0b" stroke="#2e261d"/>
+<text x="154.0" y="222.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#c2b29c" text-anchor="middle">27 weeks</text>
+<text x="154.0" y="242.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11" fill="#8b7a65" text-anchor="middle">before I joined</text>
+<text x="56" y="157.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11" fill="#8b7a65">Mon</text>
+<text x="56" y="233.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11" fill="#8b7a65">Wed</text>
+<text x="56" y="309.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11" fill="#8b7a65">Fri</text>
+<text x="226.0" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#8b7a65">Jun</text>
+<text x="332.5" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#8b7a65">Jul</text>
+<text x="474.5" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#8b7a65">Aug</text>
+<text x="652.0" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#8b7a65">Sep</text>
+<text x="794.0" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#8b7a65">Oct</text>
+<text x="936.0" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#8b7a65">Nov</text>
+<text x="1113.5" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#8b7a65">Dec</text>
+<rect x="226.50" y="96.5" width="29.50" height="32" rx="6" fill="none" stroke="#2e261d" stroke-dasharray="3 3"/>
+<rect x="226.50" y="134.5" width="29.50" height="32" rx="6" fill="none" stroke="#2e261d" stroke-dasharray="3 3"/>
+<rect x="226.50" y="172.5" width="29.50" height="32" rx="6" fill="none" stroke="#2e261d" stroke-dasharray="3 3"/>
+<rect x="226.50" y="210.5" width="29.50" height="32" rx="6" fill="none" stroke="#2e261d" stroke-dasharray="3 3"/>
+<rect x="226.50" y="248.5" width="29.50" height="32" rx="6" fill="none" stroke="#2e261d" stroke-dasharray="3 3"/>
+<rect x="226.50" y="286.5" width="29.50" height="32" rx="6" fill="none" stroke="#2e261d" stroke-dasharray="3 3"/>
+<rect x="226.00" y="324.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="261.50" y="96.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="261.50" y="134.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="261.50" y="172.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="261.50" y="210.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="261.50" y="248.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="261.50" y="286.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="261.50" y="324.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="297.00" y="96.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="297.00" y="134.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="297.00" y="172.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="297.00" y="210.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="297.00" y="248.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="297.00" y="286.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="297.00" y="324.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="332.50" y="96.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="332.50" y="134.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="332.50" y="172.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="332.50" y="210.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="332.50" y="248.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="332.50" y="286.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="332.50" y="324.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="368.00" y="96.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="368.00" y="134.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="368.00" y="172.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="368.00" y="210.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="368.00" y="248.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="368.00" y="286.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="368.00" y="324.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="403.50" y="96.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="403.50" y="134.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="403.50" y="172.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="403.50" y="210.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="403.50" y="248.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="403.50" y="286.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="403.50" y="324.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="439.00" y="96.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="439.00" y="134.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="439.00" y="172.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="439.00" y="210.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="439.00" y="248.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="439.00" y="286.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="439.00" y="324.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="474.50" y="96.0" width="30.50" height="33" rx="6" fill="#8d5c2c"/>
+<rect x="474.50" y="134.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="474.50" y="172.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="474.50" y="210.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="474.50" y="248.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="474.50" y="286.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="474.50" y="324.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="510.00" y="96.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="510.00" y="134.0" width="30.50" height="33" rx="6" fill="#ffc77d"/>
+<rect x="510.00" y="172.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="510.00" y="210.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="510.00" y="248.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="510.00" y="286.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="510.00" y="324.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="545.50" y="96.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="545.50" y="134.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="545.50" y="172.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="545.50" y="210.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="545.50" y="248.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="545.50" y="286.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="545.50" y="324.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="581.00" y="96.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="581.00" y="134.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="581.00" y="172.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="581.00" y="210.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="581.00" y="248.0" width="30.50" height="33" rx="6" fill="#8d5c2c"/>
+<rect x="581.00" y="286.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="581.00" y="324.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="616.50" y="96.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="616.50" y="134.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="616.50" y="172.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="616.50" y="210.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="616.50" y="248.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="616.50" y="286.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="616.50" y="324.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="652.00" y="96.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="652.00" y="134.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="652.00" y="172.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="652.00" y="210.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="652.00" y="248.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="652.00" y="286.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="652.00" y="324.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="687.50" y="96.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="687.50" y="134.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="687.50" y="172.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="687.50" y="210.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="687.50" y="248.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="687.50" y="286.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="687.50" y="324.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="723.00" y="96.0" width="30.50" height="33" rx="6" fill="#8d5c2c"/>
+<rect x="723.00" y="134.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="723.00" y="172.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="723.00" y="210.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="723.00" y="248.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="723.00" y="286.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="723.00" y="324.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="758.50" y="96.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="758.50" y="134.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="758.50" y="172.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="758.50" y="210.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="758.50" y="248.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="758.50" y="286.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="758.50" y="324.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="794.00" y="96.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="794.00" y="134.0" width="30.50" height="33" rx="6" fill="#8d5c2c"/>
+<rect x="794.00" y="172.0" width="30.50" height="33" rx="6" fill="#8d5c2c"/>
+<rect x="794.00" y="210.0" width="30.50" height="33" rx="6" fill="#d68d40"/>
+<rect x="794.00" y="248.0" width="30.50" height="33" rx="6" fill="#8d5c2c"/>
+<rect x="794.00" y="286.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="794.00" y="324.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="829.50" y="96.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="829.50" y="134.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="829.50" y="172.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="829.50" y="210.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="829.50" y="248.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="829.50" y="286.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="829.50" y="324.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="865.00" y="96.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="865.00" y="134.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="865.00" y="172.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="865.00" y="210.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="865.00" y="248.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="865.00" y="286.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="865.00" y="324.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="900.50" y="96.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="900.50" y="134.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="900.50" y="172.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="900.50" y="210.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="900.50" y="248.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="900.50" y="286.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="900.50" y="324.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="936.00" y="96.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="936.00" y="134.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="936.00" y="172.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="936.00" y="210.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="936.00" y="248.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="936.00" y="286.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="936.00" y="324.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="971.50" y="96.0" width="30.50" height="33" rx="6" fill="#8d5c2c"/>
+<rect x="971.50" y="134.0" width="30.50" height="33" rx="6" fill="#8d5c2c"/>
+<rect x="971.50" y="172.0" width="30.50" height="33" rx="6" fill="#8d5c2c"/>
+<rect x="971.50" y="210.0" width="30.50" height="33" rx="6" fill="#8d5c2c"/>
+<rect x="971.50" y="248.0" width="30.50" height="33" rx="6" fill="#8d5c2c"/>
+<rect x="971.50" y="286.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="971.50" y="324.0" width="30.50" height="33" rx="6" fill="#d68d40"/>
+<rect x="1007.00" y="96.0" width="30.50" height="33" rx="6" fill="#8d5c2c"/>
+<rect x="1007.00" y="134.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="1007.00" y="172.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="1007.00" y="210.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="1007.00" y="248.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="1007.00" y="286.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="1007.00" y="324.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="1042.50" y="96.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="1042.50" y="134.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="1042.50" y="172.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="1042.50" y="210.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="1042.50" y="248.0" width="30.50" height="33" rx="6" fill="#8d5c2c"/>
+<rect x="1042.50" y="286.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="1042.50" y="324.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="1078.00" y="96.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="1078.00" y="134.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="1078.00" y="172.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="1078.00" y="210.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="1078.00" y="248.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="1078.00" y="286.0" width="30.50" height="33" rx="6" fill="#231d17"/>
+<rect x="1078.00" y="324.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="1113.50" y="96.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="1113.50" y="134.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="1113.50" y="172.0" width="30.50" height="33" rx="6" fill="#8d5c2c"/>
+<rect x="1113.50" y="210.0" width="30.50" height="33" rx="6" fill="#4d3621"/>
+<rect x="507.00" y="131.0" width="36.50" height="39" rx="8" fill="none" stroke="#ffd393" stroke-width="2" filter="url(#glow)"/>
+<text x="56" y="399" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#8b7a65">joined 20 Jun 2026</text>
+<text x="986" y="399" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#8b7a65" text-anchor="end">less</text>
+<rect x="994" y="386" width="17" height="17" rx="4" fill="#231d17"/>
+<rect x="1016" y="386" width="17" height="17" rx="4" fill="#4d3621"/>
+<rect x="1038" y="386" width="17" height="17" rx="4" fill="#8d5c2c"/>
+<rect x="1060" y="386" width="17" height="17" rx="4" fill="#d68d40"/>
+<rect x="1082" y="386" width="17" height="17" rx="4" fill="#ffc77d"/>
+<text x="1108" y="399" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#8b7a65">more</text>
 </svg>

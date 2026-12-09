@@ -1,107 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 452" width="1200" height="452" role="img" aria-label="Language map: 2.2 MB of source across 13 languages">
-<defs><linearGradient id="bgG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7f3ea"/><stop offset="1" stop-color="#ebe6d9"/></linearGradient><pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#d6cfbd"/></pattern><linearGradient id="accG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b23c0c"/><stop offset="1" stop-color="#e0702f"/></linearGradient><linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.26"/><stop offset="0.5" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient><pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="1.6" height="9" fill="#cdc6b4"/></pattern><radialGradient id="halo"><stop offset="0" stop-color="#b23c0c" stop-opacity="0.10"/><stop offset="1" stop-color="#b23c0c" stop-opacity="0"/></radialGradient><filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="1.0" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><clipPath id="barClip"><rect x="56" y="108" width="1088" height="56" rx="12"/></clipPath></defs>
-<rect width="1200" height="452" rx="18" fill="url(#bgG)"/>
-<rect width="1200" height="452" rx="18" fill="url(#dots)" opacity="0.6"/>
-<rect x="0.75" y="0.75" width="1198.5" height="450.5" rx="17.2" fill="none" stroke="#cdc6b4" stroke-width="1.5"/>
-<rect x="56" y="43" width="9" height="9" rx="2.5" fill="url(#accG)"/>
-<text x="74" y="52" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#b23c0c" letter-spacing="1.4">language map</text>
-<text x="1144" y="52" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#726a58" letter-spacing="0.6" text-anchor="end">2.2 MB of source · 13 languages</text>
-<text x="56" y="96" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#726a58">0x000000</text>
-<text x="1144" y="96" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#726a58" text-anchor="end">0x237F3D</text>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 306" width="1200" height="306" role="img" aria-label="Languages: 2.2 MB of source across 13 languages">
+<defs><linearGradient id="bgG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#faf5ec"/><stop offset="1" stop-color="#efe5d5"/></linearGradient><linearGradient id="amberG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c0661c"/><stop offset="1" stop-color="#e39a4a"/></linearGradient><filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter><filter id="soft" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="14"/></filter><filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="1.0" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="1.4" height="8" fill="#ddd0bc"/></pattern><clipPath id="barClip"><rect x="56" y="78" width="1088" height="18" rx="9"/></clipPath></defs>
+<rect width="1200" height="306" rx="20" fill="url(#bgG)"/>
+<rect width="1200" height="306" rx="20" filter="url(#grain)" opacity="0.05"/>
+<rect x="0.75" y="0.75" width="1198.5" height="304.5" rx="19.2" fill="none" stroke="#ddd0bc" stroke-width="1.5"/>
+<circle cx="60" cy="43" r="4" fill="#c0661c"/>
+<text x="74" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1e1813">languages</text>
+<text x="1144" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#8a7661" text-anchor="end">2.2 MB of code  ·  13 languages</text>
 <g clip-path="url(#barClip)">
-<rect x="56.00" y="108" width="277.73" height="56" fill="#8f2f06"/>
-<rect x="333.23" y="108" width="181.56" height="56" fill="#b23c0c"/>
-<rect x="333.23" y="108" width="1.5" height="56" fill="#f2eee4"/>
-<rect x="514.29" y="108" width="134.59" height="56" fill="#c76a22"/>
-<rect x="514.29" y="108" width="1.5" height="56" fill="#f2eee4"/>
-<rect x="648.38" y="108" width="126.21" height="56" fill="#d69a52"/>
-<rect x="648.38" y="108" width="1.5" height="56" fill="#f2eee4"/>
-<rect x="774.10" y="108" width="119.08" height="56" fill="#c2ab80"/>
-<rect x="774.10" y="108" width="1.5" height="56" fill="#f2eee4"/>
-<rect x="892.68" y="108" width="72.30" height="56" fill="#a89e86"/>
-<rect x="892.68" y="108" width="1.5" height="56" fill="#f2eee4"/>
-<rect x="964.48" y="108" width="52.00" height="56" fill="#b8b09c"/>
-<rect x="964.48" y="108" width="1.5" height="56" fill="#f2eee4"/>
-<rect x="1015.99" y="108" width="41.61" height="56" fill="#b8b09c"/>
-<rect x="1015.99" y="108" width="1.5" height="56" fill="#f2eee4"/>
-<rect x="1057.10" y="108" width="32.89" height="56" fill="#b8b09c"/>
-<rect x="1057.10" y="108" width="1.5" height="56" fill="#f2eee4"/>
-<rect x="1089.49" y="108" width="23.48" height="56" fill="#b8b09c"/>
-<rect x="1089.49" y="108" width="1.5" height="56" fill="#f2eee4"/>
-<rect x="1112.47" y="108" width="21.83" height="56" fill="#b8b09c"/>
-<rect x="1112.47" y="108" width="1.5" height="56" fill="#f2eee4"/>
-<rect x="1133.80" y="108" width="9.89" height="56" fill="#b8b09c"/>
-<rect x="1133.80" y="108" width="1.5" height="56" fill="#f2eee4"/>
-<rect x="1143.19" y="108" width="1.31" height="56" fill="#b8b09c"/>
-<rect x="1143.19" y="108" width="1.5" height="56" fill="#f2eee4"/>
-<rect x="56" y="108" width="1088" height="56" fill="url(#sheen)"/>
+<rect x="56.00" y="78" width="277.73" height="18" fill="#b5601b"/>
+<rect x="333.23" y="78" width="181.56" height="18" fill="#d68a42"/>
+<rect x="332.23" y="78" width="2" height="18" fill="#f6efe4"/>
+<rect x="514.29" y="78" width="134.59" height="18" fill="#a57c51"/>
+<rect x="513.29" y="78" width="2" height="18" fill="#f6efe4"/>
+<rect x="648.38" y="78" width="126.21" height="18" fill="#887752"/>
+<rect x="647.38" y="78" width="2" height="18" fill="#f6efe4"/>
+<rect x="774.10" y="78" width="119.08" height="18" fill="#6d6b48"/>
+<rect x="773.10" y="78" width="2" height="18" fill="#f6efe4"/>
+<rect x="892.68" y="78" width="72.30" height="18" fill="#a09282"/>
+<rect x="891.68" y="78" width="2" height="18" fill="#f6efe4"/>
+<rect x="964.48" y="78" width="52.00" height="18" fill="#bfb2a0"/>
+<rect x="963.48" y="78" width="2" height="18" fill="#f6efe4"/>
+<rect x="1015.99" y="78" width="41.61" height="18" fill="#bfb2a0"/>
+<rect x="1014.99" y="78" width="2" height="18" fill="#f6efe4"/>
+<rect x="1057.10" y="78" width="32.89" height="18" fill="#bfb2a0"/>
+<rect x="1056.10" y="78" width="2" height="18" fill="#f6efe4"/>
+<rect x="1089.49" y="78" width="23.48" height="18" fill="#bfb2a0"/>
+<rect x="1088.49" y="78" width="2" height="18" fill="#f6efe4"/>
+<rect x="1112.47" y="78" width="21.83" height="18" fill="#bfb2a0"/>
+<rect x="1111.47" y="78" width="2" height="18" fill="#f6efe4"/>
+<rect x="1133.80" y="78" width="9.89" height="18" fill="#bfb2a0"/>
+<rect x="1132.80" y="78" width="2" height="18" fill="#f6efe4"/>
+<rect x="1143.19" y="78" width="1.31" height="18" fill="#bfb2a0"/>
+<rect x="1142.19" y="78" width="2" height="18" fill="#f6efe4"/>
 </g>
-<text x="70.00" y="133" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="600" fill="#f2eee4" letter-spacing="0.4">TypeScript</text>
-<text x="70.00" y="151" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#f2eee4" opacity="0.8">25.5%</text>
-<text x="347.23" y="133" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="600" fill="#f2eee4" letter-spacing="0.4">JavaScript</text>
-<text x="347.23" y="151" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#f2eee4" opacity="0.8">16.6%</text>
-<text x="528.29" y="133" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="600" fill="#14110c" letter-spacing="0.4">Rust</text>
-<text x="528.29" y="151" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#14110c" opacity="0.8">12.3%</text>
-<text x="662.38" y="133" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="600" fill="#14110c" letter-spacing="0.4">HTML</text>
-<text x="662.38" y="151" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#14110c" opacity="0.8">11.6%</text>
-<text x="788.10" y="133" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="600" fill="#14110c" letter-spacing="0.4">Python</text>
-<text x="788.10" y="151" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#14110c" opacity="0.8">10.9%</text>
-<rect x="56" y="108" width="1088" height="56" rx="12" fill="none" stroke="#cdc6b4"/>
-<g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#726a58" letter-spacing="1.3">
-<text x="56" y="208">LANGUAGE</text>
-<text x="256" y="208">START</text>
-<text x="386" y="208">SIZE</text>
-<text x="516" y="208">BYTES</text>
-<text x="646" y="208">SHARE</text>
-</g>
-<rect x="56.0" y="218.0" width="1088.0" height="1" fill="#cdc6b4"/>
-<rect x="56" y="236" width="12" height="12" rx="3.5" fill="#8f2f06"/>
-<text x="78" y="246" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#14110c">TypeScript</text>
-<text x="256" y="246" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#726a58">0x000000</text>
-<text x="386" y="246" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#14110c">579 KB</text>
-<text x="516" y="246" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#726a58" style="font-variant-numeric:tabular-nums">592774</text>
-<text x="646" y="246" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#4b4539">25.5%</text>
-<rect x="716" y="238" width="428" height="8" rx="4" fill="#dfd9c9"/>
-<rect x="716" y="238" width="428.0" height="8" rx="4" fill="#8f2f06"/>
-<rect x="56" y="266" width="12" height="12" rx="3.5" fill="#b23c0c"/>
-<text x="78" y="276" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#14110c">JavaScript</text>
-<text x="256" y="276" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#726a58">0x090B86</text>
-<text x="386" y="276" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#14110c">378 KB</text>
-<text x="516" y="276" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#726a58" style="font-variant-numeric:tabular-nums">387135</text>
-<text x="646" y="276" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#4b4539">16.6%</text>
-<rect x="716" y="268" width="428" height="8" rx="4" fill="#dfd9c9"/>
-<rect x="716" y="268" width="279.5" height="8" rx="4" fill="#b23c0c"/>
-<rect x="56" y="296" width="12" height="12" rx="3.5" fill="#c76a22"/>
-<text x="78" y="306" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#14110c">Rust</text>
-<text x="256" y="306" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#726a58">0x0EF3C5</text>
-<text x="386" y="306" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#14110c">280 KB</text>
-<text x="516" y="306" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#726a58" style="font-variant-numeric:tabular-nums">286710</text>
-<text x="646" y="306" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#4b4539">12.3%</text>
-<rect x="716" y="298" width="428" height="8" rx="4" fill="#dfd9c9"/>
-<rect x="716" y="298" width="207.0" height="8" rx="4" fill="#c76a22"/>
-<rect x="56" y="326" width="12" height="12" rx="3.5" fill="#d69a52"/>
-<text x="78" y="336" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#14110c">HTML</text>
-<text x="256" y="336" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#726a58">0x1353BB</text>
-<text x="386" y="336" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#14110c">262 KB</text>
-<text x="516" y="336" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#726a58" style="font-variant-numeric:tabular-nums">268797</text>
-<text x="646" y="336" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#4b4539">11.6%</text>
-<rect x="716" y="328" width="428" height="8" rx="4" fill="#dfd9c9"/>
-<rect x="716" y="328" width="194.1" height="8" rx="4" fill="#d69a52"/>
-<rect x="56" y="356" width="12" height="12" rx="3.5" fill="#c2ab80"/>
-<text x="78" y="366" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#14110c">Python</text>
-<text x="256" y="366" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#726a58">0x176DB8</text>
-<text x="386" y="366" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#14110c">248 KB</text>
-<text x="516" y="366" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#726a58" style="font-variant-numeric:tabular-nums">253552</text>
-<text x="646" y="366" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#4b4539">10.9%</text>
-<rect x="716" y="358" width="428" height="8" rx="4" fill="#dfd9c9"/>
-<rect x="716" y="358" width="183.1" height="8" rx="4" fill="#c2ab80"/>
-<rect x="56" y="386" width="12" height="12" rx="3.5" fill="#a89e86"/>
-<text x="78" y="396" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#14110c">PHP</text>
-<text x="256" y="396" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#726a58">0x1B4C28</text>
-<text x="386" y="396" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#14110c">150 KB</text>
-<text x="516" y="396" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#726a58" style="font-variant-numeric:tabular-nums">153526</text>
-<text x="646" y="396" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#4b4539">6.6%</text>
-<rect x="716" y="388" width="428" height="8" rx="4" fill="#dfd9c9"/>
-<rect x="716" y="388" width="110.9" height="8" rx="4" fill="#a89e86"/>
-<text x="56" y="422" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#726a58">+ Kotlin 108 KB, CSS 86 KB, Pawn 68 KB, PowerShell 48 KB, Java 45 KB, Shell 20 KB, Dockerfile 2 KB</text>
+<circle cx="62.0" cy="139" r="6" fill="#b5601b"/>
+<text x="78.0" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1e1813">TypeScript</text>
+<text x="206.0" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8a7661">579 KB</text>
+<rect x="276.0" y="136" width="230.0" height="6" rx="3" fill="#e8dece"/>
+<rect x="276.0" y="136" width="230.0" height="6" rx="3" fill="#b5601b"/>
+<text x="576.0" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" fill="#5b4b3b" text-anchor="end" style="font-variant-numeric:tabular-nums">25.5%</text>
+<circle cx="62.0" cy="179" r="6" fill="#d68a42"/>
+<text x="78.0" y="184" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1e1813">JavaScript</text>
+<text x="206.0" y="184" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8a7661">378 KB</text>
+<rect x="276.0" y="176" width="230.0" height="6" rx="3" fill="#e8dece"/>
+<rect x="276.0" y="176" width="150.2" height="6" rx="3" fill="#d68a42"/>
+<text x="576.0" y="184" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" fill="#5b4b3b" text-anchor="end" style="font-variant-numeric:tabular-nums">16.6%</text>
+<circle cx="62.0" cy="219" r="6" fill="#a57c51"/>
+<text x="78.0" y="224" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1e1813">Rust</text>
+<text x="206.0" y="224" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8a7661">280 KB</text>
+<rect x="276.0" y="216" width="230.0" height="6" rx="3" fill="#e8dece"/>
+<rect x="276.0" y="216" width="111.2" height="6" rx="3" fill="#a57c51"/>
+<text x="576.0" y="224" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" fill="#5b4b3b" text-anchor="end" style="font-variant-numeric:tabular-nums">12.3%</text>
+<circle cx="630.0" cy="139" r="6" fill="#887752"/>
+<text x="646.0" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1e1813">HTML</text>
+<text x="774.0" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8a7661">262 KB</text>
+<rect x="844.0" y="136" width="230.0" height="6" rx="3" fill="#e8dece"/>
+<rect x="844.0" y="136" width="104.3" height="6" rx="3" fill="#887752"/>
+<text x="1144.0" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" fill="#5b4b3b" text-anchor="end" style="font-variant-numeric:tabular-nums">11.6%</text>
+<circle cx="630.0" cy="179" r="6" fill="#6d6b48"/>
+<text x="646.0" y="184" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1e1813">Python</text>
+<text x="774.0" y="184" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8a7661">248 KB</text>
+<rect x="844.0" y="176" width="230.0" height="6" rx="3" fill="#e8dece"/>
+<rect x="844.0" y="176" width="98.4" height="6" rx="3" fill="#6d6b48"/>
+<text x="1144.0" y="184" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" fill="#5b4b3b" text-anchor="end" style="font-variant-numeric:tabular-nums">10.9%</text>
+<circle cx="630.0" cy="219" r="6" fill="#a09282"/>
+<text x="646.0" y="224" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1e1813">PHP</text>
+<text x="774.0" y="224" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8a7661">150 KB</text>
+<rect x="844.0" y="216" width="230.0" height="6" rx="3" fill="#e8dece"/>
+<rect x="844.0" y="216" width="59.6" height="6" rx="3" fill="#a09282"/>
+<text x="1144.0" y="224" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" fill="#5b4b3b" text-anchor="end" style="font-variant-numeric:tabular-nums">6.6%</text>
+<text x="56" y="282" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#8a7661">also  Kotlin 108 KB  ·  CSS 86 KB  ·  Pawn 68 KB  ·  PowerShell 48 KB  ·  Java 45 KB  ·  Shell 20 KB  ·  Dockerfile 2 KB</text>
 </svg>

@@ -23,14 +23,14 @@ JavaScript, anything with data in it gets Python.
 <!--fig-fields-->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/fields-dark.svg">
-  <img alt="Activity as a struct: contributions, commits, repositories, busiest day and the date the account opened." src="assets/fields-light.svg" width="100%">
+  <img alt="Activity: contributions, commits, repositories and best day." src="assets/fields-light.svg" width="100%">
 </picture>
 <!--/fig-fields-->
 
 <!--fig-calendar-->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/calendar-dark.svg">
-  <img alt="The contribution year as a hexdump — one byte per day, the value is that day's commit count." src="assets/calendar-light.svg" width="100%">
+  <img alt="Contribution calendar since the account opened, with the weeks before it folded into one band." src="assets/calendar-light.svg" width="100%">
 </picture>
 <!--/fig-calendar-->
 
@@ -297,14 +297,14 @@ One key drinks an Ominous Bottle from anywhere in your inventory and puts your h
 <!--fig-segments-->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/segments-dark.svg">
-  <img alt="Every public project as a segment on one time axis, from the day its repository was created to its last push." src="assets/segments-light.svg" width="100%">
+  <img alt="Every public project on one timeline, from the day its repository was created to its last push." src="assets/segments-light.svg" width="100%">
 </picture>
 <!--/fig-segments-->
 
 <!--fig-langs-->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/langs-dark.svg">
-  <img alt="Languages as a memory map, sized by the bytes of source GitHub reports for each one." src="assets/langs-light.svg" width="100%">
+  <img alt="Languages by bytes of source GitHub reports for each one." src="assets/langs-light.svg" width="100%">
 </picture>
 <!--/fig-langs-->
 
@@ -320,7 +320,7 @@ is a sales pitch.
   project there is a single fork and not one issue, which is what it looks like
   when people like the README and never run the thing. I have not done the work
   of getting any of this in front of someone who would.
-- **The language split is lopsided.** Look at the map above: Python is most of my
+- **The language split is lopsided.** Look at the language chart above: Python is most of my
   public source and Rust is most of the rest. I describe myself as writing three
   languages; the bytes describe someone who reaches for Python first.
 - **Test coverage is thin.** `shortlink-bypass` has CI and a validated gateway
@@ -352,12 +352,11 @@ GitHub GraphQL API, on a schedule and on every push
 [in Actions](.github/workflows/refresh.yml). No badge service, nothing hand-typed,
 no number that can quietly go stale.
 
-The figures are not decoration with data poured in. The language map's addresses
-are the real byte counts GitHub reports per language. The calendar is a hexdump
-where each byte is that day's commit count, so it reads as a heat map from a
-distance and as data up close. The wordmark is drawn as paths rather than set in a
-font, because no webfont survives GitHub's SVG sanitiser and the closest installed
-face would have been a worse answer than drawing six letters.
+The look is taken from my profile photo — a car at night, a streetlight, lights
+out of focus behind glass — so the page reads as one thing rather than a stack of
+widgets. The photo itself is fetched on every run and embedded in the header, so
+changing it on GitHub changes the page. The wordmark is drawn as paths rather than
+set in a font, because no webfont survives GitHub's SVG sanitiser.
 
 Each figure is written twice, once per theme, and paired in a `<picture>`, so a
 reader on GitHub's light theme is not handed a black slab.

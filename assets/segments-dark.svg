@@ -1,104 +1,95 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 668" width="1200" height="668" role="img" aria-label="Segment map: 19 projects between 2026-06-30 and 2026-11-25">
-<defs><linearGradient id="bgG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#151a22"/><stop offset="1" stop-color="#0c0f13"/></linearGradient><pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#1f252e"/></pattern><linearGradient id="accG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff7038"/><stop offset="1" stop-color="#ffb36b"/></linearGradient><linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.26"/><stop offset="0.5" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient><pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="1.6" height="9" fill="#2a303a"/></pattern><radialGradient id="halo"><stop offset="0" stop-color="#ff7038" stop-opacity="0.20"/><stop offset="1" stop-color="#ff7038" stop-opacity="0"/></radialGradient><filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="4.0" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
-<rect width="1200" height="668" rx="18" fill="url(#bgG)"/>
-<rect width="1200" height="668" rx="18" fill="url(#dots)" opacity="0.6"/>
-<rect x="0.75" y="0.75" width="1198.5" height="666.5" rx="17.2" fill="none" stroke="#2a303a" stroke-width="1.5"/>
-<rect x="56" y="43" width="9" height="9" rx="2.5" fill="url(#accG)"/>
-<text x="74" y="52" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#ff7038" letter-spacing="1.4">segment map</text>
-<text x="1144" y="52" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#8a8172" letter-spacing="0.6" text-anchor="end">30 Jun → 25 Nov · 148 days</text>
-<rect x="44" y="107" width="1112" height="26" rx="7" fill="#171b21" opacity="0.75"/>
-<rect x="44" y="159" width="1112" height="26" rx="7" fill="#171b21" opacity="0.75"/>
-<rect x="44" y="211" width="1112" height="26" rx="7" fill="#171b21" opacity="0.75"/>
-<rect x="44" y="263" width="1112" height="26" rx="7" fill="#171b21" opacity="0.75"/>
-<rect x="44" y="315" width="1112" height="26" rx="7" fill="#171b21" opacity="0.75"/>
-<rect x="44" y="367" width="1112" height="26" rx="7" fill="#171b21" opacity="0.75"/>
-<rect x="44" y="419" width="1112" height="26" rx="7" fill="#171b21" opacity="0.75"/>
-<rect x="44" y="471" width="1112" height="26" rx="7" fill="#171b21" opacity="0.75"/>
-<rect x="44" y="523" width="1112" height="26" rx="7" fill="#171b21" opacity="0.75"/>
-<rect x="44" y="575" width="1112" height="26" rx="7" fill="#171b21" opacity="0.75"/>
-<path d="M271.8 90 v514" stroke="#2a303a" stroke-dasharray="2 4"/>
-<text x="276.3" y="82" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8a8172" letter-spacing="1">Jul</text>
-<path d="M435.6 90 v514" stroke="#2a303a" stroke-dasharray="2 4"/>
-<text x="440.1" y="82" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8a8172" letter-spacing="1">Aug</text>
-<path d="M599.4 90 v514" stroke="#2a303a" stroke-dasharray="2 4"/>
-<text x="603.9" y="82" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8a8172" letter-spacing="1">Sep</text>
-<path d="M757.9 90 v514" stroke="#2a303a" stroke-dasharray="2 4"/>
-<text x="762.4" y="82" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8a8172" letter-spacing="1">Oct</text>
-<path d="M921.7 90 v514" stroke="#2a303a" stroke-dasharray="2 4"/>
-<text x="926.2" y="82" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8a8172" letter-spacing="1">Nov</text>
-<text x="56" y="124" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">shortlink-bypass</text>
-<rect x="266.0" y="114" width="264.2" height="12" rx="6" fill="#7d735b"/>
-<rect x="266.0" y="114" width="264.2" height="12" rx="6" fill="url(#sheen)"/>
-<circle cx="524.2" cy="120" r="4" fill="#101318" stroke="#7d735b" stroke-width="2"/>
-<text x="1144" y="124" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end" style="font-variant-numeric:tabular-nums">50 d</text>
-<text x="56" y="150" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">comic-translator</text>
-<rect x="266.0" y="140" width="264.2" height="12" rx="6" fill="#7d735b"/>
-<rect x="266.0" y="140" width="264.2" height="12" rx="6" fill="url(#sheen)"/>
-<circle cx="524.2" cy="146" r="4" fill="#101318" stroke="#7d735b" stroke-width="2"/>
-<text x="1144" y="150" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end" style="font-variant-numeric:tabular-nums">50 d</text>
-<text x="56" y="176" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">valorant-fandom</text>
-<rect x="318.8" y="166" width="211.4" height="12" rx="6" fill="#a67a48"/>
-<rect x="318.8" y="166" width="211.4" height="12" rx="6" fill="url(#sheen)"/>
-<circle cx="524.2" cy="172" r="4" fill="#101318" stroke="#a67a48" stroke-width="2"/>
-<text x="1144" y="176" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end" style="font-variant-numeric:tabular-nums">40 d</text>
-<text x="56" y="202" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">agent-setup</text>
-<rect x="366.4" y="192" width="163.8" height="12" rx="6" fill="#4a4740"/>
-<rect x="366.4" y="192" width="163.8" height="12" rx="6" fill="url(#sheen)"/>
-<circle cx="524.2" cy="198" r="4" fill="#101318" stroke="#4a4740" stroke-width="2"/>
-<text x="1144" y="202" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end" style="font-variant-numeric:tabular-nums">31 d</text>
-<text x="56" y="228" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">cloudflare-temp-sms</text>
-<rect x="371.7" y="218" width="158.5" height="12" rx="6" fill="#f46c30"/>
-<rect x="371.7" y="218" width="158.5" height="12" rx="6" fill="url(#sheen)"/>
-<circle cx="524.2" cy="224" r="4" fill="#101318" stroke="#f46c30" stroke-width="2"/>
-<text x="1144" y="228" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end" style="font-variant-numeric:tabular-nums">30 d</text>
-<text x="56" y="254" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">aterkeep</text>
-<rect x="477.4" y="244" width="428.0" height="12" rx="6" fill="#cf7833"/>
-<rect x="477.4" y="244" width="428.0" height="12" rx="6" fill="url(#sheen)"/>
-<circle cx="899.3" cy="250" r="4" fill="#101318" stroke="#cf7833" stroke-width="2"/>
-<text x="1144" y="254" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end" style="font-variant-numeric:tabular-nums">81 d</text>
-<text x="56" y="280" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">auto-ominous</text>
-<rect x="487.9" y="270" width="42.3" height="12" rx="6" fill="#4a4740"/>
-<rect x="487.9" y="270" width="42.3" height="12" rx="6" fill="url(#sheen)"/>
-<circle cx="524.2" cy="276" r="4" fill="#101318" stroke="#4a4740" stroke-width="2"/>
-<text x="1144" y="280" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end" style="font-variant-numeric:tabular-nums">8 d</text>
-<text x="56" y="306" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">reread</text>
-<circle cx="537.5" cy="302" r="5" fill="#cf7833"/>
-<text x="1144" y="306" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end" style="font-variant-numeric:tabular-nums">same day</text>
-<text x="56" y="332" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">curfew</text>
-<circle cx="537.5" cy="328" r="5" fill="#cf7833"/>
-<text x="1144" y="332" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end" style="font-variant-numeric:tabular-nums">same day</text>
-<text x="56" y="358" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">kablo</text>
-<circle cx="548.0" cy="354" r="5" fill="#4a4740"/>
-<text x="1144" y="358" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end" style="font-variant-numeric:tabular-nums">same day</text>
-<text x="56" y="384" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">nimbus-cloud-gaming</text>
-<circle cx="590.3" cy="380" r="5" fill="#a67a48"/>
-<text x="1144" y="384" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end" style="font-variant-numeric:tabular-nums">same day</text>
-<text x="56" y="410" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">claude-desktop-glm</text>
-<circle cx="600.9" cy="406" r="5" fill="#4a4740"/>
-<text x="1144" y="410" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end" style="font-variant-numeric:tabular-nums">same day</text>
-<text x="56" y="436" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">astor-web</text>
-<circle cx="611.4" cy="432" r="5" fill="#ff8a52"/>
-<text x="1144" y="436" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end" style="font-variant-numeric:tabular-nums">same day</text>
-<text x="56" y="462" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">netportal</text>
-<circle cx="632.6" cy="458" r="5" fill="#a67a48"/>
-<text x="1144" y="462" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end" style="font-variant-numeric:tabular-nums">same day</text>
-<text x="56" y="488" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">kaesra</text>
-<circle cx="770.0" cy="484" r="5" fill="#5f5a4b"/>
-<text x="1144" y="488" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end" style="font-variant-numeric:tabular-nums">same day</text>
-<text x="56" y="514" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">claude-custom-models</text>
-<circle cx="775.2" cy="510" r="5" fill="#f46c30"/>
-<text x="1144" y="514" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end" style="font-variant-numeric:tabular-nums">same day</text>
-<text x="56" y="540" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">uwu-assets</text>
-<rect x="968.7" y="530" width="26.4" height="12" rx="6" fill="#4a4740"/>
-<rect x="968.7" y="530" width="26.4" height="12" rx="6" fill="url(#sheen)"/>
-<circle cx="989.2" cy="536" r="4" fill="#101318" stroke="#4a4740" stroke-width="2"/>
-<text x="1144" y="540" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end" style="font-variant-numeric:tabular-nums">5 d</text>
-<text x="56" y="566" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">qwen2api</text>
-<circle cx="1002.4" cy="562" r="5" fill="#f46c30"/>
-<text x="1144" y="566" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end" style="font-variant-numeric:tabular-nums">same day</text>
-<text x="56" y="592" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a9a294">chromium-oscrypt-notes</text>
-<circle cx="1050.0" cy="588" r="5" fill="#7d735b"/>
-<text x="1144" y="592" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a8172" text-anchor="end" style="font-variant-numeric:tabular-nums">same day</text>
-<rect x="266.0" y="606.0" width="782.0" height="1" fill="#2a303a"/>
-<text x="56" y="642" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8a8172">bar length is how long the repository stayed open, not effort inside it · colour is the primary language, matching the map below</text>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 690" width="1200" height="690" role="img" aria-label="Timeline: 19 projects between 2026-06-30 and 2026-11-25">
+<defs><linearGradient id="bgG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a1510"/><stop offset="1" stop-color="#0b0907"/></linearGradient><linearGradient id="amberG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f2a24e"/><stop offset="1" stop-color="#ffd393"/></linearGradient><filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter><filter id="soft" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="14"/></filter><filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="4.0" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="1.4" height="8" fill="#2e261d"/></pattern></defs>
+<rect width="1200" height="690" rx="20" fill="url(#bgG)"/>
+<rect width="1200" height="690" rx="20" filter="url(#grain)" opacity="0.09"/>
+<rect x="0.75" y="0.75" width="1198.5" height="688.5" rx="19.2" fill="none" stroke="#2e261d" stroke-width="1.5"/>
+<circle cx="60" cy="43" r="4" fill="#f2a24e" filter="url(#glow)"/>
+<text x="74" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#f3e9da">projects over time</text>
+<text x="1144" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#8b7a65" text-anchor="end">30 Jun → 25 Nov 2026</text>
+<rect x="44" y="100" width="1112" height="28" rx="8" fill="#1c1712" opacity="0.6"/>
+<rect x="44" y="156" width="1112" height="28" rx="8" fill="#1c1712" opacity="0.6"/>
+<rect x="44" y="212" width="1112" height="28" rx="8" fill="#1c1712" opacity="0.6"/>
+<rect x="44" y="268" width="1112" height="28" rx="8" fill="#1c1712" opacity="0.6"/>
+<rect x="44" y="324" width="1112" height="28" rx="8" fill="#1c1712" opacity="0.6"/>
+<rect x="44" y="380" width="1112" height="28" rx="8" fill="#1c1712" opacity="0.6"/>
+<rect x="44" y="436" width="1112" height="28" rx="8" fill="#1c1712" opacity="0.6"/>
+<rect x="44" y="492" width="1112" height="28" rx="8" fill="#1c1712" opacity="0.6"/>
+<rect x="44" y="548" width="1112" height="28" rx="8" fill="#1c1712" opacity="0.6"/>
+<rect x="44" y="604" width="1112" height="28" rx="8" fill="#1c1712" opacity="0.6"/>
+<path d="M281.8 94 v538" stroke="#2e261d" stroke-dasharray="2 5"/>
+<text x="287.3" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#8b7a65">Jul</text>
+<path d="M444.7 94 v538" stroke="#2e261d" stroke-dasharray="2 5"/>
+<text x="450.2" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#8b7a65">Aug</text>
+<path d="M607.7 94 v538" stroke="#2e261d" stroke-dasharray="2 5"/>
+<text x="613.2" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#8b7a65">Sep</text>
+<path d="M765.4 94 v538" stroke="#2e261d" stroke-dasharray="2 5"/>
+<text x="770.9" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#8b7a65">Oct</text>
+<path d="M928.3 94 v538" stroke="#2e261d" stroke-dasharray="2 5"/>
+<text x="933.8" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#8b7a65">Nov</text>
+<text x="56" y="119.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#c2b29c">shortlink-bypass</text>
+<rect x="276.0" y="109.0" width="262.8" height="10" rx="5" fill="#757049"/>
+<circle cx="533.8" cy="114.0" r="6" fill="#757049" filter="url(#glow)"/>
+<text x="1144" y="118.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8b7a65" text-anchor="end">50 days</text>
+<text x="56" y="147.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#c2b29c">comic-translator</text>
+<rect x="276.0" y="137.0" width="262.8" height="10" rx="5" fill="#757049"/>
+<circle cx="533.8" cy="142.0" r="6" fill="#757049" filter="url(#glow)"/>
+<text x="1144" y="146.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8b7a65" text-anchor="end">50 days</text>
+<text x="56" y="175.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#c2b29c">valorant-fandom</text>
+<rect x="328.6" y="165.0" width="210.3" height="10" rx="5" fill="#948058"/>
+<circle cx="533.8" cy="170.0" r="6" fill="#948058" filter="url(#glow)"/>
+<text x="1144" y="174.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8b7a65" text-anchor="end">40 days</text>
+<text x="56" y="203.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#c2b29c">agent-setup</text>
+<rect x="375.9" y="193.0" width="163.0" height="10" rx="5" fill="#4a4239"/>
+<circle cx="533.8" cy="198.0" r="6" fill="#4a4239" filter="url(#glow)"/>
+<text x="1144" y="202.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8b7a65" text-anchor="end">31 days</text>
+<text x="56" y="231.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#c2b29c">cloudflare-temp-sms</text>
+<rect x="381.1" y="221.0" width="157.7" height="10" rx="5" fill="#e0883a"/>
+<circle cx="533.8" cy="226.0" r="6" fill="#e0883a" filter="url(#glow)"/>
+<text x="1144" y="230.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8b7a65" text-anchor="end">30 days</text>
+<text x="56" y="259.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#c2b29c">aterkeep</text>
+<rect x="486.3" y="249.0" width="425.8" height="10" rx="5" fill="#b98650"/>
+<circle cx="907.1" cy="254.0" r="6" fill="#b98650" filter="url(#glow)"/>
+<text x="1144" y="258.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8b7a65" text-anchor="end">81 days</text>
+<text x="56" y="287.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#c2b29c">auto-ominous</text>
+<rect x="496.8" y="277.0" width="42.1" height="10" rx="5" fill="#4a4239"/>
+<circle cx="533.8" cy="282.0" r="6" fill="#4a4239" filter="url(#glow)"/>
+<text x="1144" y="286.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8b7a65" text-anchor="end">8 days</text>
+<text x="56" y="315.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#c2b29c">reread</text>
+<circle cx="547.1" cy="310.0" r="5.5" fill="#b98650"/>
+<text x="1144" y="314.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8b7a65" text-anchor="end">one day</text>
+<text x="56" y="343.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#c2b29c">curfew</text>
+<circle cx="547.1" cy="338.0" r="5.5" fill="#b98650"/>
+<text x="1144" y="342.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8b7a65" text-anchor="end">one day</text>
+<text x="56" y="371.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#c2b29c">kablo</text>
+<circle cx="557.6" cy="366.0" r="5.5" fill="#4a4239"/>
+<text x="1144" y="370.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8b7a65" text-anchor="end">one day</text>
+<text x="56" y="399.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#c2b29c">nimbus-cloud-gaming</text>
+<circle cx="599.7" cy="394.0" r="5.5" fill="#948058"/>
+<text x="1144" y="398.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8b7a65" text-anchor="end">one day</text>
+<text x="56" y="427.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#c2b29c">claude-desktop-glm</text>
+<circle cx="610.2" cy="422.0" r="5.5" fill="#4a4239"/>
+<text x="1144" y="426.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8b7a65" text-anchor="end">one day</text>
+<text x="56" y="455.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#c2b29c">astor-web</text>
+<circle cx="620.7" cy="450.0" r="5.5" fill="#ffb866"/>
+<text x="1144" y="454.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8b7a65" text-anchor="end">one day</text>
+<text x="56" y="483.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#c2b29c">netportal</text>
+<circle cx="641.7" cy="478.0" r="5.5" fill="#948058"/>
+<text x="1144" y="482.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8b7a65" text-anchor="end">one day</text>
+<text x="56" y="511.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#c2b29c">kaesra</text>
+<circle cx="778.4" cy="506.0" r="5.5" fill="#5e554a"/>
+<text x="1144" y="510.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8b7a65" text-anchor="end">one day</text>
+<text x="56" y="539.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#c2b29c">claude-custom-models</text>
+<circle cx="783.6" cy="534.0" r="5.5" fill="#e0883a"/>
+<text x="1144" y="538.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8b7a65" text-anchor="end">one day</text>
+<text x="56" y="567.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#c2b29c">uwu-assets</text>
+<rect x="975.1" y="557.0" width="26.3" height="10" rx="5" fill="#4a4239"/>
+<circle cx="996.4" cy="562.0" r="6" fill="#4a4239" filter="url(#glow)"/>
+<text x="1144" y="566.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8b7a65" text-anchor="end">5 days</text>
+<text x="56" y="595.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#c2b29c">qwen2api</text>
+<circle cx="1009.7" cy="590.0" r="5.5" fill="#e0883a"/>
+<text x="1144" y="594.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8b7a65" text-anchor="end">one day</text>
+<text x="56" y="623.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#c2b29c">chromium-oscrypt-notes</text>
+<circle cx="1057.0" cy="618.0" r="5.5" fill="#757049"/>
+<text x="1144" y="622.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8b7a65" text-anchor="end">one day</text>
+<text x="56" y="668" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#8b7a65">from the day a repository was created to its last push  ·  colour is the main language</text>
 </svg>

@@ -1,297 +1,197 @@
 #!/usr/bin/env python3
-"""The five profile assets, drawn twice — once on paper, once in ink.
+"""The five profile figures, drawn twice — once for GitHub's dark theme, once
+for its light one.
 
-Every figure here is a real reading of the GitHub API rather than an ornament:
-the language map's offsets are the actual byte counts the API reports, the
-calendar's hex digits are that day's commit count, and the segment map's bars
-start and end on the days a repository was created and last pushed.
+The look comes from the profile photo: night, a streetlight, out-of-focus
+lights behind glass. Every number is still read live from the GitHub API; the
+figures just stop dressing it up as anything else.
 
-Design rule inherited from the first version of this profile and worth keeping:
-the *static* frame must already be correct. Animation is decoration only. A bar
-whose width animates from zero renders as an empty bar wherever animation does
-not run, which is worse than no animation.
+Rule kept from the first version: the *static* frame must already be correct.
+Nothing here relies on animation to show its data.
 
-The figures are served through <img>, so gradients, patterns, filters and SMIL
-all render — GitHub's sanitiser only touches inline SVG. Every id below lives
-inside its own file, so the same names can be reused across figures.
+The SVGs are served through <img>, so gradients, filters, embedded images and
+patterns all render (GitHub's sanitiser only touches inline SVG).
 """
 
 from datetime import date, datetime
 
-from theme import MONO, THEMES, esc, on
+from theme import MONO, SANS, THEMES, esc
 from wordmark import wordmark
 
 W = 1200
-M = 56                      # page margin
+M = 56
 CONTENT = W - 2 * M         # 1088
-R = 18                      # corner radius of the plate
+R = 20
 
 
 # --------------------------------------------------------------------------- chrome
 
 def head(w, h, label):
-    return ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 %d %d" width="%d" '
+    return ['<svg xmlns="http://www.w3.org/2000/svg" '
+            'xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 %d %d" width="%d" '
             'height="%d" role="img" aria-label="%s">' % (w, h, w, h, esc(label))]
 
 
 def defs(t, extra=""):
-    """Shared paint: the plate gradient, a dot-grid texture, the accent ramp, a
-    glass sheen, a hatch for elided space and a soft glow for the dark theme."""
-    halo = 0.10 + 0.10 * t["glow"]
     return ['<defs>'
             '<linearGradient id="bgG" x1="0" y1="0" x2="1" y2="1">'
             '<stop offset="0" stop-color="%s"/><stop offset="1" stop-color="%s"/></linearGradient>'
-            '<pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">'
-            '<circle cx="2" cy="2" r="1" fill="%s"/></pattern>'
-            '<linearGradient id="accG" x1="0" y1="0" x2="1" y2="0">'
+            '<linearGradient id="amberG" x1="0" y1="0" x2="1" y2="0">'
             '<stop offset="0" stop-color="%s"/><stop offset="1" stop-color="%s"/></linearGradient>'
-            '<linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">'
-            '<stop offset="0" stop-color="%s" stop-opacity="0.26"/>'
-            '<stop offset="0.5" stop-color="%s" stop-opacity="0.05"/>'
-            '<stop offset="1" stop-color="%s" stop-opacity="0"/></linearGradient>'
-            '<pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" '
-            'patternTransform="rotate(45)"><rect width="1.6" height="9" fill="%s"/></pattern>'
-            '<radialGradient id="halo"><stop offset="0" stop-color="%s" stop-opacity="%.2f"/>'
-            '<stop offset="1" stop-color="%s" stop-opacity="0"/></radialGradient>'
+            '<filter id="grain" x="0" y="0" width="100%%" height="100%%">'
+            '<feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" '
+            'stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>'
+            '<filter id="soft" x="-100%%" y="-100%%" width="300%%" height="300%%">'
+            '<feGaussianBlur stdDeviation="14"/></filter>'
             '<filter id="glow" x="-60%%" y="-60%%" width="220%%" height="220%%">'
             '<feGaussianBlur stdDeviation="%.1f" result="b"/>'
             '<feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>'
+            '<pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" '
+            'patternTransform="rotate(45)"><rect width="1.4" height="8" fill="%s"/></pattern>'
             '%s</defs>'
-            % (t["bg_top"], t["bg_bot"], t["dot"], t["accent"], t["accent_hi"],
-               t["sheen"], t["sheen"], t["sheen"], t["rule"],
-               t["accent"], halo, t["accent"], 1.0 + 3.0 * t["glow"], extra)]
+            % (t["bg_top"], t["bg_bot"], t["amber"], t["amber_hi"],
+               1.0 + 3.0 * t["glow"], t["line"], extra)]
 
 
 def plate(t, w, h, extra_defs=""):
-    """The page itself: a rounded card of warm stock with a faint dot grid, so
-    each figure sits on GitHub as an object rather than a slab."""
+    """A rounded card with a little film grain, so the figures feel like part
+    of the same photograph rather than flat panels."""
     return defs(t, extra_defs) + [
         '<rect width="%d" height="%d" rx="%d" fill="url(#bgG)"/>' % (w, h, R),
-        '<rect width="%d" height="%d" rx="%d" fill="url(#dots)" opacity="0.6"/>' % (w, h, R),
+        '<rect width="%d" height="%d" rx="%d" filter="url(#grain)" opacity="%.2f"/>'
+        % (w, h, R, t["grain"]),
         '<rect x="0.75" y="0.75" width="%.1f" height="%.1f" rx="%.1f" fill="none" '
-        'stroke="%s" stroke-width="1.5"/>' % (w - 1.5, h - 1.5, R - 0.75, t["rule"]),
+        'stroke="%s" stroke-width="1.5"/>' % (w - 1.5, h - 1.5, R - 0.75, t["line"]),
     ]
 
 
-def panel(t, x, y, w, h, rx=12, fill=None, stroke=None):
-    return ['<rect x="%.1f" y="%.1f" width="%.1f" height="%.1f" rx="%d" fill="%s" '
-            'stroke="%s"/>' % (x, y, w, h, rx, fill or t["inset"], stroke or t["rule2"])]
-
-
-def caption(t, y, left, right=None, w=W):
-    """The small mono line that names a figure. Left is the figure's own name,
-    set in the accent behind a marker; right is the one fact worth reading first."""
-    out = ['<rect x="%d" y="%d" width="9" height="9" rx="2.5" fill="url(#accG)"/>'
-           % (M, y - 9),
-           '<text x="%d" y="%d" font-family="%s" font-size="11.5" font-weight="600" '
-           'fill="%s" letter-spacing="1.4">%s</text>' % (M + 18, y, MONO, t["accent"], esc(left))]
+def title(t, text, right=None, y=48):
+    out = ['<circle cx="%d" cy="%d" r="4" fill="%s"%s/>'
+           % (M + 4, y - 5, t["amber"], ' filter="url(#glow)"' if t["glow"] else ""),
+           '<text x="%d" y="%d" font-family="%s" font-size="16" font-weight="600" '
+           'fill="%s">%s</text>' % (M + 18, y, SANS, t["ink"], esc(text))]
     if right:
-        out.append('<text x="%d" y="%d" font-family="%s" font-size="11" fill="%s" '
-                   'letter-spacing="0.6" text-anchor="end">%s</text>'
-                   % (w - M, y, MONO, t["ink3"], esc(right)))
+        out.append('<text x="%d" y="%d" font-family="%s" font-size="13" fill="%s" '
+                   'text-anchor="end">%s</text>' % (W - M, y, SANS, t["ink3"], esc(right)))
     return out
 
 
-def rule(t, y, x=M, w=CONTENT, colour=None):
-    return ['<rect x="%.1f" y="%.1f" width="%.1f" height="1" fill="%s"/>'
-            % (x, y, w, colour or t["rule"])]
-
-
-def pill(t, x, y, label, dot=None, size=11.5):
-    """A rounded tag. Returns (svg, width)."""
-    cw = size * 0.6
-    w = len(label) * cw + (32 if dot else 20)
-    out = ['<rect x="%.1f" y="%.1f" width="%.1f" height="22" rx="11" fill="%s" stroke="%s"/>'
-           % (x, y, w, t["inset"], t["rule"])]
-    tx = x + 10
+def pill(t, x, y, label, dot=None):
+    w = len(label) * 7.4 + (34 if dot else 22)
+    out = ['<rect x="%.1f" y="%.1f" width="%.1f" height="28" rx="14" fill="%s" '
+           'fill-opacity="0.7" stroke="%s"/>' % (x, y, w, t["surface"], t["line"])]
+    tx = x + 12
     if dot:
-        out.append('<circle cx="%.1f" cy="%.1f" r="3.5" fill="%s"/>' % (x + 13, y + 11, dot))
-        tx = x + 22
-    out.append('<text x="%.1f" y="%.1f" font-family="%s" font-size="%.1f" fill="%s">%s</text>'
-               % (tx, y + 15, MONO, size, t["ink2"], esc(label)))
+        out.append('<circle cx="%.1f" cy="%.1f" r="4" fill="%s"/>' % (x + 15, y + 14, dot))
+        tx = x + 26
+    out.append('<text x="%.1f" y="%.1f" font-family="%s" font-size="13" fill="%s">%s</text>'
+               % (tx, y + 18.5, SANS, t["ink2"], esc(label)))
     return out, w
-
-
-def bit_ruler(t, y, x=M, w=CONTENT, bits=32):
-    """A 0..31 bit scale. Ticks every bit, tall ticks and a number on every
-    byte boundary — the one piece of chrome that appears on every figure and
-    ties them into one document."""
-    step = w / bits
-    out = []
-    for b in range(bits + 1):
-        bx = x + b * step
-        byte_edge = b % 8 == 0
-        out.append('<rect x="%.2f" y="%.1f" width="%s" height="%d" rx="0.5" fill="%s"/>'
-                   % (bx, y - (11 if byte_edge else 5), "1.5" if byte_edge else "1",
-                      11 if byte_edge else 5,
-                      t["accent"] if byte_edge else t["rule"]))
-    for b in range(0, bits, 8):
-        out.append('<text x="%.2f" y="%.1f" font-family="%s" font-size="10" fill="%s">%d</text>'
-                   % (x + b * step + 5, y - 15, MONO, t["ink3"], b))
-    out.append('<text x="%.2f" y="%.1f" font-family="%s" font-size="10" fill="%s" '
-               'text-anchor="end">%d</text>' % (x + w - 3, y - 15, MONO, t["ink3"], bits - 1))
-    out += rule(t, y, x, w)
-    return out
 
 
 # --------------------------------------------------------------------------- 0. header
 
-THESIS = ("I'd rather speak the protocol than drive a browser.\n"
-          "No Selenium, no Puppeteer. Just sockets.\n")
-DUMP_COLS = 8
-DUMP_ROWS = 12          # 96 bytes: the sentence is 93, so three of padding
-STACK = (("Rust", "#dea584"), ("Node.js", "#68a063"), ("Python", "#4b8bbe"))
+# Out-of-focus streetlights, as in the photo. Fixed positions: the figure must
+# be byte-identical between runs or the workflow would commit forever.
+BOKEH = [(1040, 86, 46, "amber", .42), (1124, 168, 28, "amber_hi", .50),
+         (952, 316, 62, "amber", .20), (1138, 330, 20, "amber_hi", .38),
+         (872, 112, 16, "amber_hi", .32), (1060, 262, 12, "ink", .16),
+         (790, 352, 26, "olive", .30), (980, 190, 9, "amber_hi", .45)]
 
 
 def build_header(theme_name, u, projects):
     t = THEMES[theme_name]
-    H = 440
+    H = 400
     since = datetime.strptime(u["createdAt"][:10], "%Y-%m-%d").strftime("%b %Y")
+    avatar = u.get("avatarData")
+
+    ax, ay, ar = 200, 200, 118
+    extra = ('<linearGradient id="wmG" gradientUnits="userSpaceOnUse" x1="0" y1="0" '
+             'x2="0" y2="140"><stop offset="0.15" stop-color="%s"/>'
+             '<stop offset="1" stop-color="%s"/></linearGradient>'
+             '<linearGradient id="ringG" x1="0" y1="0" x2="1" y2="1">'
+             '<stop offset="0" stop-color="%s"/><stop offset="0.5" stop-color="%s" '
+             'stop-opacity="0.25"/><stop offset="1" stop-color="%s"/></linearGradient>'
+             '<clipPath id="face"><circle cx="%d" cy="%d" r="%d"/></clipPath>'
+             % (t["wm_top"], t["wm_bot"], t["amber_hi"], t["amber"], t["amber"], ax, ay, ar))
 
     p = head(W, H, "Berkay, @KaramelliS — 18, Tokat, Türkiye. "
-             + THESIS.replace("\n", " ").strip())
-    p += plate(t, W, H)
+             "I'd rather speak the protocol than drive a browser.")
+    p += plate(t, W, H, extra)
 
-    # A warm halo behind the name: the one soft thing on a page of hard edges.
-    p.append('<ellipse cx="%d" cy="190" rx="380" ry="190" fill="url(#halo)"/>' % (M + 260))
-    p += bit_ruler(t, 74, M, 560)
+    for x, y, r, key, op in BOKEH:
+        p.append('<circle cx="%d" cy="%d" r="%d" fill="%s" opacity="%.2f" filter="url(#soft)"/>'
+                 % (x, y, r, t[key], op * (1 if t["glow"] else 0.55)))
 
-    # --- left: the name, printed twice — once in the accent, a few units off
-    # register, once in ink on top. A risograph misprint rather than a drop
-    # shadow, which keeps the figure flat.
-    shadow, _, _ = wordmark("BERKAY", M + 5, 123, 0.79, t["accent"], 0.55 + 0.15 * t["glow"])
-    mark, mw, mh = wordmark("BERKAY", M, 118, 0.79, t["wordmark"])
-    p.append(shadow)
+    # --- the photo
+    p.append('<circle cx="%d" cy="%d" r="%d" fill="%s" opacity="%.2f" filter="url(#soft)"/>'
+             % (ax, ay, ar + 10, t["amber"], 0.35 if t["glow"] else 0.18))
+    p.append('<circle cx="%d" cy="%d" r="%d" fill="%s"/>' % (ax, ay, ar, t["surface"]))
+    if avatar:
+        p.append('<image x="%d" y="%d" width="%d" height="%d" clip-path="url(#face)" '
+                 'preserveAspectRatio="xMidYMid slice" href="%s" xlink:href="%s"/>'
+                 % (ax - ar, ay - ar, 2 * ar, 2 * ar, avatar, avatar))
+    p.append('<circle cx="%d" cy="%d" r="%d" fill="none" stroke="url(#ringG)" '
+             'stroke-width="3"/>' % (ax, ay, ar + 7))
+
+    # --- the words
+    tx = 384
+    p.append('<text x="%d" y="104" font-family="%s" font-size="13" font-weight="600" '
+             'fill="%s" letter-spacing="3">HEY, I\'M</text>' % (tx, SANS, t["amber"]))
+    mark, _, _ = wordmark("BERKAY", tx, 122, 0.6, "url(#wmG)")
     p.append(mark)
+    p.append('<text x="%d" y="246" font-family="%s" font-size="16" fill="%s">'
+             '@KaramelliS  ·  18  ·  Tokat, Türkiye  ·  on GitHub since %s</text>'
+             % (tx, SANS, t["ink3"], esc(since)))
+    p.append('<text x="%d" y="290" font-family="%s" font-size="23" fill="%s">'
+             'I\'d rather speak the protocol than drive a browser.</text>' % (tx, SANS, t["ink"]))
 
-    p.append('<text x="%d" y="%d" font-family="%s" font-size="12.5" fill="%s" '
-             'letter-spacing="0.6">@KaramelliS · 18 · Tokat, Türkiye · since %s</text>'
-             % (M, 262, MONO, t["ink3"], esc(since)))
-
-    lines = ("I'd rather speak the protocol", "than drive a browser.")
-    for i, line in enumerate(lines):
-        p.append('<text x="%d" y="%d" font-family="%s" font-size="21" fill="%s" '
-                 'letter-spacing="-0.3">%s</text>'
-                 % (M, 312 + i * 30, MONO, t["ink"], esc(line)))
-    # A terminal cursor at the end of the thesis. Static frame: it is on.
-    cx = M + len(lines[1]) * 12.3 + 6
-    p.append('<rect x="%.1f" y="%d" width="11" height="22" rx="1.5" fill="url(#accG)">'
-             '<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" '
-             'dur="1.1s" calcMode="discrete" repeatCount="indefinite"/></rect>'
-             % (cx, 342 - 18))
-
-    p += rule(t, 372, M, 560, t["rule2"])
-    label = "%d public projects" % projects
-    p.append('<text x="%d" y="%d" font-family="%s" font-size="13.5" fill="%s">%s</text>'
-             % (M, 400, MONO, t["ink2"], esc(label)))
-    px = M + len(label) * 8.1 + 18
-    for name, colour in STACK:
-        svg, w = pill(t, px, 385, name, colour)
+    px = tx
+    for label, dot in (("Rust", t["amber"]), ("Node.js", t["olive"]),
+                       ("Python", t["amber_hi"]), ("%d public projects" % projects, None)):
+        svg, w = pill(t, px, 318, label, dot)
         p += svg
-        px += w + 8
-
-    # --- right: the same sentence, as the bytes it actually is, in a window
-    dx, dy, rh = 660, 104, 22
-    wx, wy = dx - 20, dy - 44
-    ww, wh = W - M - wx, DUMP_ROWS * rh + 64
-    p += panel(t, wx, wy, ww, wh, rx=12, stroke=t["rule"])
-    p.append('<path d="M%.1f %.1f h%.1f" stroke="%s"/>' % (wx, wy + 30.5, ww, t["rule2"]))
-    for k, c in enumerate((t["accent"], t["heat"][2], t["accent2"])):
-        p.append('<circle cx="%.1f" cy="%.1f" r="4.5" fill="%s"/>' % (wx + 18 + k * 15, wy + 15, c))
-    p.append('<text x="%.1f" y="%.1f" font-family="%s" font-size="10.5" fill="%s" '
-             'letter-spacing="1.2" text-anchor="middle">thesis.txt — xxd · 0x%02X bytes</text>'
-             % (wx + ww / 2, wy + 19, MONO, t["ink3"], DUMP_COLS * DUMP_ROWS))
-
-    raw = THESIS.encode("utf-8")
-    raw = raw + b" " * (DUMP_COLS * DUMP_ROWS - len(raw))
-    hexw, asciiw = 21.5, 7.35
-    ascii_x = dx + 62 + DUMP_COLS * hexw + 18
-    p.append('<rect x="%.1f" y="%d" width="1" height="%d" fill="%s"/>'
-             % (ascii_x - 10, dy - 2, DUMP_ROWS * rh - 4, t["rule2"]))
-
-    # The read head goes underneath the bytes so it tints them rather than
-    # washing them out. The only motion on the page besides the cursor: once
-    # every nine seconds. Everything under it is already legible without it.
-    p.append('<rect x="%d" y="%.1f" width="%.1f" height="%d" rx="5" fill="url(#accG)" '
-             'opacity="%.2f"><animate attributeName="y" values="%.1f;%.1f;%.1f" '
-             'keyTimes="0;0.55;1" dur="9s" repeatCount="indefinite"/></rect>'
-             % (dx - 10, dy - 2, ww - 20, rh - 2, 0.16 + 0.06 * t["glow"],
-                dy - 2, dy - 2 + (DUMP_ROWS - 1) * rh, dy - 2))
-
-    for r in range(DUMP_ROWS):
-        y = dy + 14 + r * rh
-        chunk = raw[r * DUMP_COLS:(r + 1) * DUMP_COLS]
-        p.append('<text x="%d" y="%.1f" font-family="%s" font-size="12" fill="%s">%04x</text>'
-                 % (dx, y, MONO, t["ink3"], r * DUMP_COLS))
-        for c, b in enumerate(chunk):
-            # A printable byte is ink; whitespace and the newlines are not, and
-            # showing them at the same weight would flatten the thing that makes
-            # a hexdump readable at a glance.
-            printable = 0x21 <= b <= 0x7e
-            p.append('<text x="%.1f" y="%.1f" font-family="%s" font-size="12" fill="%s">%02x</text>'
-                     % (dx + 62 + c * hexw, y, MONO, t["ink"] if printable else t["ink3"], b))
-            ch = chr(b) if printable else "."
-            p.append('<text x="%.1f" y="%.1f" font-family="%s" font-size="12" fill="%s">%s</text>'
-                     % (ascii_x + c * asciiw, y, MONO,
-                        t["accent"] if printable else t["rule"], esc(ch)))
+        px += w + 10
 
     p.append("</svg>")
     return "\n".join(p) + "\n"
 
 
-# --------------------------------------------------------------------------- 1. fields
+# --------------------------------------------------------------------------- 1. stats
 
 def build_fields(theme_name, cc, repo_count, peak, opened, private):
     t = THEMES[theme_name]
-    H = 306
+    H = 222
     cal = cc["contributionCalendar"]
-    span = "last 12 months" if private else "public only — private work not counted"
-    rows = [
-        ("contributions", "0x0000", "u16", "%d" % cal["totalContributions"], span),
-        ("commits", "0x0002", "u16", "%d" % cc["totalCommitContributions"], "authored, not merged"),
-        ("repositories", "0x0004", "u8", "%d" % repo_count, "owner, no forks"),
-        ("peak_day", "0x0005", "u8", "%d" % peak, "commits inside 24 hours"),
-        ("opened", "0x0006", "date", opened, "the account's first day"),
+    since = datetime.strptime(opened, "%Y-%m-%d").strftime("%d %b %Y")
+    cards = [
+        ("contributions", cal["totalContributions"],
+         "last 12 months" if private else "public repositories"),
+        ("commits", cc["totalCommitContributions"], "authored by me"),
+        ("repositories", repo_count, "public, no forks"),
+        ("best day", peak, "contributions in 24 hours"),
     ]
 
-    p = head(W, H, "Activity: %d contributions, %d commits, %d repositories"
-             % (cal["totalContributions"], cc["totalCommitContributions"], repo_count))
+    p = head(W, H, "Activity: %d contributions, %d commits, %d repositories, best day %d"
+             % (cal["totalContributions"], cc["totalCommitContributions"], repo_count, peak))
     p += plate(t, W, H)
-    p += caption(t, 52, "struct activity", "sizeof = 8 bytes")
+    p += title(t, "activity", "on GitHub since %s" % since)
 
-    # The table sits in a recessed panel with a header band, like a struct
-    # printed by a debugger.
-    p += panel(t, M - 16, 68, CONTENT + 32, 214, rx=12)
-    p.append('<path d="M%d 100.5 h%d" stroke="%s"/>' % (M - 16, CONTENT + 32, t["rule"]))
-
-    cols = [M, M + 250, M + 360, M + 470, M + 640]
-    p.append('<g font-family="%s" font-size="10" fill="%s" letter-spacing="1.3">' % (MONO, t["ink3"]))
-    for x, lab in zip(cols, ("FIELD", "OFFSET", "TYPE", "VALUE", "MEANING")):
-        p.append('<text x="%d" y="89">%s</text>' % (x, lab))
-    p.append("</g>")
-
-    for i, (name, off, typ, val, note) in enumerate(rows):
-        y = 130 + i * 34
-        if i:
-            p += rule(t, y - 23, M, CONTENT, t["rule2"])
-        p.append('<circle cx="%d" cy="%d" r="3" fill="%s"/>'
-                 % (M - 2, y - 4, t["accent"] if i == 0 else t["rule"]))
-        p.append('<text x="%d" y="%d" font-family="%s" font-size="13" fill="%s">%s</text>'
-                 % (cols[0] + 10, y, MONO, t["ink2"], esc(name)))
-        p.append('<text x="%d" y="%d" font-family="%s" font-size="12" fill="%s">%s</text>'
-                 % (cols[1], y, MONO, t["ink3"], off))
-        tw = len(typ) * 7.2 + 16
-        p.append('<rect x="%d" y="%d" width="%.1f" height="20" rx="10" fill="none" '
-                 'stroke="%s" stroke-opacity="0.55"/>' % (cols[2] - 8, y - 14, tw, t["accent2"]))
-        p.append('<text x="%d" y="%d" font-family="%s" font-size="12" fill="%s">%s</text>'
-                 % (cols[2], y, MONO, t["accent2"], typ))
-        # Tabular figures matter here: five values in a column that do not line
-        # up on the digit read as five unrelated numbers.
-        p.append('<text x="%d" y="%d" font-family="%s" font-size="19" font-weight="700" '
-                 'fill="%s" style="font-variant-numeric:tabular-nums">%s</text>'
-                 % (cols[3], y + 2, MONO, t["accent"] if i == 0 else t["ink"], esc(val)))
-        p.append('<text x="%d" y="%d" font-family="%s" font-size="12" fill="%s">%s</text>'
-                 % (cols[4], y, MONO, t["ink3"], esc(note)))
+    gap = 16
+    cw = (CONTENT - 3 * gap) / 4
+    for i, (label, value, sub) in enumerate(cards):
+        x, y = M + i * (cw + gap), 72
+        p.append('<rect x="%.1f" y="%d" width="%.1f" height="122" rx="14" fill="%s" '
+                 'stroke="%s"/>' % (x, y, cw, t["surface"], t["line"]))
+        p.append('<rect x="%.1f" y="%d" width="36" height="3" rx="1.5" fill="url(#amberG)"/>'
+                 % (x + 20, y + 18))
+        p.append('<text x="%.1f" y="%d" font-family="%s" font-size="13" fill="%s">%s</text>'
+                 % (x + 20, y + 44, SANS, t["ink3"], esc(label)))
+        p.append('<text x="%.1f" y="%d" font-family="%s" font-size="40" font-weight="700" '
+                 'fill="%s" letter-spacing="-1" style="font-variant-numeric:tabular-nums">'
+                 '%s</text>' % (x + 18, y + 88, SANS, t["ink"], format(value, ",")))
+        p.append('<text x="%.1f" y="%d" font-family="%s" font-size="12.5" fill="%s">%s</text>'
+                 % (x + 20, y + 110, SANS, t["ink3"], esc(sub)))
 
     p.append("</svg>")
     return "\n".join(p) + "\n"
@@ -301,19 +201,13 @@ def build_fields(theme_name, cc, repo_count, peak, opened, private):
 
 MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun",
           "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
-DAYS = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"]
+DAYS = ["", "Mon", "", "Wed", "", "Fri", ""]
 
 
 def build_calendar(theme_name, u):
-    """The contribution year as a hexdump: one byte per day, the value is that
-    day's commit count, and the cell colour is the same number again. It reads
-    as a heat map from across the room and as data up close.
-
-    The weeks that predate the account are broken out of the axis the way a
-    drawing breaks a long member: compressed into one hatched band, marked with
-    a break, and labelled with exactly how much was taken out. Nothing is
-    hidden. It is stated once instead of tiled four hundred times.
-    """
+    """The contribution year. The weeks before the account existed are folded
+    into one narrow band that says how many there were, rather than cropped
+    away or tiled as hundreds of empty squares."""
     t = THEMES[theme_name]
     weeks = u["contributionsCollection"]["contributionCalendar"]["weeks"]
     opened = datetime.strptime(u["createdAt"][:10], "%Y-%m-%d").date()
@@ -326,66 +220,40 @@ def build_calendar(theme_name, u):
     dead = [w for w in weeks if not is_live(w)]
     live = [w for w in weeks if is_live(w)] or weeks
 
-    lab_w, gap = 44, 4
-    ch = 42
-    top = 104
-    gx = M + lab_w + 8
-    # The elided band only needs room for its label. Every pixel it gives back
-    # goes to the live cells, which are the ones with something printed in them.
-    void_w = 250 if dead else 0
-    brk = 30 if dead else 0
-    lx = gx + void_w + brk
-    cw = (M + CONTENT - lx) / len(live)
+    gap, ch, top = 5, 38, 96
+    gx = M + 40
+    void_w = 116 if dead else 0
+    lx = gx + void_w + (14 if dead else 0)
+    cw = (M + CONTENT - lx + gap) / len(live)
     grid_h = 7 * ch - gap
-    H = int(top + grid_h + 88)
+    H = int(top + grid_h + 70)
 
     total = u["contributionsCollection"]["contributionCalendar"]["totalContributions"]
-    p = head(W, H, "Contribution calendar: %d contributions, peak %d in one day. "
-             "%d weeks before the account existed are compressed out of the axis."
+    p = head(W, H, "Contribution calendar: %d contributions, best day %d. "
+             "%d weeks before the account existed are folded into one band."
              % (total, peak, len(dead)))
     p += plate(t, W, H)
-    p += caption(t, 52, "hexdump contributions.cal",
-                 "one byte per day · value = commits · peak 0x%02x" % peak)
+    p += title(t, "contributions", "%s in the last year  ·  best day %d" % (format(total, ","), peak))
 
-    # --- the elided stretch
     if dead:
-        p += panel(t, gx, top, void_w, grid_h, rx=8)
-        p.append('<rect x="%.1f" y="%d" width="%d" height="%d" rx="8" fill="url(#hatch)" '
-                 'opacity="0.55"/>' % (gx, top, void_w, grid_h))
-        bw, bh = void_w - 36, 60
-        p += panel(t, gx + 18, top + grid_h / 2 - bh / 2, bw, bh, rx=10,
-                   fill=t["bg"], stroke=t["rule"])
-        p.append('<text x="%.1f" y="%.1f" font-family="%s" font-size="14" font-weight="600" '
-                 'fill="%s" text-anchor="middle">%d weeks elided</text>'
-                 % (gx + void_w / 2, top + grid_h / 2 - 4, MONO, t["ink2"], len(dead)))
-        p.append('<text x="%.1f" y="%.1f" font-family="%s" font-size="10.5" fill="%s" '
-                 'text-anchor="middle">the account did not exist yet</text>'
-                 % (gx + void_w / 2, top + grid_h / 2 + 16, MONO, t["ink3"]))
-        p.append('<text x="%.1f" y="%d" font-family="%s" font-size="10" fill="%s" '
-                 'letter-spacing="1">%s</text>'
-                 % (gx, top - 12, MONO, t["ink3"],
-                    datetime.strptime(weeks[0]["contributionDays"][0]["date"],
-                                      "%Y-%m-%d").strftime("%b %Y")))
-        # The pair of slashes a drawing uses to say a length was taken out, so
-        # the axis is never mistaken for a continuous one.
-        for k in (0, 1):
-            bx = gx + void_w + 8 + k * 8
-            p.append('<path d="M%.1f %.1f L%.1f %.1f" stroke="%s" stroke-width="1.75" '
-                     'stroke-linecap="round" fill="none"/>'
-                     % (bx - 5, top + grid_h + 6, bx + 5, top - 6, t["ink3"]))
+        p.append('<rect x="%d" y="%d" width="%d" height="%d" rx="10" fill="%s"/>'
+                 % (gx, top, void_w, grid_h, t["surface"]))
+        p.append('<rect x="%d" y="%d" width="%d" height="%d" rx="10" fill="url(#hatch)" '
+                 'opacity="0.6"/>' % (gx, top, void_w, grid_h))
+        cy = top + grid_h / 2
+        p.append('<rect x="%d" y="%.1f" width="%d" height="64" rx="10" fill="%s" stroke="%s"/>'
+                 % (gx + 10, cy - 32, void_w - 20, t["bg"], t["line"]))
+        p.append('<text x="%.1f" y="%.1f" font-family="%s" font-size="18" font-weight="700" '
+                 'fill="%s" text-anchor="middle">%d weeks</text>'
+                 % (gx + void_w / 2, cy - 4, SANS, t["ink2"], len(dead)))
+        p.append('<text x="%.1f" y="%.1f" font-family="%s" font-size="11" fill="%s" '
+                 'text-anchor="middle">before I joined</text>'
+                 % (gx + void_w / 2, cy + 16, SANS, t["ink3"]))
 
     for r in range(7):
-        p.append('<text x="%d" y="%.1f" font-family="%s" font-size="11" fill="%s">%s</text>'
-                 % (M, top + r * ch + 25, MONO, t["ink3"], DAYS[r]))
-
-    # --- month ruler over the live stretch only
-    #
-    # The "account opens" label shares this row and is far wider than a month
-    # name, so it claims its own span first and any month tick landing inside
-    # that span is dropped rather than printed through it.
-    opens_label = "account opens · " + opened.strftime("%d %b %Y")
-    opens_x = lx - gap + 7
-    opens_end = opens_x + len(opens_label) * 6.9
+        if DAYS[r]:
+            p.append('<text x="%d" y="%.1f" font-family="%s" font-size="11" fill="%s">%s</text>'
+                     % (M, top + r * ch + 23, SANS, t["ink3"], DAYS[r]))
 
     seen = set()
     for i, wk in enumerate(live):
@@ -393,159 +261,121 @@ def build_calendar(theme_name, u):
         if d.month in seen:
             continue
         seen.add(d.month)
-        mx = lx + i * cw
-        if mx < opens_end:
-            continue
-        p.append('<text x="%.1f" y="%d" font-family="%s" font-size="10" fill="%s" '
-                 'letter-spacing="1">%s</text>'
-                 % (mx, top - 12, MONO, t["ink3"], MONTHS[d.month - 1]))
+        if i == 0 and d.day > 20:
+            continue                # a month that starts mid-week; its label would collide
+        p.append('<text x="%.1f" y="%d" font-family="%s" font-size="12" fill="%s">%s</text>'
+                 % (lx + i * cw, top - 12, SANS, t["ink3"], MONTHS[d.month - 1]))
 
     peak_cell = None
     for i, wk in enumerate(live):
-        by_day = {d["weekday"]: d for d in wk["contributionDays"]}
-        for r in range(7):
-            d = by_day.get(r)
-            if d is None:
-                continue
+        for d in wk["contributionDays"]:
+            r = d["weekday"]
             x, y = lx + i * cw, top + r * ch
             day = datetime.strptime(d["date"], "%Y-%m-%d").date()
             cnt = d["contributionCount"]
             if day < opened:
-                # A few days of the first live week still predate the account.
-                # They get the hairline, not a filled zero: a filled cell would
-                # be a claim about a day that has none.
-                p.append('<rect x="%.2f" y="%.1f" width="%.2f" height="%d" rx="4" fill="none" '
-                         'stroke="%s" stroke-width="0.75" stroke-dasharray="2 2"/>'
-                         % (x + 0.4, y + 0.4, cw - gap - 0.8, ch - gap - 1, t["rule"]))
+                p.append('<rect x="%.2f" y="%.1f" width="%.2f" height="%d" rx="6" fill="none" '
+                         'stroke="%s" stroke-dasharray="3 3"/>'
+                         % (x + 0.5, y + 0.5, cw - gap - 1, ch - gap - 1, t["line"]))
                 continue
             lvl = 0 if cnt == 0 else 1 + min(3, int(3 * (cnt - 1) / max(1, peak - 1)))
-            fill = t["heat"][lvl]
-            p.append('<rect x="%.2f" y="%.1f" width="%.2f" height="%d" rx="4" fill="%s"/>'
-                     % (x, y, cw - gap, ch - gap, fill))
-            if lvl >= 2:
-                # A sheen on the brighter cells only; on the dimmest ones it
-                # reads as grey rather than light.
-                p.append('<rect x="%.2f" y="%.1f" width="%.2f" height="%d" rx="4" '
-                         'fill="url(#sheen)" opacity="0.6"/>' % (x, y, cw - gap, ch - gap))
-            if cnt:
-                p.append('<text x="%.2f" y="%.1f" font-family="%s" font-size="15" '
-                         'font-weight="600" fill="%s" text-anchor="middle">%02x</text>'
-                         % (x + (cw - gap) / 2, y + (ch - gap) / 2 + 5, MONO,
-                            on(fill, t), min(cnt, 255)))
+            p.append('<rect x="%.2f" y="%.1f" width="%.2f" height="%d" rx="6" fill="%s"/>'
+                     % (x, y, cw - gap, ch - gap, t["heat"][lvl]))
             if cnt == peak and peak_cell is None:
                 peak_cell = (x, y)
 
-    # The busiest day gets a ring, so the number in the caption has a place.
     if peak_cell:
         x, y = peak_cell
-        p.append('<rect x="%.2f" y="%.1f" width="%.2f" height="%d" rx="6" fill="none" '
+        p.append('<rect x="%.2f" y="%.1f" width="%.2f" height="%d" rx="8" fill="none" '
                  'stroke="%s" stroke-width="2"%s/>'
-                 % (x - 3, y - 3, cw - gap + 6, ch - gap + 6, t["accent_hi"],
+                 % (x - 3, y - 3, cw - gap + 6, ch - gap + 6, t["amber_hi"],
                     ' filter="url(#glow)"' if t["glow"] else ""))
 
-    # Where the elided stretch ends and the record begins.
-    p.append('<rect x="%.1f" y="%d" width="2" height="%d" rx="1" fill="url(#accG)"/>'
-             % (lx - gap - 0.5, top - 4, grid_h + 8))
-    p.append('<text x="%.1f" y="%d" font-family="%s" font-size="10" font-weight="600" '
-             'fill="%s" letter-spacing="0.8">%s</text>'
-             % (opens_x, top - 12, MONO, t["accent"], esc(opens_label)))
-
-    # legend
-    ly = top + grid_h + 32
-    p.append('<text x="%d" y="%d" font-family="%s" font-size="10" fill="%s">0x00</text>'
-             % (M, ly + 12, MONO, t["ink3"]))
+    ly = top + grid_h + 30
+    p.append('<text x="%d" y="%d" font-family="%s" font-size="12" fill="%s">'
+             'joined %s</text>' % (M, ly + 12, SANS, t["ink3"], opened.strftime("%d %b %Y")))
+    lx0 = W - M - 5 * 22 - 40
+    p.append('<text x="%d" y="%d" font-family="%s" font-size="12" fill="%s" '
+             'text-anchor="end">less</text>' % (lx0 - 8, ly + 12, SANS, t["ink3"]))
     for i, c in enumerate(t["heat"]):
-        p.append('<rect x="%d" y="%d" width="22" height="16" rx="4" fill="%s"/>'
-                 % (M + 40 + i * 26, ly, c))
-    p.append('<text x="%d" y="%d" font-family="%s" font-size="10" fill="%s">0x%02x</text>'
-             % (M + 40 + 5 * 26 + 4, ly + 12, MONO, t["ink3"], peak))
-    p.append('<text x="%d" y="%d" font-family="%s" font-size="10" fill="%s" text-anchor="end">'
-             'a dashed cell is a day with no byte · a blank cell is a day with no commit</text>'
-             % (W - M, ly + 12, MONO, t["ink3"]))
+        p.append('<rect x="%d" y="%d" width="17" height="17" rx="4" fill="%s"/>'
+                 % (lx0 + i * 22, ly - 1, c))
+    p.append('<text x="%d" y="%d" font-family="%s" font-size="12" fill="%s">more</text>'
+             % (lx0 + 5 * 22 + 4, ly + 12, SANS, t["ink3"]))
     p.append("</svg>")
     return "\n".join(p) + "\n"
 
-# --------------------------------------------------------------------------- 3. segments
+
+# --------------------------------------------------------------------------- 3. timeline
 
 def build_segments(theme_name, projects, lang_colour):
-    """Every project as a segment on one time axis: it starts the day the
-    repository was created and ends on its last push. How long a bar is says
-    something a star count does not."""
+    """Every project on one time axis, from the day its repository was created
+    to its last push."""
     t = THEMES[theme_name]
     items = sorted(projects, key=lambda r: r["createdAt"])
-    rh = 26
-    lab_w = 210
-    top = 108
-    H = int(top + len(items) * rh + 66)
+    rh = 28
+    lab_w = 220
+    top = 100
+    H = int(top + len(items) * rh + 58)
 
     lo = min(datetime.strptime(r["createdAt"][:10], "%Y-%m-%d").date() for r in items)
     hi = max(datetime.strptime(r["pushedAt"][:10], "%Y-%m-%d").date() for r in items)
     span = max(1, (hi - lo).days)
-    ax, aw = M + lab_w, CONTENT - lab_w - 96
+    ax, aw = M + lab_w, CONTENT - lab_w - 90
 
     def px(d):
         return ax + aw * (d - lo).days / span
 
-    p = head(W, H, "Segment map: %d projects between %s and %s" % (len(items), lo, hi))
+    p = head(W, H, "Timeline: %d projects between %s and %s" % (len(items), lo, hi))
     p += plate(t, W, H)
-    p += caption(t, 52, "segment map", "%s → %s · %d days"
-                 % (lo.strftime("%d %b"), hi.strftime("%d %b"), span))
+    p += title(t, "projects over time",
+               "%s → %s" % (lo.strftime("%d %b"), hi.strftime("%d %b %Y")))
 
-    # zebra rows, drawn first so the grid and the bars sit on top of them
     for i in range(0, len(items), 2):
-        p.append('<rect x="%d" y="%d" width="%d" height="%d" rx="7" fill="%s" opacity="0.75"/>'
-                 % (M - 12, top + i * rh - 1, CONTENT + 24, rh, t["inset"]))
+        p.append('<rect x="%d" y="%d" width="%d" height="%d" rx="8" fill="%s" opacity="0.6"/>'
+                 % (M - 12, top + i * rh, CONTENT + 24, rh, t["surface"]))
 
-    # month grid, dashed so it reads as a guide and not as data
     cur = date(lo.year, lo.month, 1)
     while cur <= hi:
         if cur >= lo:
             x = px(cur)
-            p.append('<path d="M%.1f %d v%d" stroke="%s" stroke-dasharray="2 4"/>'
-                     % (x + 0.5, top - 18, len(items) * rh + 20, t["rule"]))
-            p.append('<text x="%.1f" y="%d" font-family="%s" font-size="10" fill="%s" '
-                     'letter-spacing="1">%s</text>' % (x + 5, top - 26, MONO, t["ink3"],
-                                                       MONTHS[cur.month - 1]))
+            p.append('<path d="M%.1f %d v%d" stroke="%s" stroke-dasharray="2 5"/>'
+                     % (x + 0.5, top - 6, len(items) * rh + 6, t["line"]))
+            p.append('<text x="%.1f" y="%d" font-family="%s" font-size="12" fill="%s">%s</text>'
+                     % (x + 6, top - 14, SANS, t["ink3"], MONTHS[cur.month - 1]))
         cur = date(cur.year + (cur.month == 12), cur.month % 12 + 1, 1)
 
     for i, r in enumerate(items):
         y = top + i * rh
+        cy = y + rh / 2
         a = datetime.strptime(r["createdAt"][:10], "%Y-%m-%d").date()
         b = datetime.strptime(r["pushedAt"][:10], "%Y-%m-%d").date()
         x0, x1 = px(a), px(b)
         lang = (r["primaryLanguage"] or {}).get("name")
         colour = lang_colour.get(lang, t["tail"])
-        p.append('<text x="%d" y="%d" font-family="%s" font-size="12" fill="%s">%s</text>'
-                 % (M, y + 16, MONO, t["ink2"], esc(r["name"])))
-        cy = y + 12
-        if x1 - x0 < 10:
-            # A repository created and last pushed within a few days is a real
-            # event, not a zero-width bar: it is drawn as a point.
-            p.append('<circle cx="%.1f" cy="%d" r="5" fill="%s"/>' % (x0 + 2, cy, colour))
+        p.append('<text x="%d" y="%.1f" font-family="%s" font-size="13.5" fill="%s">%s</text>'
+                 % (M, cy + 5, SANS, t["ink2"], esc(r["name"])))
+        if x1 - x0 < 12:
+            p.append('<circle cx="%.1f" cy="%.1f" r="5.5" fill="%s"/>' % (x0 + 3, cy, colour))
         else:
-            p.append('<rect x="%.1f" y="%d" width="%.1f" height="12" rx="6" fill="%s"/>'
-                     % (x0, cy - 6, x1 - x0, colour))
-            p.append('<rect x="%.1f" y="%d" width="%.1f" height="12" rx="6" fill="url(#sheen)"/>'
-                     % (x0, cy - 6, x1 - x0))
-            # last push: a ring at the head of the bar
-            p.append('<circle cx="%.1f" cy="%d" r="4" fill="%s" stroke="%s" stroke-width="2"/>'
-                     % (x1 - 6, cy, t["bg"], colour))
+            p.append('<rect x="%.1f" y="%.1f" width="%.1f" height="10" rx="5" fill="%s"/>'
+                     % (x0, cy - 5, x1 - x0, colour))
+            p.append('<circle cx="%.1f" cy="%.1f" r="6" fill="%s"%s/>'
+                     % (x1 - 5, cy, colour, ' filter="url(#glow)"' if t["glow"] else ""))
         days = (b - a).days
-        p.append('<text x="%d" y="%d" font-family="%s" font-size="10.5" fill="%s" '
-                 'text-anchor="end" style="font-variant-numeric:tabular-nums">%s</text>'
-                 % (W - M, y + 16, MONO, t["ink3"],
-                    "%d d" % days if days else "same day"))
+        p.append('<text x="%d" y="%.1f" font-family="%s" font-size="12.5" fill="%s" '
+                 'text-anchor="end">%s</text>'
+                 % (W - M, cy + 4.5, SANS, t["ink3"],
+                    "%d days" % days if days > 1 else ("1 day" if days else "one day")))
 
-    p += rule(t, top + len(items) * rh + 4, ax, aw, t["rule"])
-    p.append('<text x="%d" y="%d" font-family="%s" font-size="10" fill="%s">'
-             'bar length is how long the repository stayed open, not effort inside it · '
-             'colour is the primary language, matching the map below</text>'
-             % (M, H - 26, MONO, t["ink3"]))
+    p.append('<text x="%d" y="%d" font-family="%s" font-size="12" fill="%s">'
+             'from the day a repository was created to its last push  ·  '
+             'colour is the main language</text>' % (M, H - 22, SANS, t["ink3"]))
     p.append("</svg>")
     return "\n".join(p) + "\n"
 
 
-# --------------------------------------------------------------------------- 4. language map
+# --------------------------------------------------------------------------- 4. languages
 
 def kb(n):
     if n >= 1 << 20:
@@ -555,114 +385,78 @@ def kb(n):
     return "%d B" % n
 
 
-def language_colours(theme_name, repos):
-    """The colour each language is given in the language map. Returned on its
-    own so the segment map can use the same one: two figures colouring Rust
-    differently would be two figures, not one document."""
-    t = THEMES[theme_name]
+def _agg(repos):
     agg = {}
     for r in repos:
         for e in r["languages"]["edges"]:
             agg[e["node"]["name"]] = agg.get(e["node"]["name"], 0) + e["size"]
+    return agg
+
+
+def language_colours(theme_name, repos):
+    """One colour per language, shared by the timeline and the language chart."""
+    t = THEMES[theme_name]
+    agg = _agg(repos)
     order = sorted(agg, key=lambda k: -agg[k])
     return {n: (t["ramp"][i] if i < len(t["ramp"]) else t["tail"])
             for i, n in enumerate(order)}
 
 
 def build_langs(theme_name, repos):
-    """Languages laid out as a memory map. The offsets are real: GitHub reports
-    each language in bytes, so the map's start and end addresses are the actual
-    byte ranges, not a pie chart wearing a costume."""
     t = THEMES[theme_name]
-    agg = {}
-    for r in repos:
-        for e in r["languages"]["edges"]:
-            agg[e["node"]["name"]] = agg.get(e["node"]["name"], 0) + e["size"]
+    agg = _agg(repos)
     items = sorted(agg.items(), key=lambda kv: -kv[1])
     total = sum(agg.values()) or 1
+    colours = language_colours(theme_name, repos)
 
-    bar_y, bar_h = 108, 56
+    bar_y, bar_h = 78, 18
     rows = items[:6]
-    H = 108 + bar_h + 44 + len(rows) * 30 + 64
+    per_col = (len(rows) + 1) // 2
+    H = bar_y + bar_h + 40 + per_col * 40 + 50
 
-    clip = ('<clipPath id="barClip"><rect x="%d" y="%d" width="%d" height="%d" rx="12"/>'
+    clip = ('<clipPath id="barClip"><rect x="%d" y="%d" width="%d" height="%d" rx="9"/>'
             '</clipPath>' % (M, bar_y, CONTENT, bar_h))
-    p = head(W, H, "Language map: %s of source across %d languages" % (kb(total), len(items)))
+    p = head(W, H, "Languages: %s of source across %d languages" % (kb(total), len(items)))
     p += plate(t, W, H, clip)
-    p += caption(t, 52, "language map", "%s of source · %d languages" % (kb(total), len(items)))
+    p += title(t, "languages", "%s of code  ·  %d languages" % (kb(total), len(items)))
 
-    p.append('<text x="%d" y="%d" font-family="%s" font-size="10.5" fill="%s">0x000000</text>'
-             % (M, bar_y - 12, MONO, t["ink3"]))
-    p.append('<text x="%d" y="%d" font-family="%s" font-size="10.5" fill="%s" '
-             'text-anchor="end">0x%06X</text>' % (W - M, bar_y - 12, MONO, t["ink3"], total))
-
-    x = float(M)
-    ramp, offsets = t["ramp"], []
     p.append('<g clip-path="url(#barClip)">')
-    labels = []
+    x = float(M)
     for i, (name, size) in enumerate(items):
         w = CONTENT * size / total
-        colour = ramp[i] if i < len(ramp) else t["tail"]
-        offsets.append((name, size, int((x - M) * total / CONTENT), colour))
         p.append('<rect x="%.2f" y="%d" width="%.2f" height="%d" fill="%s"/>'
-                 % (x, bar_y, w + 0.5, bar_h, colour))
-        # A hairline in the page colour, not a gap: the map is contiguous
-        # memory and a gap would imply unallocated space between languages.
+                 % (x, bar_y, w + 0.5, bar_h, colours[name]))
         if i:
-            p.append('<rect x="%.2f" y="%d" width="1.5" height="%d" fill="%s"/>'
-                     % (x, bar_y, bar_h, t["bg"]))
-        if w > 96:
-            labels.append('<text x="%.2f" y="%d" font-family="%s" font-size="12.5" '
-                          'font-weight="600" fill="%s" letter-spacing="0.4">%s</text>'
-                          % (x + 14, bar_y + 25, MONO, on(colour, t), esc(name)))
-            labels.append('<text x="%.2f" y="%d" font-family="%s" font-size="11" fill="%s" '
-                          'opacity="0.8">%.1f%%</text>'
-                          % (x + 14, bar_y + 43, MONO, on(colour, t), 100 * size / total))
+            p.append('<rect x="%.2f" y="%d" width="2" height="%d" fill="%s"/>'
+                     % (x - 1, bar_y, bar_h, t["bg"]))
         x += w
-    p.append('<rect x="%d" y="%d" width="%d" height="%d" fill="url(#sheen)"/>'
-             % (M, bar_y, CONTENT, bar_h))
     p.append("</g>")
-    p += labels
-    p.append('<rect x="%d" y="%d" width="%d" height="%d" rx="12" fill="none" stroke="%s"/>'
-             % (M, bar_y, CONTENT, bar_h, t["rule"]))
 
-    ty = bar_y + bar_h + 44
-    cols = [M, M + 200, M + 330, M + 460, M + 590]
-    track_x, track_w = M + 660, CONTENT - 660
-    p.append('<g font-family="%s" font-size="10" fill="%s" letter-spacing="1.3">' % (MONO, t["ink3"]))
-    for cx, lab in zip(cols, ("LANGUAGE", "START", "SIZE", "BYTES", "SHARE")):
-        p.append('<text x="%d" y="%d">%s</text>' % (cx, ty, lab))
-    p.append("</g>")
-    p += rule(t, ty + 10)
-
-    top_share = offsets[0][1] / total if offsets else 1
-    for i, (name, size, start, colour) in enumerate(offsets[:len(rows)]):
-        y = ty + 38 + i * 30
+    colw = (CONTENT - 48) / 2
+    top_share = rows[0][1] / total if rows else 1
+    for i, (name, size) in enumerate(rows):
+        col, row = divmod(i, per_col)
+        x0 = M + col * (colw + 48)
+        y = bar_y + bar_h + 48 + row * 40
         share = size / total
-        p.append('<rect x="%d" y="%d" width="12" height="12" rx="3.5" fill="%s"/>'
-                 % (M, y - 10, colour))
-        p.append('<text x="%d" y="%d" font-family="%s" font-size="12.5" fill="%s">%s</text>'
-                 % (M + 22, y, MONO, t["ink"], esc(name)))
-        p.append('<text x="%d" y="%d" font-family="%s" font-size="11.5" fill="%s">0x%06X</text>'
-                 % (cols[1], y, MONO, t["ink3"], start))
-        p.append('<text x="%d" y="%d" font-family="%s" font-size="11.5" fill="%s">%s</text>'
-                 % (cols[2], y, MONO, t["ink"], kb(size)))
-        p.append('<text x="%d" y="%d" font-family="%s" font-size="11.5" fill="%s" '
-                 'style="font-variant-numeric:tabular-nums">%d</text>'
-                 % (cols[3], y, MONO, t["ink3"], size))
-        p.append('<text x="%d" y="%d" font-family="%s" font-size="11.5" fill="%s">%.1f%%</text>'
-                 % (cols[4], y, MONO, t["ink2"], 100 * share))
-        # Share as a bar too, scaled to the largest language so the ranking
-        # is visible without reading the digits.
-        p.append('<rect x="%d" y="%d" width="%d" height="8" rx="4" fill="%s"/>'
-                 % (track_x, y - 8, track_w, t["rule2"]))
-        p.append('<rect x="%d" y="%d" width="%.1f" height="8" rx="4" fill="%s"/>'
-                 % (track_x, y - 8, max(8.0, track_w * share / top_share), colour))
+        p.append('<circle cx="%.1f" cy="%d" r="6" fill="%s"/>' % (x0 + 6, y - 5, colours[name]))
+        p.append('<text x="%.1f" y="%d" font-family="%s" font-size="15" font-weight="600" '
+                 'fill="%s">%s</text>' % (x0 + 22, y, SANS, t["ink"], esc(name)))
+        p.append('<text x="%.1f" y="%d" font-family="%s" font-size="12.5" fill="%s">%s</text>'
+                 % (x0 + 150, y, SANS, t["ink3"], kb(size)))
+        bx, bw = x0 + 220, colw - 290
+        p.append('<rect x="%.1f" y="%d" width="%.1f" height="6" rx="3" fill="%s"/>'
+                 % (bx, y - 8, bw, t["line2"]))
+        p.append('<rect x="%.1f" y="%d" width="%.1f" height="6" rx="3" fill="%s"/>'
+                 % (bx, y - 8, max(6.0, bw * share / top_share), colours[name]))
+        p.append('<text x="%.1f" y="%d" font-family="%s" font-size="14" fill="%s" '
+                 'text-anchor="end" style="font-variant-numeric:tabular-nums">%.1f%%</text>'
+                 % (x0 + colw, y, SANS, t["ink2"], 100 * share))
 
     rest = items[len(rows):]
     if rest:
-        p.append('<text x="%d" y="%d" font-family="%s" font-size="10.5" fill="%s">'
-                 '+ %s</text>' % (M, H - 30, MONO, t["ink3"],
-                                  esc(", ".join("%s %s" % (n, kb(s)) for n, s in rest))))
+        p.append('<text x="%d" y="%d" font-family="%s" font-size="12" fill="%s">'
+                 'also  %s</text>' % (M, H - 24, SANS, t["ink3"],
+                                      esc("  ·  ".join("%s %s" % (n, kb(s)) for n, s in rest))))
     p.append("</svg>")
     return "\n".join(p) + "\n"

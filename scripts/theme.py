@@ -1,61 +1,56 @@
-"""Palette, type stack and shared SVG chrome for every profile asset.
+"""Palette and type for every profile asset.
 
-Two themes, generated from one definition, because a GitHub reader may be on
-either. The names are paper/ink rather than light/dark: the light theme is warm
-stock, not white, and the dark theme keeps that warmth in its foreground so the
-pair reads as one object photographed under two lights.
+The colours are taken from the profile photo: a car at night, a sodium
+streetlight, a dark olive parka. The dark theme is that photo; the light theme
+is the same palette on warm paper, so the pair still reads as one thing.
 """
 
 MONO = "ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace"
+SANS = ("-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, "
+        "Arial, sans-serif")
 
 THEMES = {
-    "light": dict(
-        bg="#f2eee4",        # warm stock
-        bg_top="#f7f3ea",    # plate gradient, top-left
-        bg_bot="#ebe6d9",    # plate gradient, bottom-right
-        dot="#d6cfbd",       # dot-grid texture
-        accent_hi="#e0702f", # lighter end of the accent gradient
-        sheen="#ffffff",
-        glow=0.0,            # paper does not glow
-        inset="#e8e3d6",     # recessed panel
-        ink="#14110c",
-        ink2="#4b4539",
-        ink3="#726a58",
-        rule="#cdc6b4",
-        rule2="#dfd9c9",
-        accent="#b23c0c",    # annotation vermilion
-        accent2="#0d5f68",   # secondary field class
-        heat=["#e2ddcd", "#e8c9a4", "#dd9a5b", "#c4651f", "#8f3a06"],
-        void="#eae5d8",      # days before the account existed
-        wordmark="#14110c",
-        # Sequential ramp for the language map, ordered largest to smallest.
-        # One warm family rather than GitHub's per-language colours: twelve
-        # unrelated hues would be the loudest thing on the page and would say
-        # nothing that the ordering does not already say.
-        ramp=["#8f2f06", "#b23c0c", "#c76a22", "#d69a52", "#c2ab80", "#a89e86"],
-        tail="#b8b09c",
-    ),
     "dark": dict(
-        bg="#101318",
-        bg_top="#151a22",
-        bg_bot="#0c0f13",
-        dot="#1f252e",
-        accent_hi="#ffb36b",
-        sheen="#ffffff",
+        bg="#110e0b",
+        bg_top="#1a1510",
+        bg_bot="#0b0907",
+        surface="#1c1712",
+        line="#2e261d",
+        line2="#231d17",
+        ink="#f3e9da",
+        ink2="#c2b29c",
+        ink3="#8b7a65",
+        amber="#f2a24e",      # the streetlight
+        amber_hi="#ffd393",
+        olive="#7c7a52",      # the parka
+        heat=["#231d17", "#4d3621", "#8d5c2c", "#d68d40", "#ffc77d"],
+        ramp=["#ffb866", "#e0883a", "#b98650", "#948058", "#757049", "#5e554a"],
+        tail="#4a4239",
+        wm_top="#fff3e0",
+        wm_bot="#f2a24e",
         glow=1.0,
-        inset="#171b21",
-        ink="#ece7db",
-        ink2="#a9a294",
-        ink3="#8a8172",
-        rule="#2a303a",
-        rule2="#20262e",
-        accent="#ff7038",
-        accent2="#59cfdd",
-        heat=["#1c2129", "#4a2c17", "#8a4c1c", "#cf7226", "#ff9a52"],
-        void="#14171c",
-        wordmark="#ece7db",
-        ramp=["#ff8a52", "#f46c30", "#cf7833", "#a67a48", "#7d735b", "#5f5a4b"],
-        tail="#4a4740",
+        grain=0.09,
+    ),
+    "light": dict(
+        bg="#f6efe4",
+        bg_top="#faf5ec",
+        bg_bot="#efe5d5",
+        surface="#efe6d7",
+        line="#ddd0bc",
+        line2="#e8dece",
+        ink="#1e1813",
+        ink2="#5b4b3b",
+        ink3="#8a7661",
+        amber="#c0661c",
+        amber_hi="#e39a4a",
+        olive="#6b6a45",
+        heat=["#e9dfcf", "#efcd9e", "#e0a364", "#c47432", "#8e4a14"],
+        ramp=["#b5601b", "#d68a42", "#a57c51", "#887752", "#6d6b48", "#a09282"],
+        tail="#bfb2a0",
+        wm_top="#2a211a",
+        wm_bot="#9a4f14",
+        glow=0.0,
+        grain=0.05,
     ),
 }
 
@@ -78,7 +73,6 @@ def esc(s):
 
 
 def on(bg_hex, theme):
-    """Foreground for text sitting on `bg_hex`: whichever of the theme's ink and
-    its page colour reads better against it. Cell fills in the calendar run the
-    whole ramp, so the digits cannot pick one colour and hope."""
+    """Text colour for something sitting on `bg_hex`: the theme's ink or its
+    page colour, whichever reads better."""
     return theme["ink"] if contrast(theme["ink"], bg_hex) >= contrast(theme["bg"], bg_hex) else theme["bg"]
