@@ -2,72 +2,42 @@
 """The five profile figures, drawn twice — once for GitHub's dark theme, once
 for its light one.
 
-The look comes from the profile photo: night, a streetlight, out-of-focus
-lights behind glass. Every number is still read live from the GitHub API; the
-figures just stop dressing it up as anything else.
+The header is a pixel-art landscape (see pixelscene.py); the rest are plain
+charts in the same greens. Every number is read live from the GitHub API.
 
-Rule kept from the first version: the *static* frame must already be correct.
-Nothing here relies on animation to show its data.
-
-The SVGs are served through <img>, so gradients, filters, embedded images and
-patterns all render (GitHub's sanitiser only touches inline SVG).
+Rule kept from the first version: the static frame must already be correct.
+Nothing here relies on animation, and nothing is decoration for its own sake —
+no glow, no grain, no gradient text.
 """
 
 from datetime import date, datetime
 
-from theme import MONO, SANS, THEMES, esc
 import pixelscene
+from theme import SANS, THEMES, esc
 
 W = 1200
 M = 56
 CONTENT = W - 2 * M         # 1088
-R = 20
+R = 16
 
 
 # --------------------------------------------------------------------------- chrome
 
 def head(w, h, label):
-    return ['<svg xmlns="http://www.w3.org/2000/svg" '
-            'xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 %d %d" width="%d" '
+    return ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 %d %d" width="%d" '
             'height="%d" role="img" aria-label="%s">' % (w, h, w, h, esc(label))]
 
 
-def defs(t, extra=""):
-    return ['<defs>'
-            '<linearGradient id="bgG" x1="0" y1="0" x2="1" y2="1">'
-            '<stop offset="0" stop-color="%s"/><stop offset="1" stop-color="%s"/></linearGradient>'
-            '<linearGradient id="amberG" x1="0" y1="0" x2="1" y2="0">'
-            '<stop offset="0" stop-color="%s"/><stop offset="1" stop-color="%s"/></linearGradient>'
-            '<filter id="grain" x="0" y="0" width="100%%" height="100%%">'
-            '<feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" '
-            'stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>'
-            '<filter id="soft" x="-100%%" y="-100%%" width="300%%" height="300%%">'
-            '<feGaussianBlur stdDeviation="14"/></filter>'
-            '<filter id="glow" x="-60%%" y="-60%%" width="220%%" height="220%%">'
-            '<feGaussianBlur stdDeviation="%.1f" result="b"/>'
-            '<feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>'
-            '<pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" '
-            'patternTransform="rotate(45)"><rect width="1.4" height="8" fill="%s"/></pattern>'
-            '%s</defs>'
-            % (t["bg_top"], t["bg_bot"], t["amber"], t["amber_hi"],
-               1.0 + 3.0 * t["glow"], t["line"], extra)]
-
-
 def plate(t, w, h, extra_defs=""):
-    """A rounded card with a little film grain, so the figures feel like part
-    of the same photograph rather than flat panels."""
-    return defs(t, extra_defs) + [
-        '<rect width="%d" height="%d" rx="%d" fill="url(#bgG)"/>' % (w, h, R),
-        '<rect width="%d" height="%d" rx="%d" filter="url(#grain)" opacity="%.2f"/>'
-        % (w, h, R, t["grain"]),
-        '<rect x="0.75" y="0.75" width="%.1f" height="%.1f" rx="%.1f" fill="none" '
-        'stroke="%s" stroke-width="1.5"/>' % (w - 1.5, h - 1.5, R - 0.75, t["line"]),
-    ]
+    return ['<defs><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" '
+            'patternTransform="rotate(45)"><rect width="1.4" height="8" fill="%s"/></pattern>'
+            '%s</defs>' % (t["line"], extra_defs),
+            '<rect x="0.75" y="0.75" width="%.1f" height="%.1f" rx="%.1f" fill="%s" '
+            'stroke="%s" stroke-width="1.5"/>' % (w - 1.5, h - 1.5, R - 0.75, t["bg"], t["line"])]
 
 
 def title(t, text, right=None, y=48):
-    out = ['<rect x="%d" y="%d" width="8" height="8" fill="%s"%s/>'
-           % (M, y - 9, t["amber"], ' filter="url(#glow)"' if t["glow"] else ""),
+    out = ['<rect x="%d" y="%d" width="8" height="8" fill="%s"/>' % (M, y - 9, t["accent"]),
            '<text x="%d" y="%d" font-family="%s" font-size="16" font-weight="600" '
            'fill="%s">%s</text>' % (M + 18, y, SANS, t["ink"], esc(text))]
     if right:
@@ -76,69 +46,36 @@ def title(t, text, right=None, y=48):
     return out
 
 
-def pill(t, x, y, label, dot=None):
-    w = len(label) * 7.4 + (34 if dot else 22)
-    out = ['<rect x="%.1f" y="%.1f" width="%.1f" height="28" rx="14" fill="%s" '
-           'fill-opacity="0.7" stroke="%s"/>' % (x, y, w, t["surface"], t["line"])]
-    tx = x + 12
-    if dot:
-        out.append('<circle cx="%.1f" cy="%.1f" r="4" fill="%s"/>' % (x + 15, y + 14, dot))
-        tx = x + 26
-    out.append('<text x="%.1f" y="%.1f" font-family="%s" font-size="13" fill="%s">%s</text>'
-               % (tx, y + 18.5, SANS, t["ink2"], esc(label)))
-    return out, w
-
-
 # --------------------------------------------------------------------------- 0. header
 
 def build_header(theme_name, u, projects):
-    """A pixel-art landscape with the name set in a pixel font over it."""
+    """The landscape, with the name in a pixel font over the sky. The picture
+    is the same in both themes; only the card's edge follows the theme."""
     t = THEMES[theme_name]
     H = 400
     since = datetime.strptime(u["createdAt"][:10], "%Y-%m-%d").strftime("%b %Y")
-    night = t["glow"] > 0
-
-    extra = ('<clipPath id="card"><rect width="%d" height="%d" rx="%d"/></clipPath>'
-             '<filter id="pxsoft" x="-200%%" y="-200%%" width="500%%" height="500%%">'
-             '<feGaussianBlur stdDeviation="2"/></filter>'
-             '<linearGradient id="wmG" gradientUnits="userSpaceOnUse" x1="0" y1="104" '
-             'x2="0" y2="188"><stop offset="0.1" stop-color="%s"/>'
-             '<stop offset="1" stop-color="%s"/></linearGradient>'
-             '<linearGradient id="veil" x1="0" y1="0" x2="1" y2="0">'
-             '<stop offset="0" stop-color="%s" stop-opacity="0.55"/>'
-             '<stop offset="0.55" stop-color="%s" stop-opacity="0"/></linearGradient>'
-             % (W, H, R, t["wm_top"], t["wm_bot"], t["bg"], t["bg"]))
+    tx = pixelscene.TEXT
 
     p = head(W, H, "Berkay, @KaramelliS — 18, Tokat, Türkiye. "
              "I'd rather speak the protocol than drive a browser. "
-             "Pixel-art landscape: pines, a cabin with its light on and a streetlight.")
-    p += defs(t, extra)
+             "A pixel-art landscape: mountains, a pine forest, a pond and a meadow.")
+    p.append('<defs><clipPath id="card"><rect width="%d" height="%d" rx="%d"/></clipPath></defs>'
+             % (W, H, R))
     p.append('<g clip-path="url(#card)">')
-    p.append(pixelscene.scene(theme_name))
-    # A faint veil on the left keeps the words readable over the sky.
-    p.append('<rect width="%d" height="%d" fill="url(#veil)"/>' % (W, H))
+    p.append(pixelscene.scene())
     p.append("</g>")
     p.append('<rect x="0.75" y="0.75" width="%.1f" height="%.1f" rx="%.1f" fill="none" '
              'stroke="%s" stroke-width="1.5"/>' % (W - 1.5, H - 1.5, R - 0.75, t["line"]))
 
-    tx = M
-    p.append('<text x="%d" y="88" font-family="%s" font-size="13" font-weight="700" '
-             'fill="%s" letter-spacing="3">HEY, I\'M</text>' % (tx, SANS, t["amber"]))
-    p.append(pixelscene.pixel_word("BERKAY", tx, 104, 12, "url(#wmG)",
-                                   "#5a2e10" if night else "#e6c79c"))
-    p.append('<text x="%d" y="234" font-family="%s" font-size="15" fill="%s">'
-             '@KaramelliS  ·  18  ·  Tokat, Türkiye  ·  on GitHub since %s</text>'
-             % (tx, SANS, t["ink2"], esc(since)))
-    p.append('<text x="%d" y="274" font-family="%s" font-size="21" font-weight="500" '
+    p.append(pixelscene.pixel_word("BERKAY", M, 92, 12, tx["name"]))
+    p.append('<text x="%d" y="214" font-family="%s" font-size="16" fill="%s">'
+             '@KaramelliS  ·  18  ·  Tokat, Türkiye</text>' % (M, SANS, tx["sub"]))
+    p.append('<text x="%d" y="256" font-family="%s" font-size="22" font-weight="500" '
              'fill="%s">I\'d rather speak the protocol than drive a browser.</text>'
-             % (tx, SANS, t["ink"]))
-
-    px = tx
-    for label, dot in (("Rust", t["amber"]), ("Node.js", t["olive"]),
-                       ("Python", t["amber_hi"]), ("%d public projects" % projects, None)):
-        svg, w = pill(t, px, 296, label, dot)
-        p += svg
-        px += w + 10
+             % (M, SANS, tx["body"]))
+    p.append('<text x="%d" y="290" font-family="%s" font-size="14" fill="%s">'
+             'Rust, Node.js and Python  ·  %d public projects  ·  on GitHub since %s</text>'
+             % (M, SANS, tx["meta"], projects, esc(since)))
 
     p.append("</svg>")
     return "\n".join(p) + "\n"
@@ -148,7 +85,7 @@ def build_header(theme_name, u, projects):
 
 def build_fields(theme_name, cc, repo_count, peak, opened, private):
     t = THEMES[theme_name]
-    H = 222
+    H = 214
     cal = cc["contributionCalendar"]
     since = datetime.strptime(opened, "%Y-%m-%d").strftime("%d %b %Y")
     cards = [
@@ -167,18 +104,16 @@ def build_fields(theme_name, cc, repo_count, peak, opened, private):
     gap = 16
     cw = (CONTENT - 3 * gap) / 4
     for i, (label, value, sub) in enumerate(cards):
-        x, y = M + i * (cw + gap), 72
-        p.append('<rect x="%.1f" y="%d" width="%.1f" height="122" rx="14" fill="%s" '
+        x, y = M + i * (cw + gap), 70
+        p.append('<rect x="%.1f" y="%d" width="%.1f" height="112" rx="12" fill="%s" '
                  'stroke="%s"/>' % (x, y, cw, t["surface"], t["line"]))
-        p.append('<rect x="%.1f" y="%d" width="36" height="3" rx="1.5" fill="url(#amberG)"/>'
-                 % (x + 20, y + 18))
         p.append('<text x="%.1f" y="%d" font-family="%s" font-size="13" fill="%s">%s</text>'
-                 % (x + 20, y + 44, SANS, t["ink3"], esc(label)))
-        p.append('<text x="%.1f" y="%d" font-family="%s" font-size="40" font-weight="700" '
-                 'fill="%s" letter-spacing="-1" style="font-variant-numeric:tabular-nums">'
-                 '%s</text>' % (x + 18, y + 88, SANS, t["ink"], format(value, ",")))
+                 % (x + 20, y + 30, SANS, t["ink3"], esc(label)))
+        p.append('<text x="%.1f" y="%d" font-family="%s" font-size="38" font-weight="700" '
+                 'fill="%s" letter-spacing="-0.5" style="font-variant-numeric:tabular-nums">'
+                 '%s</text>' % (x + 19, y + 74, SANS, t["ink"], format(value, ",")))
         p.append('<text x="%.1f" y="%d" font-family="%s" font-size="12.5" fill="%s">%s</text>'
-                 % (x + 20, y + 110, SANS, t["ink3"], esc(sub)))
+                 % (x + 20, y + 97, SANS, t["ink3"], esc(sub)))
 
     p.append("</svg>")
     return "\n".join(p) + "\n"
@@ -223,12 +158,12 @@ def build_calendar(theme_name, u):
     p += title(t, "contributions", "%s in the last year  ·  best day %d" % (format(total, ","), peak))
 
     if dead:
-        p.append('<rect x="%d" y="%d" width="%d" height="%d" rx="10" fill="%s"/>'
+        p.append('<rect x="%d" y="%d" width="%d" height="%d" rx="8" fill="%s"/>'
                  % (gx, top, void_w, grid_h, t["surface"]))
-        p.append('<rect x="%d" y="%d" width="%d" height="%d" rx="10" fill="url(#hatch)" '
-                 'opacity="0.6"/>' % (gx, top, void_w, grid_h))
+        p.append('<rect x="%d" y="%d" width="%d" height="%d" rx="8" fill="url(#hatch)"/>'
+                 % (gx, top, void_w, grid_h))
         cy = top + grid_h / 2
-        p.append('<rect x="%d" y="%.1f" width="%d" height="64" rx="10" fill="%s" stroke="%s"/>'
+        p.append('<rect x="%d" y="%.1f" width="%d" height="64" rx="8" fill="%s" stroke="%s"/>'
                  % (gx + 10, cy - 32, void_w - 20, t["bg"], t["line"]))
         p.append('<text x="%.1f" y="%.1f" font-family="%s" font-size="18" font-weight="700" '
                  'fill="%s" text-anchor="middle">%d weeks</text>'
@@ -249,7 +184,7 @@ def build_calendar(theme_name, u):
             continue
         seen.add(d.month)
         if i == 0 and d.day > 20:
-            continue                # a month that starts mid-week; its label would collide
+            continue
         p.append('<text x="%.1f" y="%d" font-family="%s" font-size="12" fill="%s">%s</text>'
                  % (lx + i * cw, top - 12, SANS, t["ink3"], MONTHS[d.month - 1]))
 
@@ -261,7 +196,7 @@ def build_calendar(theme_name, u):
             day = datetime.strptime(d["date"], "%Y-%m-%d").date()
             cnt = d["contributionCount"]
             if day < opened:
-                p.append('<rect x="%.2f" y="%.1f" width="%.2f" height="%d" rx="6" fill="none" '
+                p.append('<rect x="%.2f" y="%.1f" width="%.2f" height="%d" rx="3" fill="none" '
                          'stroke="%s" stroke-dasharray="3 3"/>'
                          % (x + 0.5, y + 0.5, cw - gap - 1, ch - gap - 1, t["line"]))
                 continue
@@ -273,10 +208,9 @@ def build_calendar(theme_name, u):
 
     if peak_cell:
         x, y = peak_cell
-        p.append('<rect x="%.2f" y="%.1f" width="%.2f" height="%d" rx="8" fill="none" '
-                 'stroke="%s" stroke-width="2"%s/>'
-                 % (x - 3, y - 3, cw - gap + 6, ch - gap + 6, t["amber_hi"],
-                    ' filter="url(#glow)"' if t["glow"] else ""))
+        p.append('<rect x="%.2f" y="%.1f" width="%.2f" height="%d" rx="5" fill="none" '
+                 'stroke="%s" stroke-width="2"/>'
+                 % (x - 3, y - 3, cw - gap + 6, ch - gap + 6, t["ink2"]))
 
     ly = top + grid_h + 30
     p.append('<text x="%d" y="%d" font-family="%s" font-size="12" fill="%s">'
@@ -285,7 +219,7 @@ def build_calendar(theme_name, u):
     p.append('<text x="%d" y="%d" font-family="%s" font-size="12" fill="%s" '
              'text-anchor="end">less</text>' % (lx0 - 8, ly + 12, SANS, t["ink3"]))
     for i, c in enumerate(t["heat"]):
-        p.append('<rect x="%d" y="%d" width="17" height="17" rx="4" fill="%s"/>'
+        p.append('<rect x="%d" y="%d" width="17" height="17" rx="3" fill="%s"/>'
                  % (lx0 + i * 22, ly - 1, c))
     p.append('<text x="%d" y="%d" font-family="%s" font-size="12" fill="%s">more</text>'
              % (lx0 + 5 * 22 + 4, ly + 12, SANS, t["ink3"]))
@@ -319,7 +253,7 @@ def build_segments(theme_name, projects, lang_colour):
                "%s → %s" % (lo.strftime("%d %b"), hi.strftime("%d %b %Y")))
 
     for i in range(0, len(items), 2):
-        p.append('<rect x="%d" y="%d" width="%d" height="%d" rx="8" fill="%s" opacity="0.6"/>'
+        p.append('<rect x="%d" y="%d" width="%d" height="%d" rx="6" fill="%s"/>'
                  % (M - 12, top + i * rh, CONTENT + 24, rh, t["surface"]))
 
     cur = date(lo.year, lo.month, 1)
@@ -343,12 +277,11 @@ def build_segments(theme_name, projects, lang_colour):
         p.append('<text x="%d" y="%.1f" font-family="%s" font-size="13.5" fill="%s">%s</text>'
                  % (M, cy + 5, SANS, t["ink2"], esc(r["name"])))
         if x1 - x0 < 12:
-            p.append('<circle cx="%.1f" cy="%.1f" r="5.5" fill="%s"/>' % (x0 + 3, cy, colour))
+            p.append('<rect x="%.1f" y="%.1f" width="10" height="10" rx="2" fill="%s"/>'
+                     % (x0 - 2, cy - 5, colour))
         else:
-            p.append('<rect x="%.1f" y="%.1f" width="%.1f" height="10" rx="5" fill="%s"/>'
+            p.append('<rect x="%.1f" y="%.1f" width="%.1f" height="10" rx="2" fill="%s"/>'
                      % (x0, cy - 5, x1 - x0, colour))
-            p.append('<circle cx="%.1f" cy="%.1f" r="6" fill="%s"%s/>'
-                     % (x1 - 5, cy, colour, ' filter="url(#glow)"' if t["glow"] else ""))
         days = (b - a).days
         p.append('<text x="%d" y="%.1f" font-family="%s" font-size="12.5" fill="%s" '
                  'text-anchor="end">%s</text>'
@@ -396,12 +329,12 @@ def build_langs(theme_name, repos):
     total = sum(agg.values()) or 1
     colours = language_colours(theme_name, repos)
 
-    bar_y, bar_h = 78, 18
+    bar_y, bar_h = 78, 16
     rows = items[:6]
     per_col = (len(rows) + 1) // 2
     H = bar_y + bar_h + 40 + per_col * 40 + 50
 
-    clip = ('<clipPath id="barClip"><rect x="%d" y="%d" width="%d" height="%d" rx="9"/>'
+    clip = ('<clipPath id="barClip"><rect x="%d" y="%d" width="%d" height="%d" rx="4"/>'
             '</clipPath>' % (M, bar_y, CONTENT, bar_h))
     p = head(W, H, "Languages: %s of source across %d languages" % (kb(total), len(items)))
     p += plate(t, W, H, clip)
@@ -426,15 +359,16 @@ def build_langs(theme_name, repos):
         x0 = M + col * (colw + 48)
         y = bar_y + bar_h + 48 + row * 40
         share = size / total
-        p.append('<circle cx="%.1f" cy="%d" r="6" fill="%s"/>' % (x0 + 6, y - 5, colours[name]))
+        p.append('<rect x="%.1f" y="%d" width="11" height="11" rx="2" fill="%s"/>'
+                 % (x0, y - 10, colours[name]))
         p.append('<text x="%.1f" y="%d" font-family="%s" font-size="15" font-weight="600" '
                  'fill="%s">%s</text>' % (x0 + 22, y, SANS, t["ink"], esc(name)))
         p.append('<text x="%.1f" y="%d" font-family="%s" font-size="12.5" fill="%s">%s</text>'
                  % (x0 + 150, y, SANS, t["ink3"], kb(size)))
         bx, bw = x0 + 220, colw - 290
-        p.append('<rect x="%.1f" y="%d" width="%.1f" height="6" rx="3" fill="%s"/>'
+        p.append('<rect x="%.1f" y="%d" width="%.1f" height="6" rx="2" fill="%s"/>'
                  % (bx, y - 8, bw, t["line2"]))
-        p.append('<rect x="%.1f" y="%d" width="%.1f" height="6" rx="3" fill="%s"/>'
+        p.append('<rect x="%.1f" y="%d" width="%.1f" height="6" rx="2" fill="%s"/>'
                  % (bx, y - 8, max(6.0, bw * share / top_share), colours[name]))
         p.append('<text x="%.1f" y="%d" font-family="%s" font-size="14" fill="%s" '
                  'text-anchor="end" style="font-variant-numeric:tabular-nums">%.1f%%</text>'

@@ -1,29 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 222" width="1200" height="222" role="img" aria-label="Activity: 1476 contributions, 543 commits, 20 repositories, best day 62">
-<defs><linearGradient id="bgG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#faf5ec"/><stop offset="1" stop-color="#efe5d5"/></linearGradient><linearGradient id="amberG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c0661c"/><stop offset="1" stop-color="#e39a4a"/></linearGradient><filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter><filter id="soft" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="14"/></filter><filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="1.0" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="1.4" height="8" fill="#ddd0bc"/></pattern></defs>
-<rect width="1200" height="222" rx="20" fill="url(#bgG)"/>
-<rect width="1200" height="222" rx="20" filter="url(#grain)" opacity="0.05"/>
-<rect x="0.75" y="0.75" width="1198.5" height="220.5" rx="19.2" fill="none" stroke="#ddd0bc" stroke-width="1.5"/>
-<rect x="56" y="39" width="8" height="8" fill="#c0661c"/>
-<text x="74" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1e1813">activity</text>
-<text x="1144" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#8a7661" text-anchor="end">on GitHub since 20 Jun 2026</text>
-<rect x="56.0" y="72" width="260.0" height="122" rx="14" fill="#efe6d7" stroke="#ddd0bc"/>
-<rect x="76.0" y="90" width="36" height="3" rx="1.5" fill="url(#amberG)"/>
-<text x="76.0" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#8a7661">contributions</text>
-<text x="74.0" y="160" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#1e1813" letter-spacing="-1" style="font-variant-numeric:tabular-nums">1,476</text>
-<text x="76.0" y="182" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8a7661">public repositories</text>
-<rect x="332.0" y="72" width="260.0" height="122" rx="14" fill="#efe6d7" stroke="#ddd0bc"/>
-<rect x="352.0" y="90" width="36" height="3" rx="1.5" fill="url(#amberG)"/>
-<text x="352.0" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#8a7661">commits</text>
-<text x="350.0" y="160" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#1e1813" letter-spacing="-1" style="font-variant-numeric:tabular-nums">543</text>
-<text x="352.0" y="182" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8a7661">authored by me</text>
-<rect x="608.0" y="72" width="260.0" height="122" rx="14" fill="#efe6d7" stroke="#ddd0bc"/>
-<rect x="628.0" y="90" width="36" height="3" rx="1.5" fill="url(#amberG)"/>
-<text x="628.0" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#8a7661">repositories</text>
-<text x="626.0" y="160" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#1e1813" letter-spacing="-1" style="font-variant-numeric:tabular-nums">20</text>
-<text x="628.0" y="182" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8a7661">public, no forks</text>
-<rect x="884.0" y="72" width="260.0" height="122" rx="14" fill="#efe6d7" stroke="#ddd0bc"/>
-<rect x="904.0" y="90" width="36" height="3" rx="1.5" fill="url(#amberG)"/>
-<text x="904.0" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#8a7661">best day</text>
-<text x="902.0" y="160" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#1e1813" letter-spacing="-1" style="font-variant-numeric:tabular-nums">62</text>
-<text x="904.0" y="182" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8a7661">contributions in 24 hours</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 214" width="1200" height="214" role="img" aria-label="Activity: 1476 contributions, 543 commits, 20 repositories, best day 62">
+<defs><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="1.4" height="8" fill="#dfe5d6"/></pattern></defs>
+<rect x="0.75" y="0.75" width="1198.5" height="212.5" rx="15.2" fill="#fafbf7" stroke="#dfe5d6" stroke-width="1.5"/>
+<rect x="56" y="39" width="8" height="8" fill="#3d7f3a"/>
+<text x="74" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1c2a1e">activity</text>
+<text x="1144" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#7a8676" text-anchor="end">on GitHub since 20 Jun 2026</text>
+<rect x="56.0" y="70" width="260.0" height="112" rx="12" fill="#f1f4ec" stroke="#dfe5d6"/>
+<text x="76.0" y="100" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#7a8676">contributions</text>
+<text x="75.0" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#1c2a1e" letter-spacing="-0.5" style="font-variant-numeric:tabular-nums">1,476</text>
+<text x="76.0" y="167" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#7a8676">public repositories</text>
+<rect x="332.0" y="70" width="260.0" height="112" rx="12" fill="#f1f4ec" stroke="#dfe5d6"/>
+<text x="352.0" y="100" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#7a8676">commits</text>
+<text x="351.0" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#1c2a1e" letter-spacing="-0.5" style="font-variant-numeric:tabular-nums">543</text>
+<text x="352.0" y="167" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#7a8676">authored by me</text>
+<rect x="608.0" y="70" width="260.0" height="112" rx="12" fill="#f1f4ec" stroke="#dfe5d6"/>
+<text x="628.0" y="100" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#7a8676">repositories</text>
+<text x="627.0" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#1c2a1e" letter-spacing="-0.5" style="font-variant-numeric:tabular-nums">20</text>
+<text x="628.0" y="167" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#7a8676">public, no forks</text>
+<rect x="884.0" y="70" width="260.0" height="112" rx="12" fill="#f1f4ec" stroke="#dfe5d6"/>
+<text x="904.0" y="100" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#7a8676">best day</text>
+<text x="903.0" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#1c2a1e" letter-spacing="-0.5" style="font-variant-numeric:tabular-nums">62</text>
+<text x="904.0" y="167" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#7a8676">contributions in 24 hours</text>
 </svg>

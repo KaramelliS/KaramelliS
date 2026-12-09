@@ -353,10 +353,10 @@ GitHub GraphQL API, on a schedule and on every push
 no number that can quietly go stale.
 
 The header is pixel art drawn by
-[`scripts/pixelscene.py`](scripts/pixelscene.py): pines, a cabin with its light
-on and a streetlight — at night on GitHub's dark theme, at sunset on the light
-one. The name is set in a 5×7 pixel font drawn as rects, because no webfont
-survives GitHub's SVG sanitiser.
+[`scripts/pixelscene.py`](scripts/pixelscene.py): snow on the far mountains, a
+pine forest, a pond and a meadow, painted on a 150×50 grid. The name is set in a
+5×7 pixel font drawn as rects, because no webfont survives GitHub's SVG
+sanitiser.
 
 Each figure is written twice, once per theme, and paired in a `<picture>`, so a
 reader on GitHub's light theme is not handed a black slab.

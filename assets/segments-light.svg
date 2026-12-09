@@ -1,95 +1,85 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 690" width="1200" height="690" role="img" aria-label="Timeline: 19 projects between 2026-06-30 and 2026-11-25">
-<defs><linearGradient id="bgG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#faf5ec"/><stop offset="1" stop-color="#efe5d5"/></linearGradient><linearGradient id="amberG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c0661c"/><stop offset="1" stop-color="#e39a4a"/></linearGradient><filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter><filter id="soft" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="14"/></filter><filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="1.0" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="1.4" height="8" fill="#ddd0bc"/></pattern></defs>
-<rect width="1200" height="690" rx="20" fill="url(#bgG)"/>
-<rect width="1200" height="690" rx="20" filter="url(#grain)" opacity="0.05"/>
-<rect x="0.75" y="0.75" width="1198.5" height="688.5" rx="19.2" fill="none" stroke="#ddd0bc" stroke-width="1.5"/>
-<rect x="56" y="39" width="8" height="8" fill="#c0661c"/>
-<text x="74" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1e1813">projects over time</text>
-<text x="1144" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#8a7661" text-anchor="end">30 Jun → 25 Nov 2026</text>
-<rect x="44" y="100" width="1112" height="28" rx="8" fill="#efe6d7" opacity="0.6"/>
-<rect x="44" y="156" width="1112" height="28" rx="8" fill="#efe6d7" opacity="0.6"/>
-<rect x="44" y="212" width="1112" height="28" rx="8" fill="#efe6d7" opacity="0.6"/>
-<rect x="44" y="268" width="1112" height="28" rx="8" fill="#efe6d7" opacity="0.6"/>
-<rect x="44" y="324" width="1112" height="28" rx="8" fill="#efe6d7" opacity="0.6"/>
-<rect x="44" y="380" width="1112" height="28" rx="8" fill="#efe6d7" opacity="0.6"/>
-<rect x="44" y="436" width="1112" height="28" rx="8" fill="#efe6d7" opacity="0.6"/>
-<rect x="44" y="492" width="1112" height="28" rx="8" fill="#efe6d7" opacity="0.6"/>
-<rect x="44" y="548" width="1112" height="28" rx="8" fill="#efe6d7" opacity="0.6"/>
-<rect x="44" y="604" width="1112" height="28" rx="8" fill="#efe6d7" opacity="0.6"/>
-<path d="M281.8 94 v538" stroke="#ddd0bc" stroke-dasharray="2 5"/>
-<text x="287.3" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#8a7661">Jul</text>
-<path d="M444.7 94 v538" stroke="#ddd0bc" stroke-dasharray="2 5"/>
-<text x="450.2" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#8a7661">Aug</text>
-<path d="M607.7 94 v538" stroke="#ddd0bc" stroke-dasharray="2 5"/>
-<text x="613.2" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#8a7661">Sep</text>
-<path d="M765.4 94 v538" stroke="#ddd0bc" stroke-dasharray="2 5"/>
-<text x="770.9" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#8a7661">Oct</text>
-<path d="M928.3 94 v538" stroke="#ddd0bc" stroke-dasharray="2 5"/>
-<text x="933.8" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#8a7661">Nov</text>
-<text x="56" y="119.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#5b4b3b">shortlink-bypass</text>
-<rect x="276.0" y="109.0" width="262.8" height="10" rx="5" fill="#6d6b48"/>
-<circle cx="533.8" cy="114.0" r="6" fill="#6d6b48"/>
-<text x="1144" y="118.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8a7661" text-anchor="end">50 days</text>
-<text x="56" y="147.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#5b4b3b">comic-translator</text>
-<rect x="276.0" y="137.0" width="262.8" height="10" rx="5" fill="#6d6b48"/>
-<circle cx="533.8" cy="142.0" r="6" fill="#6d6b48"/>
-<text x="1144" y="146.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8a7661" text-anchor="end">50 days</text>
-<text x="56" y="175.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#5b4b3b">valorant-fandom</text>
-<rect x="328.6" y="165.0" width="210.3" height="10" rx="5" fill="#887752"/>
-<circle cx="533.8" cy="170.0" r="6" fill="#887752"/>
-<text x="1144" y="174.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8a7661" text-anchor="end">40 days</text>
-<text x="56" y="203.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#5b4b3b">agent-setup</text>
-<rect x="375.9" y="193.0" width="163.0" height="10" rx="5" fill="#bfb2a0"/>
-<circle cx="533.8" cy="198.0" r="6" fill="#bfb2a0"/>
-<text x="1144" y="202.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8a7661" text-anchor="end">31 days</text>
-<text x="56" y="231.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#5b4b3b">cloudflare-temp-sms</text>
-<rect x="381.1" y="221.0" width="157.7" height="10" rx="5" fill="#d68a42"/>
-<circle cx="533.8" cy="226.0" r="6" fill="#d68a42"/>
-<text x="1144" y="230.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8a7661" text-anchor="end">30 days</text>
-<text x="56" y="259.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#5b4b3b">aterkeep</text>
-<rect x="486.3" y="249.0" width="425.8" height="10" rx="5" fill="#a57c51"/>
-<circle cx="907.1" cy="254.0" r="6" fill="#a57c51"/>
-<text x="1144" y="258.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8a7661" text-anchor="end">81 days</text>
-<text x="56" y="287.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#5b4b3b">auto-ominous</text>
-<rect x="496.8" y="277.0" width="42.1" height="10" rx="5" fill="#bfb2a0"/>
-<circle cx="533.8" cy="282.0" r="6" fill="#bfb2a0"/>
-<text x="1144" y="286.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8a7661" text-anchor="end">8 days</text>
-<text x="56" y="315.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#5b4b3b">reread</text>
-<circle cx="547.1" cy="310.0" r="5.5" fill="#a57c51"/>
-<text x="1144" y="314.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8a7661" text-anchor="end">one day</text>
-<text x="56" y="343.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#5b4b3b">curfew</text>
-<circle cx="547.1" cy="338.0" r="5.5" fill="#a57c51"/>
-<text x="1144" y="342.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8a7661" text-anchor="end">one day</text>
-<text x="56" y="371.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#5b4b3b">kablo</text>
-<circle cx="557.6" cy="366.0" r="5.5" fill="#bfb2a0"/>
-<text x="1144" y="370.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8a7661" text-anchor="end">one day</text>
-<text x="56" y="399.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#5b4b3b">nimbus-cloud-gaming</text>
-<circle cx="599.7" cy="394.0" r="5.5" fill="#887752"/>
-<text x="1144" y="398.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8a7661" text-anchor="end">one day</text>
-<text x="56" y="427.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#5b4b3b">claude-desktop-glm</text>
-<circle cx="610.2" cy="422.0" r="5.5" fill="#bfb2a0"/>
-<text x="1144" y="426.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8a7661" text-anchor="end">one day</text>
-<text x="56" y="455.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#5b4b3b">astor-web</text>
-<circle cx="620.7" cy="450.0" r="5.5" fill="#b5601b"/>
-<text x="1144" y="454.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8a7661" text-anchor="end">one day</text>
-<text x="56" y="483.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#5b4b3b">netportal</text>
-<circle cx="641.7" cy="478.0" r="5.5" fill="#887752"/>
-<text x="1144" y="482.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8a7661" text-anchor="end">one day</text>
-<text x="56" y="511.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#5b4b3b">kaesra</text>
-<circle cx="778.4" cy="506.0" r="5.5" fill="#a09282"/>
-<text x="1144" y="510.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8a7661" text-anchor="end">one day</text>
-<text x="56" y="539.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#5b4b3b">claude-custom-models</text>
-<circle cx="783.6" cy="534.0" r="5.5" fill="#d68a42"/>
-<text x="1144" y="538.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8a7661" text-anchor="end">one day</text>
-<text x="56" y="567.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#5b4b3b">uwu-assets</text>
-<rect x="975.1" y="557.0" width="26.3" height="10" rx="5" fill="#bfb2a0"/>
-<circle cx="996.4" cy="562.0" r="6" fill="#bfb2a0"/>
-<text x="1144" y="566.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8a7661" text-anchor="end">5 days</text>
-<text x="56" y="595.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#5b4b3b">qwen2api</text>
-<circle cx="1009.7" cy="590.0" r="5.5" fill="#d68a42"/>
-<text x="1144" y="594.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8a7661" text-anchor="end">one day</text>
-<text x="56" y="623.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#5b4b3b">chromium-oscrypt-notes</text>
-<circle cx="1057.0" cy="618.0" r="5.5" fill="#6d6b48"/>
-<text x="1144" y="622.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8a7661" text-anchor="end">one day</text>
-<text x="56" y="668" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#8a7661">from the day a repository was created to its last push  ·  colour is the main language</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 690" width="1200" height="690" role="img" aria-label="Timeline: 19 projects between 2026-06-30 and 2026-11-25">
+<defs><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="1.4" height="8" fill="#dfe5d6"/></pattern></defs>
+<rect x="0.75" y="0.75" width="1198.5" height="688.5" rx="15.2" fill="#fafbf7" stroke="#dfe5d6" stroke-width="1.5"/>
+<rect x="56" y="39" width="8" height="8" fill="#3d7f3a"/>
+<text x="74" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1c2a1e">projects over time</text>
+<text x="1144" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#7a8676" text-anchor="end">30 Jun → 25 Nov 2026</text>
+<rect x="44" y="100" width="1112" height="28" rx="6" fill="#f1f4ec"/>
+<rect x="44" y="156" width="1112" height="28" rx="6" fill="#f1f4ec"/>
+<rect x="44" y="212" width="1112" height="28" rx="6" fill="#f1f4ec"/>
+<rect x="44" y="268" width="1112" height="28" rx="6" fill="#f1f4ec"/>
+<rect x="44" y="324" width="1112" height="28" rx="6" fill="#f1f4ec"/>
+<rect x="44" y="380" width="1112" height="28" rx="6" fill="#f1f4ec"/>
+<rect x="44" y="436" width="1112" height="28" rx="6" fill="#f1f4ec"/>
+<rect x="44" y="492" width="1112" height="28" rx="6" fill="#f1f4ec"/>
+<rect x="44" y="548" width="1112" height="28" rx="6" fill="#f1f4ec"/>
+<rect x="44" y="604" width="1112" height="28" rx="6" fill="#f1f4ec"/>
+<path d="M281.8 94 v538" stroke="#dfe5d6" stroke-dasharray="2 5"/>
+<text x="287.3" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#7a8676">Jul</text>
+<path d="M444.7 94 v538" stroke="#dfe5d6" stroke-dasharray="2 5"/>
+<text x="450.2" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#7a8676">Aug</text>
+<path d="M607.7 94 v538" stroke="#dfe5d6" stroke-dasharray="2 5"/>
+<text x="613.2" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#7a8676">Sep</text>
+<path d="M765.4 94 v538" stroke="#dfe5d6" stroke-dasharray="2 5"/>
+<text x="770.9" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#7a8676">Oct</text>
+<path d="M928.3 94 v538" stroke="#dfe5d6" stroke-dasharray="2 5"/>
+<text x="933.8" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#7a8676">Nov</text>
+<text x="56" y="119.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#455543">shortlink-bypass</text>
+<rect x="276.0" y="109.0" width="262.8" height="10" rx="2" fill="#7d8fa3"/>
+<text x="1144" y="118.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#7a8676" text-anchor="end">50 days</text>
+<text x="56" y="147.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#455543">comic-translator</text>
+<rect x="276.0" y="137.0" width="262.8" height="10" rx="2" fill="#7d8fa3"/>
+<text x="1144" y="146.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#7a8676" text-anchor="end">50 days</text>
+<text x="56" y="175.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#455543">valorant-fandom</text>
+<rect x="328.6" y="165.0" width="210.3" height="10" rx="2" fill="#c9a45a"/>
+<text x="1144" y="174.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#7a8676" text-anchor="end">40 days</text>
+<text x="56" y="203.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#455543">agent-setup</text>
+<rect x="375.9" y="193.0" width="163.0" height="10" rx="2" fill="#c9cfc1"/>
+<text x="1144" y="202.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#7a8676" text-anchor="end">31 days</text>
+<text x="56" y="231.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#455543">cloudflare-temp-sms</text>
+<rect x="381.1" y="221.0" width="157.7" height="10" rx="2" fill="#4f8fc4"/>
+<text x="1144" y="230.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#7a8676" text-anchor="end">30 days</text>
+<text x="56" y="259.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#455543">aterkeep</text>
+<rect x="486.3" y="249.0" width="425.8" height="10" rx="2" fill="#8cbf56"/>
+<text x="1144" y="258.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#7a8676" text-anchor="end">81 days</text>
+<text x="56" y="287.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#455543">auto-ominous</text>
+<rect x="496.8" y="277.0" width="42.1" height="10" rx="2" fill="#c9cfc1"/>
+<text x="1144" y="286.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#7a8676" text-anchor="end">8 days</text>
+<text x="56" y="315.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#455543">reread</text>
+<rect x="542.1" y="305.0" width="10" height="10" rx="2" fill="#8cbf56"/>
+<text x="1144" y="314.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#7a8676" text-anchor="end">one day</text>
+<text x="56" y="343.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#455543">curfew</text>
+<rect x="542.1" y="333.0" width="10" height="10" rx="2" fill="#8cbf56"/>
+<text x="1144" y="342.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#7a8676" text-anchor="end">one day</text>
+<text x="56" y="371.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#455543">kablo</text>
+<rect x="552.6" y="361.0" width="10" height="10" rx="2" fill="#c9cfc1"/>
+<text x="1144" y="370.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#7a8676" text-anchor="end">one day</text>
+<text x="56" y="399.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#455543">nimbus-cloud-gaming</text>
+<rect x="594.7" y="389.0" width="10" height="10" rx="2" fill="#c9a45a"/>
+<text x="1144" y="398.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#7a8676" text-anchor="end">one day</text>
+<text x="56" y="427.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#455543">claude-desktop-glm</text>
+<rect x="605.2" y="417.0" width="10" height="10" rx="2" fill="#c9cfc1"/>
+<text x="1144" y="426.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#7a8676" text-anchor="end">one day</text>
+<text x="56" y="455.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#455543">astor-web</text>
+<rect x="615.7" y="445.0" width="10" height="10" rx="2" fill="#3d7f3a"/>
+<text x="1144" y="454.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#7a8676" text-anchor="end">one day</text>
+<text x="56" y="483.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#455543">netportal</text>
+<rect x="636.7" y="473.0" width="10" height="10" rx="2" fill="#c9a45a"/>
+<text x="1144" y="482.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#7a8676" text-anchor="end">one day</text>
+<text x="56" y="511.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#455543">kaesra</text>
+<rect x="773.4" y="501.0" width="10" height="10" rx="2" fill="#8a6a4a"/>
+<text x="1144" y="510.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#7a8676" text-anchor="end">one day</text>
+<text x="56" y="539.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#455543">claude-custom-models</text>
+<rect x="778.6" y="529.0" width="10" height="10" rx="2" fill="#4f8fc4"/>
+<text x="1144" y="538.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#7a8676" text-anchor="end">one day</text>
+<text x="56" y="567.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#455543">uwu-assets</text>
+<rect x="975.1" y="557.0" width="26.3" height="10" rx="2" fill="#c9cfc1"/>
+<text x="1144" y="566.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#7a8676" text-anchor="end">5 days</text>
+<text x="56" y="595.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#455543">qwen2api</text>
+<rect x="1004.7" y="585.0" width="10" height="10" rx="2" fill="#4f8fc4"/>
+<text x="1144" y="594.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#7a8676" text-anchor="end">one day</text>
+<text x="56" y="623.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#455543">chromium-oscrypt-notes</text>
+<rect x="1052.0" y="613.0" width="10" height="10" rx="2" fill="#7d8fa3"/>
+<text x="1144" y="622.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#7a8676" text-anchor="end">one day</text>
+<text x="56" y="668" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#7a8676">from the day a repository was created to its last push  ·  colour is the main language</text>
 </svg>
