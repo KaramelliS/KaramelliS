@@ -16,7 +16,7 @@ patterns all render (GitHub's sanitiser only touches inline SVG).
 from datetime import date, datetime
 
 from theme import MONO, SANS, THEMES, esc
-from wordmark import wordmark
+import pixelscene
 
 W = 1200
 M = 56
@@ -66,8 +66,8 @@ def plate(t, w, h, extra_defs=""):
 
 
 def title(t, text, right=None, y=48):
-    out = ['<circle cx="%d" cy="%d" r="4" fill="%s"%s/>'
-           % (M + 4, y - 5, t["amber"], ' filter="url(#glow)"' if t["glow"] else ""),
+    out = ['<rect x="%d" y="%d" width="8" height="8" fill="%s"%s/>'
+           % (M, y - 9, t["amber"], ' filter="url(#glow)"' if t["glow"] else ""),
            '<text x="%d" y="%d" font-family="%s" font-size="16" font-weight="600" '
            'fill="%s">%s</text>' % (M + 18, y, SANS, t["ink"], esc(text))]
     if right:
@@ -91,65 +91,52 @@ def pill(t, x, y, label, dot=None):
 
 # --------------------------------------------------------------------------- 0. header
 
-# Out-of-focus streetlights, as in the photo. Fixed positions: the figure must
-# be byte-identical between runs or the workflow would commit forever.
-BOKEH = [(1040, 86, 46, "amber", .42), (1124, 168, 28, "amber_hi", .50),
-         (952, 316, 62, "amber", .20), (1138, 330, 20, "amber_hi", .38),
-         (872, 112, 16, "amber_hi", .32), (1060, 262, 12, "ink", .16),
-         (790, 352, 26, "olive", .30), (980, 190, 9, "amber_hi", .45)]
-
-
 def build_header(theme_name, u, projects):
+    """A pixel-art landscape with the name set in a pixel font over it."""
     t = THEMES[theme_name]
     H = 400
     since = datetime.strptime(u["createdAt"][:10], "%Y-%m-%d").strftime("%b %Y")
-    avatar = u.get("avatarData")
+    night = t["glow"] > 0
 
-    ax, ay, ar = 200, 200, 118
-    extra = ('<linearGradient id="wmG" gradientUnits="userSpaceOnUse" x1="0" y1="0" '
-             'x2="0" y2="140"><stop offset="0.15" stop-color="%s"/>'
+    extra = ('<clipPath id="card"><rect width="%d" height="%d" rx="%d"/></clipPath>'
+             '<filter id="pxsoft" x="-200%%" y="-200%%" width="500%%" height="500%%">'
+             '<feGaussianBlur stdDeviation="2"/></filter>'
+             '<linearGradient id="wmG" gradientUnits="userSpaceOnUse" x1="0" y1="104" '
+             'x2="0" y2="188"><stop offset="0.1" stop-color="%s"/>'
              '<stop offset="1" stop-color="%s"/></linearGradient>'
-             '<linearGradient id="ringG" x1="0" y1="0" x2="1" y2="1">'
-             '<stop offset="0" stop-color="%s"/><stop offset="0.5" stop-color="%s" '
-             'stop-opacity="0.25"/><stop offset="1" stop-color="%s"/></linearGradient>'
-             '<clipPath id="face"><circle cx="%d" cy="%d" r="%d"/></clipPath>'
-             % (t["wm_top"], t["wm_bot"], t["amber_hi"], t["amber"], t["amber"], ax, ay, ar))
+             '<linearGradient id="veil" x1="0" y1="0" x2="1" y2="0">'
+             '<stop offset="0" stop-color="%s" stop-opacity="0.55"/>'
+             '<stop offset="0.55" stop-color="%s" stop-opacity="0"/></linearGradient>'
+             % (W, H, R, t["wm_top"], t["wm_bot"], t["bg"], t["bg"]))
 
     p = head(W, H, "Berkay, @KaramelliS — 18, Tokat, Türkiye. "
-             "I'd rather speak the protocol than drive a browser.")
-    p += plate(t, W, H, extra)
+             "I'd rather speak the protocol than drive a browser. "
+             "Pixel-art landscape: pines, a cabin with its light on and a streetlight.")
+    p += defs(t, extra)
+    p.append('<g clip-path="url(#card)">')
+    p.append(pixelscene.scene(theme_name))
+    # A faint veil on the left keeps the words readable over the sky.
+    p.append('<rect width="%d" height="%d" fill="url(#veil)"/>' % (W, H))
+    p.append("</g>")
+    p.append('<rect x="0.75" y="0.75" width="%.1f" height="%.1f" rx="%.1f" fill="none" '
+             'stroke="%s" stroke-width="1.5"/>' % (W - 1.5, H - 1.5, R - 0.75, t["line"]))
 
-    for x, y, r, key, op in BOKEH:
-        p.append('<circle cx="%d" cy="%d" r="%d" fill="%s" opacity="%.2f" filter="url(#soft)"/>'
-                 % (x, y, r, t[key], op * (1 if t["glow"] else 0.55)))
-
-    # --- the photo
-    p.append('<circle cx="%d" cy="%d" r="%d" fill="%s" opacity="%.2f" filter="url(#soft)"/>'
-             % (ax, ay, ar + 10, t["amber"], 0.35 if t["glow"] else 0.18))
-    p.append('<circle cx="%d" cy="%d" r="%d" fill="%s"/>' % (ax, ay, ar, t["surface"]))
-    if avatar:
-        p.append('<image x="%d" y="%d" width="%d" height="%d" clip-path="url(#face)" '
-                 'preserveAspectRatio="xMidYMid slice" href="%s" xlink:href="%s"/>'
-                 % (ax - ar, ay - ar, 2 * ar, 2 * ar, avatar, avatar))
-    p.append('<circle cx="%d" cy="%d" r="%d" fill="none" stroke="url(#ringG)" '
-             'stroke-width="3"/>' % (ax, ay, ar + 7))
-
-    # --- the words
-    tx = 384
-    p.append('<text x="%d" y="104" font-family="%s" font-size="13" font-weight="600" '
+    tx = M
+    p.append('<text x="%d" y="88" font-family="%s" font-size="13" font-weight="700" '
              'fill="%s" letter-spacing="3">HEY, I\'M</text>' % (tx, SANS, t["amber"]))
-    mark, _, _ = wordmark("BERKAY", tx, 122, 0.6, "url(#wmG)")
-    p.append(mark)
-    p.append('<text x="%d" y="246" font-family="%s" font-size="16" fill="%s">'
+    p.append(pixelscene.pixel_word("BERKAY", tx, 104, 12, "url(#wmG)",
+                                   "#5a2e10" if night else "#e6c79c"))
+    p.append('<text x="%d" y="234" font-family="%s" font-size="15" fill="%s">'
              '@KaramelliS  ·  18  ·  Tokat, Türkiye  ·  on GitHub since %s</text>'
-             % (tx, SANS, t["ink3"], esc(since)))
-    p.append('<text x="%d" y="290" font-family="%s" font-size="23" fill="%s">'
-             'I\'d rather speak the protocol than drive a browser.</text>' % (tx, SANS, t["ink"]))
+             % (tx, SANS, t["ink2"], esc(since)))
+    p.append('<text x="%d" y="274" font-family="%s" font-size="21" font-weight="500" '
+             'fill="%s">I\'d rather speak the protocol than drive a browser.</text>'
+             % (tx, SANS, t["ink"]))
 
     px = tx
     for label, dot in (("Rust", t["amber"]), ("Node.js", t["olive"]),
                        ("Python", t["amber_hi"]), ("%d public projects" % projects, None)):
-        svg, w = pill(t, px, 318, label, dot)
+        svg, w = pill(t, px, 296, label, dot)
         p += svg
         px += w + 10
 
@@ -279,7 +266,7 @@ def build_calendar(theme_name, u):
                          % (x + 0.5, y + 0.5, cw - gap - 1, ch - gap - 1, t["line"]))
                 continue
             lvl = 0 if cnt == 0 else 1 + min(3, int(3 * (cnt - 1) / max(1, peak - 1)))
-            p.append('<rect x="%.2f" y="%.1f" width="%.2f" height="%d" rx="6" fill="%s"/>'
+            p.append('<rect x="%.2f" y="%.1f" width="%.2f" height="%d" rx="3" fill="%s"/>'
                      % (x, y, cw - gap, ch - gap, t["heat"][lvl]))
             if cnt == peak and peak_cell is None:
                 peak_cell = (x, y)

@@ -1,7 +1,7 @@
 <!--fig-header-->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img alt="Berkay, @KaramelliS. 18, Tokat, Türkiye. I'd rather speak the protocol than drive a browser." src="assets/header-light.svg" width="100%">
+  <img alt="Berkay, @KaramelliS. 18, Tokat, Türkiye. I'd rather speak the protocol than drive a browser. A pixel-art landscape of pines, a cabin and a streetlight." src="assets/header-light.svg" width="100%">
 </picture>
 <!--/fig-header-->
 
@@ -352,11 +352,11 @@ GitHub GraphQL API, on a schedule and on every push
 [in Actions](.github/workflows/refresh.yml). No badge service, nothing hand-typed,
 no number that can quietly go stale.
 
-The look is taken from my profile photo — a car at night, a streetlight, lights
-out of focus behind glass — so the page reads as one thing rather than a stack of
-widgets. The photo itself is fetched on every run and embedded in the header, so
-changing it on GitHub changes the page. The wordmark is drawn as paths rather than
-set in a font, because no webfont survives GitHub's SVG sanitiser.
+The header is pixel art drawn by
+[`scripts/pixelscene.py`](scripts/pixelscene.py): pines, a cabin with its light
+on and a streetlight — at night on GitHub's dark theme, at sunset on the light
+one. The name is set in a 5×7 pixel font drawn as rects, because no webfont
+survives GitHub's SVG sanitiser.
 
 Each figure is written twice, once per theme, and paired in a `<picture>`, so a
 reader on GitHub's light theme is not handed a black slab.

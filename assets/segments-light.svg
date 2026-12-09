@@ -3,7 +3,7 @@
 <rect width="1200" height="690" rx="20" fill="url(#bgG)"/>
 <rect width="1200" height="690" rx="20" filter="url(#grain)" opacity="0.05"/>
 <rect x="0.75" y="0.75" width="1198.5" height="688.5" rx="19.2" fill="none" stroke="#ddd0bc" stroke-width="1.5"/>
-<circle cx="60" cy="43" r="4" fill="#c0661c"/>
+<rect x="56" y="39" width="8" height="8" fill="#c0661c"/>
 <text x="74" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1e1813">projects over time</text>
 <text x="1144" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#8a7661" text-anchor="end">30 Jun → 25 Nov 2026</text>
 <rect x="44" y="100" width="1112" height="28" rx="8" fill="#efe6d7" opacity="0.6"/>
