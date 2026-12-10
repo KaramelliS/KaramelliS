@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 427" width="1200" height="427" role="img" aria-label="Contribution calendar: 1477 contributions, best day 62. 27 weeks before the account existed are folded into one band.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 427" width="1200" height="427" role="img" aria-label="Contribution calendar: 1988 contributions, best day 507. 27 weeks before the account existed are folded into one band.">
 <defs><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="1.4" height="8" fill="#dfe5d6"/></pattern></defs>
 <rect x="0.75" y="0.75" width="1198.5" height="425.5" rx="15.2" fill="#fafbf7" stroke="#dfe5d6" stroke-width="1.5"/>
 <rect x="56" y="39" width="8" height="8" fill="#3d7f3a"/>
 <text x="74" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1c2a1e">contributions</text>
-<text x="1144" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#7a8676" text-anchor="end">1,477 in the last year  ·  best day 62</text>
+<text x="1144" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#7a8676" text-anchor="end">1,988 in the last year  ·  best day 507</text>
 <rect x="96" y="96" width="116" height="261" rx="8" fill="#f1f4ec"/>
 <rect x="96" y="96" width="116" height="261" rx="8" fill="url(#hatch)"/>
 <rect x="106" y="194.5" width="96" height="64" rx="8" fill="#fafbf7" stroke="#dfe5d6"/>
@@ -68,7 +68,7 @@
 <rect x="439.00" y="248.0" width="30.50" height="33" rx="3" fill="#c3e0b0"/>
 <rect x="439.00" y="286.0" width="30.50" height="33" rx="3" fill="#c3e0b0"/>
 <rect x="439.00" y="324.0" width="30.50" height="33" rx="3" fill="#e9eee2"/>
-<rect x="474.50" y="96.0" width="30.50" height="33" rx="3" fill="#8bc777"/>
+<rect x="474.50" y="96.0" width="30.50" height="33" rx="3" fill="#c3e0b0"/>
 <rect x="474.50" y="134.0" width="30.50" height="33" rx="3" fill="#c3e0b0"/>
 <rect x="474.50" y="172.0" width="30.50" height="33" rx="3" fill="#c3e0b0"/>
 <rect x="474.50" y="210.0" width="30.50" height="33" rx="3" fill="#c3e0b0"/>
@@ -76,7 +76,7 @@
 <rect x="474.50" y="286.0" width="30.50" height="33" rx="3" fill="#c3e0b0"/>
 <rect x="474.50" y="324.0" width="30.50" height="33" rx="3" fill="#c3e0b0"/>
 <rect x="510.00" y="96.0" width="30.50" height="33" rx="3" fill="#c3e0b0"/>
-<rect x="510.00" y="134.0" width="30.50" height="33" rx="3" fill="#26692b"/>
+<rect x="510.00" y="134.0" width="30.50" height="33" rx="3" fill="#c3e0b0"/>
 <rect x="510.00" y="172.0" width="30.50" height="33" rx="3" fill="#c3e0b0"/>
 <rect x="510.00" y="210.0" width="30.50" height="33" rx="3" fill="#c3e0b0"/>
 <rect x="510.00" y="248.0" width="30.50" height="33" rx="3" fill="#e9eee2"/>
@@ -93,7 +93,7 @@
 <rect x="581.00" y="134.0" width="30.50" height="33" rx="3" fill="#e9eee2"/>
 <rect x="581.00" y="172.0" width="30.50" height="33" rx="3" fill="#e9eee2"/>
 <rect x="581.00" y="210.0" width="30.50" height="33" rx="3" fill="#c3e0b0"/>
-<rect x="581.00" y="248.0" width="30.50" height="33" rx="3" fill="#8bc777"/>
+<rect x="581.00" y="248.0" width="30.50" height="33" rx="3" fill="#c3e0b0"/>
 <rect x="581.00" y="286.0" width="30.50" height="33" rx="3" fill="#c3e0b0"/>
 <rect x="581.00" y="324.0" width="30.50" height="33" rx="3" fill="#c3e0b0"/>
 <rect x="616.50" y="96.0" width="30.50" height="33" rx="3" fill="#c3e0b0"/>
@@ -117,7 +117,7 @@
 <rect x="687.50" y="248.0" width="30.50" height="33" rx="3" fill="#c3e0b0"/>
 <rect x="687.50" y="286.0" width="30.50" height="33" rx="3" fill="#c3e0b0"/>
 <rect x="687.50" y="324.0" width="30.50" height="33" rx="3" fill="#c3e0b0"/>
-<rect x="723.00" y="96.0" width="30.50" height="33" rx="3" fill="#8bc777"/>
+<rect x="723.00" y="96.0" width="30.50" height="33" rx="3" fill="#c3e0b0"/>
 <rect x="723.00" y="134.0" width="30.50" height="33" rx="3" fill="#c3e0b0"/>
 <rect x="723.00" y="172.0" width="30.50" height="33" rx="3" fill="#c3e0b0"/>
 <rect x="723.00" y="210.0" width="30.50" height="33" rx="3" fill="#c3e0b0"/>
@@ -132,10 +132,10 @@
 <rect x="758.50" y="286.0" width="30.50" height="33" rx="3" fill="#c3e0b0"/>
 <rect x="758.50" y="324.0" width="30.50" height="33" rx="3" fill="#c3e0b0"/>
 <rect x="794.00" y="96.0" width="30.50" height="33" rx="3" fill="#c3e0b0"/>
-<rect x="794.00" y="134.0" width="30.50" height="33" rx="3" fill="#8bc777"/>
-<rect x="794.00" y="172.0" width="30.50" height="33" rx="3" fill="#8bc777"/>
-<rect x="794.00" y="210.0" width="30.50" height="33" rx="3" fill="#4c9b43"/>
-<rect x="794.00" y="248.0" width="30.50" height="33" rx="3" fill="#8bc777"/>
+<rect x="794.00" y="134.0" width="30.50" height="33" rx="3" fill="#c3e0b0"/>
+<rect x="794.00" y="172.0" width="30.50" height="33" rx="3" fill="#c3e0b0"/>
+<rect x="794.00" y="210.0" width="30.50" height="33" rx="3" fill="#c3e0b0"/>
+<rect x="794.00" y="248.0" width="30.50" height="33" rx="3" fill="#c3e0b0"/>
 <rect x="794.00" y="286.0" width="30.50" height="33" rx="3" fill="#c3e0b0"/>
 <rect x="794.00" y="324.0" width="30.50" height="33" rx="3" fill="#c3e0b0"/>
 <rect x="829.50" y="96.0" width="30.50" height="33" rx="3" fill="#c3e0b0"/>
@@ -166,14 +166,14 @@
 <rect x="936.00" y="248.0" width="30.50" height="33" rx="3" fill="#e9eee2"/>
 <rect x="936.00" y="286.0" width="30.50" height="33" rx="3" fill="#e9eee2"/>
 <rect x="936.00" y="324.0" width="30.50" height="33" rx="3" fill="#c3e0b0"/>
-<rect x="971.50" y="96.0" width="30.50" height="33" rx="3" fill="#8bc777"/>
-<rect x="971.50" y="134.0" width="30.50" height="33" rx="3" fill="#8bc777"/>
-<rect x="971.50" y="172.0" width="30.50" height="33" rx="3" fill="#8bc777"/>
-<rect x="971.50" y="210.0" width="30.50" height="33" rx="3" fill="#8bc777"/>
-<rect x="971.50" y="248.0" width="30.50" height="33" rx="3" fill="#8bc777"/>
+<rect x="971.50" y="96.0" width="30.50" height="33" rx="3" fill="#c3e0b0"/>
+<rect x="971.50" y="134.0" width="30.50" height="33" rx="3" fill="#c3e0b0"/>
+<rect x="971.50" y="172.0" width="30.50" height="33" rx="3" fill="#c3e0b0"/>
+<rect x="971.50" y="210.0" width="30.50" height="33" rx="3" fill="#c3e0b0"/>
+<rect x="971.50" y="248.0" width="30.50" height="33" rx="3" fill="#c3e0b0"/>
 <rect x="971.50" y="286.0" width="30.50" height="33" rx="3" fill="#c3e0b0"/>
-<rect x="971.50" y="324.0" width="30.50" height="33" rx="3" fill="#4c9b43"/>
-<rect x="1007.00" y="96.0" width="30.50" height="33" rx="3" fill="#8bc777"/>
+<rect x="971.50" y="324.0" width="30.50" height="33" rx="3" fill="#c3e0b0"/>
+<rect x="1007.00" y="96.0" width="30.50" height="33" rx="3" fill="#c3e0b0"/>
 <rect x="1007.00" y="134.0" width="30.50" height="33" rx="3" fill="#c3e0b0"/>
 <rect x="1007.00" y="172.0" width="30.50" height="33" rx="3" fill="#e9eee2"/>
 <rect x="1007.00" y="210.0" width="30.50" height="33" rx="3" fill="#e9eee2"/>
@@ -184,7 +184,7 @@
 <rect x="1042.50" y="134.0" width="30.50" height="33" rx="3" fill="#e9eee2"/>
 <rect x="1042.50" y="172.0" width="30.50" height="33" rx="3" fill="#e9eee2"/>
 <rect x="1042.50" y="210.0" width="30.50" height="33" rx="3" fill="#c3e0b0"/>
-<rect x="1042.50" y="248.0" width="30.50" height="33" rx="3" fill="#8bc777"/>
+<rect x="1042.50" y="248.0" width="30.50" height="33" rx="3" fill="#c3e0b0"/>
 <rect x="1042.50" y="286.0" width="30.50" height="33" rx="3" fill="#c3e0b0"/>
 <rect x="1042.50" y="324.0" width="30.50" height="33" rx="3" fill="#c3e0b0"/>
 <rect x="1078.00" y="96.0" width="30.50" height="33" rx="3" fill="#c3e0b0"/>
@@ -196,9 +196,10 @@
 <rect x="1078.00" y="324.0" width="30.50" height="33" rx="3" fill="#c3e0b0"/>
 <rect x="1113.50" y="96.0" width="30.50" height="33" rx="3" fill="#c3e0b0"/>
 <rect x="1113.50" y="134.0" width="30.50" height="33" rx="3" fill="#c3e0b0"/>
-<rect x="1113.50" y="172.0" width="30.50" height="33" rx="3" fill="#8bc777"/>
+<rect x="1113.50" y="172.0" width="30.50" height="33" rx="3" fill="#c3e0b0"/>
 <rect x="1113.50" y="210.0" width="30.50" height="33" rx="3" fill="#c3e0b0"/>
-<rect x="507.00" y="131.0" width="36.50" height="39" rx="5" fill="none" stroke="#455543" stroke-width="2"/>
+<rect x="1113.50" y="248.0" width="30.50" height="33" rx="3" fill="#26692b"/>
+<rect x="1110.50" y="245.0" width="36.50" height="39" rx="5" fill="none" stroke="#455543" stroke-width="2"/>
 <text x="56" y="399" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#7a8676">joined 20 Jun 2026</text>
 <text x="986" y="399" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#7a8676" text-anchor="end">less</text>
 <rect x="994" y="386" width="17" height="17" rx="3" fill="#e9eee2"/>

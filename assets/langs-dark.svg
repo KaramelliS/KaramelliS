@@ -5,29 +5,29 @@
 <text x="74" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#e7eee4">languages</text>
 <text x="1144" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#7d8b79" text-anchor="end">2.2 MB of code  ·  13 languages</text>
 <g clip-path="url(#barClip)">
-<rect x="56.00" y="78" width="277.73" height="16" fill="#6cb95c"/>
-<rect x="333.23" y="78" width="181.56" height="16" fill="#6aa7d8"/>
-<rect x="332.23" y="78" width="2" height="16" fill="#0f1512"/>
-<rect x="514.29" y="78" width="134.59" height="16" fill="#a9d46e"/>
-<rect x="513.29" y="78" width="2" height="16" fill="#0f1512"/>
-<rect x="648.38" y="78" width="126.21" height="16" fill="#d8b56c"/>
-<rect x="647.38" y="78" width="2" height="16" fill="#0f1512"/>
-<rect x="774.10" y="78" width="119.08" height="16" fill="#93a5b9"/>
-<rect x="773.10" y="78" width="2" height="16" fill="#0f1512"/>
-<rect x="892.68" y="78" width="72.30" height="16" fill="#b08a66"/>
-<rect x="891.68" y="78" width="2" height="16" fill="#0f1512"/>
-<rect x="964.48" y="78" width="52.00" height="16" fill="#3a4540"/>
-<rect x="963.48" y="78" width="2" height="16" fill="#0f1512"/>
-<rect x="1015.99" y="78" width="41.61" height="16" fill="#3a4540"/>
-<rect x="1014.99" y="78" width="2" height="16" fill="#0f1512"/>
-<rect x="1057.10" y="78" width="32.89" height="16" fill="#3a4540"/>
-<rect x="1056.10" y="78" width="2" height="16" fill="#0f1512"/>
-<rect x="1089.49" y="78" width="23.48" height="16" fill="#3a4540"/>
-<rect x="1088.49" y="78" width="2" height="16" fill="#0f1512"/>
-<rect x="1112.47" y="78" width="21.83" height="16" fill="#3a4540"/>
-<rect x="1111.47" y="78" width="2" height="16" fill="#0f1512"/>
-<rect x="1133.80" y="78" width="9.89" height="16" fill="#3a4540"/>
-<rect x="1132.80" y="78" width="2" height="16" fill="#0f1512"/>
+<rect x="56.00" y="78" width="277.60" height="16" fill="#6cb95c"/>
+<rect x="333.10" y="78" width="181.47" height="16" fill="#6aa7d8"/>
+<rect x="332.10" y="78" width="2" height="16" fill="#0f1512"/>
+<rect x="514.08" y="78" width="134.53" height="16" fill="#a9d46e"/>
+<rect x="513.08" y="78" width="2" height="16" fill="#0f1512"/>
+<rect x="648.10" y="78" width="126.15" height="16" fill="#d8b56c"/>
+<rect x="647.10" y="78" width="2" height="16" fill="#0f1512"/>
+<rect x="773.76" y="78" width="119.54" height="16" fill="#93a5b9"/>
+<rect x="772.76" y="78" width="2" height="16" fill="#0f1512"/>
+<rect x="892.80" y="78" width="72.27" height="16" fill="#b08a66"/>
+<rect x="891.80" y="78" width="2" height="16" fill="#0f1512"/>
+<rect x="964.57" y="78" width="51.98" height="16" fill="#3a4540"/>
+<rect x="963.57" y="78" width="2" height="16" fill="#0f1512"/>
+<rect x="1016.05" y="78" width="41.59" height="16" fill="#3a4540"/>
+<rect x="1015.05" y="78" width="2" height="16" fill="#0f1512"/>
+<rect x="1057.14" y="78" width="32.88" height="16" fill="#3a4540"/>
+<rect x="1056.14" y="78" width="2" height="16" fill="#0f1512"/>
+<rect x="1089.52" y="78" width="23.47" height="16" fill="#3a4540"/>
+<rect x="1088.52" y="78" width="2" height="16" fill="#0f1512"/>
+<rect x="1112.49" y="78" width="21.82" height="16" fill="#3a4540"/>
+<rect x="1111.49" y="78" width="2" height="16" fill="#0f1512"/>
+<rect x="1133.81" y="78" width="9.89" height="16" fill="#3a4540"/>
+<rect x="1132.81" y="78" width="2" height="16" fill="#0f1512"/>
 <rect x="1143.19" y="78" width="1.31" height="16" fill="#3a4540"/>
 <rect x="1142.19" y="78" width="2" height="16" fill="#0f1512"/>
 </g>
@@ -54,12 +54,12 @@
 <text x="774.0" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#7d8b79">262 KB</text>
 <rect x="844.0" y="134" width="230.0" height="6" rx="2" fill="#1c2520"/>
 <rect x="844.0" y="134" width="104.3" height="6" rx="2" fill="#d8b56c"/>
-<text x="1144.0" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" fill="#b3c0ae" text-anchor="end" style="font-variant-numeric:tabular-nums">11.6%</text>
+<text x="1144.0" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" fill="#b3c0ae" text-anchor="end" style="font-variant-numeric:tabular-nums">11.5%</text>
 <rect x="624.0" y="172" width="11" height="11" rx="2" fill="#93a5b9"/>
 <text x="646.0" y="182" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#e7eee4">Python</text>
-<text x="774.0" y="182" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#7d8b79">248 KB</text>
+<text x="774.0" y="182" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#7d8b79">249 KB</text>
 <rect x="844.0" y="174" width="230.0" height="6" rx="2" fill="#1c2520"/>
-<rect x="844.0" y="174" width="98.4" height="6" rx="2" fill="#93a5b9"/>
+<rect x="844.0" y="174" width="98.8" height="6" rx="2" fill="#93a5b9"/>
 <text x="1144.0" y="182" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" fill="#b3c0ae" text-anchor="end" style="font-variant-numeric:tabular-nums">10.9%</text>
 <rect x="624.0" y="212" width="11" height="11" rx="2" fill="#b08a66"/>
 <text x="646.0" y="222" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#e7eee4">PHP</text>
