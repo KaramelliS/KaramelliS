@@ -204,6 +204,7 @@
 <rect x="1114.81" y="96.0" width="29.19" height="33" rx="3" fill="#1f4a26"/>
 <rect x="1114.81" y="134.0" width="29.19" height="33" rx="3" fill="#1f4a26"/>
 <rect x="1114.81" y="172.0" width="29.19" height="33" rx="3" fill="#1f4a26"/>
+<rect x="1114.81" y="210.0" width="29.19" height="33" rx="3" fill="#19221c"/>
 <rect x="1077.63" y="245.0" width="35.19" height="39" rx="5" fill="none" stroke="#b3c0ae" stroke-width="2"/>
 <text x="56" y="399" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#7d8b79">joined 20 Jun 2026</text>
 <text x="986" y="399" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#7d8b79" text-anchor="end">less</text>
