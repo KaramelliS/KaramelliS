@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 690" width="1200" height="690" role="img" aria-label="Timeline: 19 projects between 2026-06-30 and 2026-11-25">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 718" width="1200" height="718" role="img" aria-label="Timeline: 20 projects between 2026-06-30 and 2026-11-25">
 <defs><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="1.4" height="8" fill="#26302a"/></pattern></defs>
-<rect x="0.75" y="0.75" width="1198.5" height="688.5" rx="15.2" fill="#0f1512" stroke="#26302a" stroke-width="1.5"/>
+<rect x="0.75" y="0.75" width="1198.5" height="716.5" rx="15.2" fill="#0f1512" stroke="#26302a" stroke-width="1.5"/>
 <rect x="56" y="39" width="8" height="8" fill="#7cc46a"/>
 <text x="74" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#e7eee4">projects over time</text>
 <text x="1144" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#7d8b79" text-anchor="end">30 Jun → 25 Nov 2026</text>
@@ -14,15 +14,15 @@
 <rect x="44" y="492" width="1112" height="28" rx="6" fill="#151d18"/>
 <rect x="44" y="548" width="1112" height="28" rx="6" fill="#151d18"/>
 <rect x="44" y="604" width="1112" height="28" rx="6" fill="#151d18"/>
-<path d="M281.8 94 v538" stroke="#26302a" stroke-dasharray="2 5"/>
+<path d="M281.8 94 v566" stroke="#26302a" stroke-dasharray="2 5"/>
 <text x="287.3" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#7d8b79">Jul</text>
-<path d="M444.7 94 v538" stroke="#26302a" stroke-dasharray="2 5"/>
+<path d="M444.7 94 v566" stroke="#26302a" stroke-dasharray="2 5"/>
 <text x="450.2" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#7d8b79">Aug</text>
-<path d="M607.7 94 v538" stroke="#26302a" stroke-dasharray="2 5"/>
+<path d="M607.7 94 v566" stroke="#26302a" stroke-dasharray="2 5"/>
 <text x="613.2" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#7d8b79">Sep</text>
-<path d="M765.4 94 v538" stroke="#26302a" stroke-dasharray="2 5"/>
+<path d="M765.4 94 v566" stroke="#26302a" stroke-dasharray="2 5"/>
 <text x="770.9" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#7d8b79">Oct</text>
-<path d="M928.3 94 v538" stroke="#26302a" stroke-dasharray="2 5"/>
+<path d="M928.3 94 v566" stroke="#26302a" stroke-dasharray="2 5"/>
 <text x="933.8" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#7d8b79">Nov</text>
 <text x="56" y="119.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#b3c0ae">shortlink-bypass</text>
 <rect x="276.0" y="109.0" width="262.8" height="10" rx="2" fill="#93a5b9"/>
@@ -66,20 +66,23 @@
 <text x="56" y="483.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#b3c0ae">netportal</text>
 <rect x="636.7" y="473.0" width="10" height="10" rx="2" fill="#d8b56c"/>
 <text x="1144" y="482.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#7d8b79" text-anchor="end">one day</text>
-<text x="56" y="511.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#b3c0ae">kaesra</text>
-<rect x="773.4" y="501.0" width="10" height="10" rx="2" fill="#b08a66"/>
+<text x="56" y="511.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#b3c0ae">svgforge</text>
+<rect x="752.4" y="501.0" width="10" height="10" rx="2" fill="#6cb95c"/>
 <text x="1144" y="510.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#7d8b79" text-anchor="end">one day</text>
-<text x="56" y="539.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#b3c0ae">claude-custom-models</text>
-<rect x="778.6" y="529.0" width="10" height="10" rx="2" fill="#6aa7d8"/>
+<text x="56" y="539.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#b3c0ae">kaesra</text>
+<rect x="773.4" y="529.0" width="10" height="10" rx="2" fill="#b08a66"/>
 <text x="1144" y="538.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#7d8b79" text-anchor="end">one day</text>
-<text x="56" y="567.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#b3c0ae">uwu-assets</text>
-<rect x="975.1" y="557.0" width="26.3" height="10" rx="2" fill="#3a4540"/>
-<text x="1144" y="566.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#7d8b79" text-anchor="end">5 days</text>
-<text x="56" y="595.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#b3c0ae">qwen2api</text>
-<rect x="1004.7" y="585.0" width="10" height="10" rx="2" fill="#6aa7d8"/>
-<text x="1144" y="594.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#7d8b79" text-anchor="end">one day</text>
-<text x="56" y="623.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#b3c0ae">chromium-oscrypt-notes</text>
-<rect x="1052.0" y="613.0" width="10" height="10" rx="2" fill="#93a5b9"/>
+<text x="56" y="567.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#b3c0ae">claude-custom-models</text>
+<rect x="778.6" y="557.0" width="10" height="10" rx="2" fill="#6aa7d8"/>
+<text x="1144" y="566.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#7d8b79" text-anchor="end">one day</text>
+<text x="56" y="595.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#b3c0ae">uwu-assets</text>
+<rect x="975.1" y="585.0" width="26.3" height="10" rx="2" fill="#3a4540"/>
+<text x="1144" y="594.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#7d8b79" text-anchor="end">5 days</text>
+<text x="56" y="623.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#b3c0ae">qwen2api</text>
+<rect x="1004.7" y="613.0" width="10" height="10" rx="2" fill="#6aa7d8"/>
 <text x="1144" y="622.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#7d8b79" text-anchor="end">one day</text>
-<text x="56" y="668" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#7d8b79">from the day a repository was created to its last push  ·  colour is the main language</text>
+<text x="56" y="651.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#b3c0ae">chromium-oscrypt-notes</text>
+<rect x="1052.0" y="641.0" width="10" height="10" rx="2" fill="#93a5b9"/>
+<text x="1144" y="650.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#7d8b79" text-anchor="end">one day</text>
+<text x="56" y="696" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#7d8b79">from the day a repository was created to its last push  ·  colour is the main language</text>
 </svg>

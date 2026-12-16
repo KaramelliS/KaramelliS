@@ -203,16 +203,26 @@ Kaesra — Counter-Strike 1.6 icin rank ve istatistik sistemi. ReAPI + PHP, MOTD
 </td>
 <td width="50%" valign="top">
 
+#### [svgforge](https://github.com/KaramelliS/svgforge)
+<sub>`TypeScript`</sub>
+
+Generate GitHub README SVGs locally. 32 card types, 22 themes. Clone and build — npm publish is planned, not live yet.
+
+<sub>0x0B · 29 Sep 2026 → 29 Sep 2026</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 #### [netportal](https://github.com/KaramelliS/netportal)
 <sub>`HTML`</sub>
 
 Sıradan bir kayıt formu. Telefon numaranızı girmeyi deneyin.
 
-<sub>0x0B · 07 Sep 2026 → 07 Sep 2026</sub>
+<sub>0x0C · 07 Sep 2026 → 07 Sep 2026</sub>
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 #### [astor-web](https://github.com/KaramelliS/astor-web)
@@ -220,9 +230,11 @@ Sıradan bir kayıt formu. Telefon numaranızı girmeyi deneyin.
 
 Astor Enerji kurumsal web sitesi — Next 16 statik export, GitHub Pages
 
-<sub>0x0C · 03 Sep 2026 → 03 Sep 2026</sub>
+<sub>0x0D · 03 Sep 2026 → 03 Sep 2026</sub>
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 #### [claude-desktop-glm](https://github.com/KaramelliS/claude-desktop-glm)
@@ -230,11 +242,9 @@ Astor Enerji kurumsal web sitesi — Next 16 statik export, GitHub Pages
 
 Point the Claude Desktop app at GLM 5.3 or any Anthropic-compatible gateway, from PowerShell
 
-<sub>0x0D · 01 Sep 2026 → 01 Sep 2026</sub>
+<sub>0x0E · 01 Sep 2026 → 01 Sep 2026</sub>
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 #### [nimbus-cloud-gaming](https://github.com/KaramelliS/nimbus-cloud-gaming)
@@ -242,9 +252,11 @@ Point the Claude Desktop app at GLM 5.3 or any Anthropic-compatible gateway, fro
 
 NIMBUS — cloud gaming concept site for KodYazar Codejam 2026
 
-<sub>0x0E · 30 Aug 2026 → 30 Aug 2026</sub>
+<sub>0x0F · 30 Aug 2026 → 30 Aug 2026</sub>
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 #### [kablo](https://github.com/KaramelliS/kablo)
@@ -252,27 +264,15 @@ NIMBUS — cloud gaming concept site for KodYazar Codejam 2026
 
 Run Claude Code on your desktop from your phone. QR pairing, free Cloudflare tunnel, no server.
 
-<sub>0x0F · 22 Aug 2026 → 22 Aug 2026</sub>
+<sub>0x10 · 22 Aug 2026 → 22 Aug 2026</sub>
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 #### [curfew](https://github.com/KaramelliS/curfew)
 <sub>`Rust` · `automation` · `claude` · `claude-code` — MIT</sub>
 
 Run Claude Code until a wall-clock deadline, then stop.
-
-<sub>0x10 · 20 Aug 2026 → 20 Aug 2026</sub>
-
-</td>
-<td width="50%" valign="top">
-
-#### [reread](https://github.com/KaramelliS/reread)
-<sub>`Rust` · `claude` · `claude-code` · `cli` — MIT</sub>
-
-Where Claude Code tokens actually go: 96% of them are re-reads.
 
 <sub>0x11 · 20 Aug 2026 → 20 Aug 2026</sub>
 
@@ -281,15 +281,24 @@ Where Claude Code tokens actually go: 96% of them are re-reads.
 <tr>
 <td width="50%" valign="top">
 
+#### [reread](https://github.com/KaramelliS/reread)
+<sub>`Rust` · `claude` · `claude-code` · `cli` — MIT</sub>
+
+Where Claude Code tokens actually go: 96% of them are re-reads.
+
+<sub>0x12 · 20 Aug 2026 → 20 Aug 2026</sub>
+
+</td>
+<td width="50%" valign="top">
+
 #### [auto-ominous](https://github.com/KaramelliS/auto-ominous)
 <sub>`Java` · `fabric` · `fabricmc` · `minecraft` — 1 star — MIT</sub>
 
 One key drinks an Ominous Bottle from anywhere in your inventory and puts your hotbar back. Fabric, Minecraft 1.21.1 to 1.21.11.
 
-<sub>0x12 · 11 Aug 2026 → 19 Aug 2026</sub>
+<sub>0x13 · 11 Aug 2026 → 19 Aug 2026</sub>
 
 </td>
-<td width="50%"></td>
 </tr>
 </table>
 <!--/projects-->
