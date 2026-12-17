@@ -139,12 +139,6 @@ from GitHub raw URLs.
 Scraped once with Python, shipped as static JSON. No API key, no
 backend, no rate limit."""),
 
-    "agent-setup": (["docs"], """Cross-OS setup memory for coding agents — OpenCode, Claude Code
-and Codex — so a Windows, Linux and macOS machine can each log
-what they configured and stay in sync.
-
-Notes rather than a program, but it saves an afternoon every
-time a new box gets set up."""),
 }
 
 # GitHub reports a custom or unrecognised licence as one of these. Printing
@@ -224,7 +218,7 @@ def build_projects(repos):
 FIGURES = ("header", "fields", "calendar", "segments", "langs")
 
 ALT = {
-    "header": "Berkay, @KaramelliS. 18, Tokat, Türkiye. "
+    "header": "Mustafa Berkay Yalçın (Berkay), @KaramelliS. 18, Tokat, Türkiye. "
               "I'd rather speak the protocol than drive a browser. "
               "A pixel-art landscape of pines, a cabin and a streetlight.",
     "fields": "Activity: contributions, commits, repositories and best day.",

@@ -1,7 +1,7 @@
 <!--fig-header-->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img alt="Berkay, @KaramelliS. 18, Tokat, Türkiye. I'd rather speak the protocol than drive a browser. A pixel-art landscape of pines, a cabin and a streetlight." src="assets/header-light.svg" width="100%">
+  <img alt="Mustafa Berkay Yalçın (Berkay), @KaramelliS. 18, Tokat, Türkiye. I'd rather speak the protocol than drive a browser. A pixel-art landscape of pines, a cabin and a streetlight." src="assets/header-light.svg" width="100%">
 </picture>
 <!--/fig-header-->
 
@@ -16,7 +16,7 @@ a CSS class. It is why `aterkeep` fits in a 2.3 MB binary with no runtime under
 it, and why `shortlink-bypass` resolves a gateway in milliseconds where a browser
 needs seconds.
 
-I'm Berkay, 18, from Tokat. I write Rust, Node.js and Python, and I pick whichever
+I'm Mustafa Berkay Yalçın (just Berkay is fine), 18, from Tokat, Türkiye. I write Rust, Node.js and Python, and I pick whichever
 one the problem is asking for: a background daemon gets Rust, an edge API gets
 JavaScript, anything with data in it gets Python.
 
@@ -334,9 +334,8 @@ is a sales pitch.
   languages; the bytes describe someone who reaches for Python first.
 - **Test coverage is thin.** `shortlink-bypass` has CI and a validated gateway
   list. Most of the rest is verified by running it, which is not the same thing.
-- **Some repositories are dumps, not products.** `agent-setup` is notes.
-  `valorant-fandom` is scraped JSON. They are on the profile because they are
-  real, not because they are finished.
+- **Some repositories are dumps, not products.** `valorant-fandom` is scraped
+  JSON. It is on the profile because it is real, not because it is finished.
 
 ## Now
 
@@ -375,7 +374,7 @@ reader on GitHub's light theme is not handed a black slab.
 
 <br/>
 
-Merhaba, ben **Berkay**. 18 yaşındayım, **Tokat**'ta yaşıyorum. **Rust, Node.js ve
+Merhaba, ben **Mustafa Berkay Yalçın**, kısaca Berkay. 18 yaşındayım, **Tokat**'ta yaşıyorum. **Rust, Node.js ve
 Python** yazıyorum ve problem hangisini istiyorsa onu kullanıyorum.
 
 Yaptığım işlerin çoğunda ortak bir alışkanlık var: **tarayıcı sürmektense
