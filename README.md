@@ -132,53 +132,16 @@ backend, no rate limit.
 </td>
 <td width="50%" valign="top">
 
-#### [agent-setup](https://github.com/KaramelliS/agent-setup)
-<sub>`docs`</sub>
-
-Cross-OS setup memory for coding agents — OpenCode, Claude Code
-and Codex — so a Windows, Linux and macOS machine can each log
-what they configured and stay in sync.
-
-Notes rather than a program, but it saves an afternoon every
-time a new box gets set up.
-
-<sub>0x05 · 19 Jul 2026 → 19 Aug 2026</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
 #### [chromium-oscrypt-notes](https://github.com/KaramelliS/chromium-oscrypt-notes)
 <sub>`Python` · `abe` · `app-bound-encryption` · `chrome`</sub>
 
 Format documentation: Chromium OSCrypt, App-Bound Encryption (v20), and why 'extract from any machine' died in 2024. TR + EN.
 
-<sub>0x06 · 25 Nov 2026 → 25 Nov 2026</sub>
-
-</td>
-<td width="50%" valign="top">
-
-#### [qwen2api](https://github.com/KaramelliS/qwen2api)
-<sub>`JavaScript`</sub>
-
-_No description yet._
-
-<sub>0x07 · 16 Nov 2026 → 16 Nov 2026</sub>
+<sub>0x05 · 25 Nov 2026 → 25 Nov 2026</sub>
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-#### [uwu-assets](https://github.com/KaramelliS/uwu-assets)
-<sub></sub>
-
-build artifacts
-
-<sub>0x08 · 10 Nov 2026 → 15 Nov 2026</sub>
-
-</td>
 <td width="50%" valign="top">
 
 #### [claude-custom-models](https://github.com/KaramelliS/claude-custom-models)
@@ -186,87 +149,87 @@ build artifacts
 
 Run any LLM (DeepSeek, Qwen, GPT, local models) inside Claude Desktop — local patcher + Anthropic↔OpenAI translation proxy
 
-<sub>0x09 · 04 Oct 2026 → 04 Oct 2026</sub>
+<sub>0x06 · 04 Oct 2026 → 04 Oct 2026</sub>
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 #### [kaesra](https://github.com/KaramelliS/kaesra)
-<sub>`PHP`</sub>
+<sub>`PHP` · `amxmodx` · `counter-strike` · `cs16`</sub>
 
 Kaesra — Counter-Strike 1.6 icin rank ve istatistik sistemi. ReAPI + PHP, MOTD sunumu, tema sistemi. CC BY-NC-SA 4.0.
 
-<sub>0x0A · 03 Oct 2026 → 03 Oct 2026</sub>
+<sub>0x07 · 03 Oct 2026 → 03 Oct 2026</sub>
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 #### [svgforge](https://github.com/KaramelliS/svgforge)
-<sub>`TypeScript`</sub>
+<sub>`TypeScript` · `cli` · `github-profile` · `github-readme`</sub>
 
 Generate GitHub README SVGs locally. 32 card types, 22 themes. Clone and build — npm publish is planned, not live yet.
 
-<sub>0x0B · 29 Sep 2026 → 29 Sep 2026</sub>
+<sub>0x08 · 29 Sep 2026 → 29 Sep 2026</sub>
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 #### [netportal](https://github.com/KaramelliS/netportal)
-<sub>`HTML`</sub>
+<sub>`HTML` · `bad-ui` · `javascript` · `matter-js`</sub>
 
 Sıradan bir kayıt formu. Telefon numaranızı girmeyi deneyin.
 
-<sub>0x0C · 07 Sep 2026 → 07 Sep 2026</sub>
+<sub>0x09 · 07 Sep 2026 → 07 Sep 2026</sub>
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 #### [astor-web](https://github.com/KaramelliS/astor-web)
-<sub>`TypeScript`</sub>
+<sub>`TypeScript` · `corporate-website` · `github-pages` · `nextjs`</sub>
 
 Astor Enerji kurumsal web sitesi — Next 16 statik export, GitHub Pages
 
-<sub>0x0D · 03 Sep 2026 → 03 Sep 2026</sub>
+<sub>0x0A · 03 Sep 2026 → 03 Sep 2026</sub>
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 #### [claude-desktop-glm](https://github.com/KaramelliS/claude-desktop-glm)
-<sub>`PowerShell`</sub>
+<sub>`PowerShell` · `claude` · `claude-desktop` · `deepseek`</sub>
 
 Point the Claude Desktop app at GLM 5.3 or any Anthropic-compatible gateway, from PowerShell
 
-<sub>0x0E · 01 Sep 2026 → 01 Sep 2026</sub>
-
-</td>
-<td width="50%" valign="top">
-
-#### [nimbus-cloud-gaming](https://github.com/KaramelliS/nimbus-cloud-gaming)
-<sub>`HTML`</sub>
-
-NIMBUS — cloud gaming concept site for KodYazar Codejam 2026
-
-<sub>0x0F · 30 Aug 2026 → 30 Aug 2026</sub>
+<sub>0x0B · 01 Sep 2026 → 01 Sep 2026</sub>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
+#### [nimbus-cloud-gaming](https://github.com/KaramelliS/nimbus-cloud-gaming)
+<sub>`HTML` · `cloud-gaming` · `codejam` · `css`</sub>
+
+NIMBUS — cloud gaming concept site for KodYazar Codejam 2026
+
+<sub>0x0C · 30 Aug 2026 → 30 Aug 2026</sub>
+
+</td>
+<td width="50%" valign="top">
+
 #### [kablo](https://github.com/KaramelliS/kablo)
-<sub>`Kotlin`</sub>
+<sub>`Kotlin` · `android` · `claude-code` · `cloudflare-tunnel`</sub>
 
 Run Claude Code on your desktop from your phone. QR pairing, free Cloudflare tunnel, no server.
 
-<sub>0x10 · 22 Aug 2026 → 22 Aug 2026</sub>
+<sub>0x0D · 22 Aug 2026 → 22 Aug 2026</sub>
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 #### [curfew](https://github.com/KaramelliS/curfew)
@@ -274,11 +237,9 @@ Run Claude Code on your desktop from your phone. QR pairing, free Cloudflare tun
 
 Run Claude Code until a wall-clock deadline, then stop.
 
-<sub>0x11 · 20 Aug 2026 → 20 Aug 2026</sub>
+<sub>0x0E · 20 Aug 2026 → 20 Aug 2026</sub>
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 #### [reread](https://github.com/KaramelliS/reread)
@@ -286,9 +247,11 @@ Run Claude Code until a wall-clock deadline, then stop.
 
 Where Claude Code tokens actually go: 96% of them are re-reads.
 
-<sub>0x12 · 20 Aug 2026 → 20 Aug 2026</sub>
+<sub>0x0F · 20 Aug 2026 → 20 Aug 2026</sub>
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 #### [auto-ominous](https://github.com/KaramelliS/auto-ominous)
@@ -296,9 +259,10 @@ Where Claude Code tokens actually go: 96% of them are re-reads.
 
 One key drinks an Ominous Bottle from anywhere in your inventory and puts your hotbar back. Fabric, Minecraft 1.21.1 to 1.21.11.
 
-<sub>0x13 · 11 Aug 2026 → 19 Aug 2026</sub>
+<sub>0x10 · 11 Aug 2026 → 19 Aug 2026</sub>
 
 </td>
+<td width="50%"></td>
 </tr>
 </table>
 <!--/projects-->
